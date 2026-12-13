@@ -11299,7 +11299,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Frosinone edged past Udinese 3–2 away from home. It went to form: our model made Frosinone favourites at 49%."
+  "report": "Frosinone edged past Udinese 3–2 away from home. It went to form: our model made Frosinone favourites at 49%. After the round, Udinese's relegation chance went from 40% to 47%."
  },
  "2026-12-12_Cagliari_Venezia": {
   "h2h": [
@@ -11375,7 +11375,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Cagliari and Venezia played out a goalless draw. Cagliari were favourites (49%) but couldn't find a winner."
+  "report": "Cagliari and Venezia played out a goalless draw. Cagliari were favourites (49%) but couldn't find a winner. After the round, Venezia's relegation chance went from 69% to 70%."
  },
  "2026-12-12_Lecce_Sassuolo": {
   "h2h": [
@@ -11458,7 +11458,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Sassuolo edged past Lecce 1–0 away from home. It went to form: our model made Sassuolo narrow favourites at 38%."
+  "report": "Sassuolo edged past Lecce 1–0 away from home. It went to form: our model made Sassuolo narrow favourites at 38%. After the round, Lecce's relegation chance went from 37% to 47%, and Sassuolo's from 38% to 28%."
  },
  "2026-12-12_Como_Bologna": {
   "h2h": [
@@ -11534,7 +11534,339 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Como edged past Bologna 2–1. It went to form: our model made Como favourites at 52%."
+  "report": "Como edged past Bologna 2–1. It went to form: our model made Como favourites at 52%. After the round, Como's title chance went from 4% to 8%."
+ },
+ "2026-12-13_Lazio_Roma": {
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "home_team": "Roma",
+    "away_team": "Lazio",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-09-21",
+    "home_team": "Lazio",
+    "away_team": "Roma",
+    "home_goals": 0,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-04-13",
+    "home_team": "Lazio",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-01-05",
+    "home_team": "Roma",
+    "away_team": "Lazio",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-04-06",
+    "home_team": "Roma",
+    "away_team": "Lazio",
+    "home_goals": 1,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 4.45,
+    "away": 4.2,
+    "line": 9.5,
+    "p_over": 0.37
+   },
+   "yellow_cards": {
+    "home": 2.14,
+    "away": 2.94,
+    "line": 4.5,
+    "p_over": 0.5736
+   },
+   "shots": {
+    "home": 12.02,
+    "away": 13.72,
+    "line": 24.5,
+    "p_over": 0.5712
+   },
+   "shots_on_target": {
+    "home": 4.61,
+    "away": 4.5,
+    "line": 8.5,
+    "p_over": 0.5492
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Lazio edged past Roma 2–1. Not what we expected: our model had Roma as favourites (45%). After the round, Lazio's title chance went from 8% to 16%, and Roma's from 29% to 24%."
+ },
+ "2026-12-13_Inter_Torino": {
+  "h2h": [
+   {
+    "date": "2026-04-26",
+    "home_team": "Torino",
+    "away_team": "Inter",
+    "home_goals": 2,
+    "away_goals": 2
+   },
+   {
+    "date": "2025-08-25",
+    "home_team": "Inter",
+    "away_team": "Torino",
+    "home_goals": 5,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-05-11",
+    "home_team": "Torino",
+    "away_team": "Inter",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-10-05",
+    "home_team": "Inter",
+    "away_team": "Torino",
+    "home_goals": 3,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-04-28",
+    "home_team": "Inter",
+    "away_team": "Torino",
+    "home_goals": 2,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 6.58,
+    "away": 2.78,
+    "line": 9.5,
+    "p_over": 0.4554
+   },
+   "yellow_cards": {
+    "home": 1.15,
+    "away": 1.67,
+    "line": 4.5,
+    "p_over": 0.1558
+   },
+   "shots": {
+    "home": 21.87,
+    "away": 8.18,
+    "line": 24.5,
+    "p_over": 0.8136
+   },
+   "shots_on_target": {
+    "home": 6.76,
+    "away": 2.75,
+    "line": 8.5,
+    "p_over": 0.597
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Inter and Torino drew 3–3. Inter were favourites (76%) but couldn't find a winner. After the round, Inter's title chance went from 49% to 42%."
+ },
+ "2026-12-13_Parma_Fiorentina": {
+  "h2h": [
+   {
+    "date": "2026-03-08",
+    "home_team": "Fiorentina",
+    "away_team": "Parma",
+    "home_goals": 0,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-12-27",
+    "home_team": "Parma",
+    "away_team": "Fiorentina",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-04-13",
+    "home_team": "Fiorentina",
+    "away_team": "Parma",
+    "home_goals": 0,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-08-17",
+    "home_team": "Parma",
+    "away_team": "Fiorentina",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2021-03-07",
+    "home_team": "Fiorentina",
+    "away_team": "Parma",
+    "home_goals": 3,
+    "away_goals": 3
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 3.81,
+    "away": 5.08,
+    "line": 9.5,
+    "p_over": 0.3989
+   },
+   "yellow_cards": {
+    "home": 1.79,
+    "away": 2.09,
+    "line": 4.5,
+    "p_over": 0.3479
+   },
+   "shots": {
+    "home": 11.29,
+    "away": 15.44,
+    "line": 24.5,
+    "p_over": 0.6369
+   },
+   "shots_on_target": {
+    "home": 3.65,
+    "away": 4.41,
+    "line": 8.5,
+    "p_over": 0.4151
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Parma edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (43%). After the round, Parma's relegation chance went from 56% to 43%, and Fiorentina's from 9% to 15%."
+ },
+ "2026-12-13_Napoli_Milan": {
+  "h2h": [
+   {
+    "date": "2026-04-06",
+    "home_team": "Napoli",
+    "away_team": "Milan",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-09-28",
+    "home_team": "Milan",
+    "away_team": "Napoli",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-03-30",
+    "home_team": "Napoli",
+    "away_team": "Milan",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
+    "date": "2024-10-29",
+    "home_team": "Milan",
+    "away_team": "Napoli",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-02-11",
+    "home_team": "Milan",
+    "away_team": "Napoli",
+    "home_goals": 1,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.74,
+    "away": 3.24,
+    "line": 9.5,
+    "p_over": 0.41
+   },
+   "yellow_cards": {
+    "home": 1.32,
+    "away": 1.88,
+    "line": 4.5,
+    "p_over": 0.2189
+   },
+   "shots": {
+    "home": 14.59,
+    "away": 10.3,
+    "line": 24.5,
+    "p_over": 0.5108
+   },
+   "shots_on_target": {
+    "home": 4.91,
+    "away": 3.14,
+    "line": 8.5,
+    "p_over": 0.4146
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Napoli and Milan drew 1–1. Napoli were favourites (39%) but couldn't find a winner. After the round, Milan's title chance went from 8% to 9%."
  },
  "2026-12-13_Atalanta_Genoa": {
   "h2h": [
@@ -11598,71 +11930,6 @@
     "away": 3.38,
     "line": 8.5,
     "p_over": 0.5148
-   }
-  }
- },
- "2026-12-13_Inter_Torino": {
-  "h2h": [
-   {
-    "date": "2026-04-26",
-    "home_team": "Torino",
-    "away_team": "Inter",
-    "home_goals": 2,
-    "away_goals": 2
-   },
-   {
-    "date": "2025-08-25",
-    "home_team": "Inter",
-    "away_team": "Torino",
-    "home_goals": 5,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-05-11",
-    "home_team": "Torino",
-    "away_team": "Inter",
-    "home_goals": 0,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-10-05",
-    "home_team": "Inter",
-    "away_team": "Torino",
-    "home_goals": 3,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-04-28",
-    "home_team": "Inter",
-    "away_team": "Torino",
-    "home_goals": 2,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 6.58,
-    "away": 2.78,
-    "line": 9.5,
-    "p_over": 0.4555
-   },
-   "yellow_cards": {
-    "home": 1.15,
-    "away": 1.67,
-    "line": 4.5,
-    "p_over": 0.1559
-   },
-   "shots": {
-    "home": 21.87,
-    "away": 8.18,
-    "line": 24.5,
-    "p_over": 0.8135
-   },
-   "shots_on_target": {
-    "home": 6.76,
-    "away": 2.75,
-    "line": 8.5,
-    "p_over": 0.597
    }
   }
  },
@@ -11731,201 +11998,6 @@
    }
   }
  },
- "2026-12-13_Lazio_Roma": {
-  "h2h": [
-   {
-    "date": "2026-05-17",
-    "home_team": "Roma",
-    "away_team": "Lazio",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-09-21",
-    "home_team": "Lazio",
-    "away_team": "Roma",
-    "home_goals": 0,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-04-13",
-    "home_team": "Lazio",
-    "away_team": "Roma",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-01-05",
-    "home_team": "Roma",
-    "away_team": "Lazio",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-04-06",
-    "home_team": "Roma",
-    "away_team": "Lazio",
-    "home_goals": 1,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 4.45,
-    "away": 4.2,
-    "line": 9.5,
-    "p_over": 0.37
-   },
-   "yellow_cards": {
-    "home": 2.14,
-    "away": 2.94,
-    "line": 4.5,
-    "p_over": 0.5736
-   },
-   "shots": {
-    "home": 12.03,
-    "away": 13.72,
-    "line": 24.5,
-    "p_over": 0.5714
-   },
-   "shots_on_target": {
-    "home": 4.61,
-    "away": 4.5,
-    "line": 8.5,
-    "p_over": 0.5492
-   }
-  }
- },
- "2026-12-13_Napoli_Milan": {
-  "h2h": [
-   {
-    "date": "2026-04-06",
-    "home_team": "Napoli",
-    "away_team": "Milan",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-09-28",
-    "home_team": "Milan",
-    "away_team": "Napoli",
-    "home_goals": 2,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-03-30",
-    "home_team": "Napoli",
-    "away_team": "Milan",
-    "home_goals": 2,
-    "away_goals": 1
-   },
-   {
-    "date": "2024-10-29",
-    "home_team": "Milan",
-    "away_team": "Napoli",
-    "home_goals": 0,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-02-11",
-    "home_team": "Milan",
-    "away_team": "Napoli",
-    "home_goals": 1,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.74,
-    "away": 3.24,
-    "line": 9.5,
-    "p_over": 0.41
-   },
-   "yellow_cards": {
-    "home": 1.32,
-    "away": 1.88,
-    "line": 4.5,
-    "p_over": 0.2189
-   },
-   "shots": {
-    "home": 14.59,
-    "away": 10.3,
-    "line": 24.5,
-    "p_over": 0.5108
-   },
-   "shots_on_target": {
-    "home": 4.91,
-    "away": 3.14,
-    "line": 8.5,
-    "p_over": 0.4146
-   }
-  }
- },
- "2026-12-13_Parma_Fiorentina": {
-  "h2h": [
-   {
-    "date": "2026-03-08",
-    "home_team": "Fiorentina",
-    "away_team": "Parma",
-    "home_goals": 0,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-12-27",
-    "home_team": "Parma",
-    "away_team": "Fiorentina",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-04-13",
-    "home_team": "Fiorentina",
-    "away_team": "Parma",
-    "home_goals": 0,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-08-17",
-    "home_team": "Parma",
-    "away_team": "Fiorentina",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2021-03-07",
-    "home_team": "Fiorentina",
-    "away_team": "Parma",
-    "home_goals": 3,
-    "away_goals": 3
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 3.81,
-    "away": 5.08,
-    "line": 9.5,
-    "p_over": 0.3989
-   },
-   "yellow_cards": {
-    "home": 1.79,
-    "away": 2.09,
-    "line": 4.5,
-    "p_over": 0.3479
-   },
-   "shots": {
-    "home": 11.29,
-    "away": 15.44,
-    "line": 24.5,
-    "p_over": 0.6369
-   },
-   "shots_on_target": {
-    "home": 3.65,
-    "away": 4.41,
-    "line": 8.5,
-    "p_over": 0.4152
-   }
-  }
- },
  "2026-12-20_Atalanta_Napoli": {
   "h2h": [
    {
@@ -11981,7 +12053,7 @@
     "home": 13.87,
     "away": 14.51,
     "line": 24.5,
-    "p_over": 0.7339
+    "p_over": 0.7338
    },
    "shots_on_target": {
     "home": 4.1,
@@ -12105,7 +12177,7 @@
     "home": 2.3,
     "away": 2.64,
     "line": 4.5,
-    "p_over": 0.5503
+    "p_over": 0.5502
    },
    "shots": {
     "home": 20.03,
@@ -12176,7 +12248,7 @@
     "home": 13.28,
     "away": 12.14,
     "line": 24.5,
-    "p_over": 0.5485
+    "p_over": 0.5484
    },
    "shots_on_target": {
     "home": 3.98,
@@ -12241,7 +12313,7 @@
     "home": 9.65,
     "away": 16.66,
     "line": 24.5,
-    "p_over": 0.6096
+    "p_over": 0.6097
    },
    "shots_on_target": {
     "home": 3.03,
@@ -12668,7 +12740,7 @@
     "home": 12.76,
     "away": 11.65,
     "line": 24.5,
-    "p_over": 0.4752
+    "p_over": 0.4753
    },
    "shots_on_target": {
     "home": 3.81,
@@ -13107,7 +13179,7 @@
    },
    "shots": {
     "home": 13.66,
-    "away": 14.37,
+    "away": 14.36,
     "line": 24.5,
     "p_over": 0.7146
    },
@@ -13174,7 +13246,7 @@
     "home": 14.63,
     "away": 13.66,
     "line": 24.5,
-    "p_over": 0.7294
+    "p_over": 0.7293
    },
    "shots_on_target": {
     "home": 4.52,
@@ -13985,7 +14057,7 @@
     "home": 2.43,
     "away": 2.5,
     "line": 4.5,
-    "p_over": 0.5475
+    "p_over": 0.5474
    },
    "shots": {
     "home": 16.09,
@@ -14115,13 +14187,13 @@
     "home": 1.43,
     "away": 1.43,
     "line": 4.5,
-    "p_over": 0.1625
+    "p_over": 0.1626
    },
    "shots": {
     "home": 16.04,
     "away": 10.99,
     "line": 24.5,
-    "p_over": 0.6559
+    "p_over": 0.656
    },
    "shots_on_target": {
     "home": 4.64,
@@ -14410,7 +14482,7 @@
     "home": 3.17,
     "away": 4.81,
     "line": 8.5,
-    "p_over": 0.4046
+    "p_over": 0.4047
    }
   }
  },
@@ -14664,7 +14736,7 @@
     "home": 11.47,
     "away": 11.41,
     "line": 24.5,
-    "p_over": 0.3631
+    "p_over": 0.3632
    },
    "shots_on_target": {
     "home": 4.0,
@@ -15676,7 +15748,7 @@
     "home": 18.4,
     "away": 10.08,
     "line": 24.5,
-    "p_over": 0.7394
+    "p_over": 0.7393
    },
    "shots_on_target": {
     "home": 5.82,
@@ -16170,7 +16242,7 @@
     "home": 3.62,
     "away": 4.97,
     "line": 9.5,
-    "p_over": 0.3611
+    "p_over": 0.3612
    },
    "yellow_cards": {
     "home": 2.0,
@@ -16245,7 +16317,7 @@
    },
    "shots": {
     "home": 17.1,
-    "away": 19.36,
+    "away": 19.35,
     "line": 24.5,
     "p_over": 0.9651
    },
@@ -16380,7 +16452,7 @@
     "p_over": 0.6414
    },
    "shots_on_target": {
-    "home": 5.33,
+    "home": 5.32,
     "away": 4.36,
     "line": 8.5,
     "p_over": 0.6168
@@ -16564,7 +16636,7 @@
     "home": 5.01,
     "away": 3.76,
     "line": 8.5,
-    "p_over": 0.508
+    "p_over": 0.5079
    }
   }
  },
@@ -17117,7 +17189,7 @@
     "home": 6.12,
     "away": 4.71,
     "line": 9.5,
-    "p_over": 0.6237
+    "p_over": 0.6236
    },
    "yellow_cards": {
     "home": 1.91,
@@ -17129,7 +17201,7 @@
     "home": 20.24,
     "away": 17.31,
     "line": 24.5,
-    "p_over": 0.9748
+    "p_over": 0.9747
    },
    "shots_on_target": {
     "home": 6.92,
@@ -17253,7 +17325,7 @@
     "home": 1.52,
     "away": 1.69,
     "line": 4.5,
-    "p_over": 0.2215
+    "p_over": 0.2216
    },
    "shots": {
     "home": 17.51,
@@ -17844,7 +17916,7 @@
     "home": 14.06,
     "away": 9.71,
     "line": 24.5,
-    "p_over": 0.4291
+    "p_over": 0.4292
    },
    "shots_on_target": {
     "home": 4.67,
@@ -18414,7 +18486,7 @@
     "home": 5.07,
     "away": 3.25,
     "line": 8.5,
-    "p_over": 0.4498
+    "p_over": 0.4499
    }
   }
  },
@@ -18470,7 +18542,7 @@
     "p_over": 0.2331
    },
    "shots": {
-    "home": 18.9,
+    "home": 18.89,
     "away": 18.71,
     "line": 24.5,
     "p_over": 0.9752
@@ -18532,7 +18604,7 @@
     "home": 2.3,
     "away": 2.67,
     "line": 4.5,
-    "p_over": 0.5545
+    "p_over": 0.5544
    },
    "shots": {
     "home": 11.9,
@@ -19057,7 +19129,7 @@
     "home": 5.39,
     "away": 3.37,
     "line": 8.5,
-    "p_over": 0.5053
+    "p_over": 0.5054
    }
   }
  },
@@ -19122,7 +19194,7 @@
     "home": 6.49,
     "away": 5.4,
     "line": 8.5,
-    "p_over": 0.8146
+    "p_over": 0.8145
    }
   }
  },
@@ -19796,7 +19868,7 @@
     "home": 10.92,
     "away": 15.18,
     "line": 24.5,
-    "p_over": 0.5957
+    "p_over": 0.5956
    },
    "shots_on_target": {
     "home": 3.57,
@@ -19923,7 +19995,7 @@
     "p_over": 0.3735
    },
    "shots": {
-    "home": 16.44,
+    "home": 16.43,
     "away": 9.72,
     "line": 24.5,
     "p_over": 0.599
@@ -20004,6 +20076,13 @@
  "2027-03-14_Torino_Inter": {
   "h2h": [
    {
+    "date": "2026-12-13",
+    "home_team": "Inter",
+    "away_team": "Torino",
+    "home_goals": 3,
+    "away_goals": 3
+   },
+   {
     "date": "2026-04-26",
     "home_team": "Torino",
     "away_team": "Inter",
@@ -20030,13 +20109,6 @@
     "away_team": "Torino",
     "home_goals": 3,
     "away_goals": 2
-   },
-   {
-    "date": "2024-04-28",
-    "home_team": "Inter",
-    "away_team": "Torino",
-    "home_goals": 2,
-    "away_goals": 0
    }
   ],
   "stat_predictions": {
@@ -20192,7 +20264,7 @@
     "home": 5.01,
     "away": 4.49,
     "line": 8.5,
-    "p_over": 0.5955
+    "p_over": 0.5954
    }
   }
  },
@@ -20381,7 +20453,7 @@
     "home": 12.81,
     "away": 11.4,
     "line": 24.5,
-    "p_over": 0.4615
+    "p_over": 0.4616
    },
    "shots_on_target": {
     "home": 4.37,
@@ -20954,7 +21026,7 @@
     "home": 8.19,
     "away": 4.58,
     "line": 9.5,
-    "p_over": 0.7917
+    "p_over": 0.7916
    },
    "yellow_cards": {
     "home": 1.35,
@@ -21214,7 +21286,7 @@
     "home": 4.92,
     "away": 3.39,
     "line": 9.5,
-    "p_over": 0.3274
+    "p_over": 0.3275
    },
    "yellow_cards": {
     "home": 2.18,
@@ -21589,7 +21661,7 @@
     "home": 2.14,
     "away": 2.23,
     "line": 4.5,
-    "p_over": 0.4432
+    "p_over": 0.4431
    },
    "shots": {
     "home": 13.5,
@@ -21666,7 +21738,7 @@
     "home": 6.55,
     "away": 4.24,
     "line": 8.5,
-    "p_over": 0.7286
+    "p_over": 0.7285
    }
   }
  },
@@ -21728,7 +21800,7 @@
     "p_over": 0.7447
    },
    "shots_on_target": {
-    "home": 6.08,
+    "home": 6.07,
     "away": 3.77,
     "line": 8.5,
     "p_over": 0.6347
@@ -21983,13 +22055,13 @@
    },
    "shots": {
     "home": 8.91,
-    "away": 17.11,
+    "away": 17.1,
     "line": 24.5,
     "p_over": 0.5897
    },
    "shots_on_target": {
     "home": 2.68,
-    "away": 5.18,
+    "away": 5.17,
     "line": 8.5,
     "p_over": 0.3888
    }
@@ -22230,6 +22302,13 @@
  "2027-04-18_Fiorentina_Parma": {
   "h2h": [
    {
+    "date": "2026-12-13",
+    "home_team": "Parma",
+    "away_team": "Fiorentina",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
     "date": "2026-03-08",
     "home_team": "Fiorentina",
     "away_team": "Parma",
@@ -22256,13 +22335,6 @@
     "away_team": "Fiorentina",
     "home_goals": 1,
     "away_goals": 1
-   },
-   {
-    "date": "2021-03-07",
-    "home_team": "Fiorentina",
-    "away_team": "Parma",
-    "home_goals": 3,
-    "away_goals": 3
    }
   ],
   "stat_predictions": {
@@ -22295,6 +22367,13 @@
  "2027-04-18_Milan_Napoli": {
   "h2h": [
    {
+    "date": "2026-12-13",
+    "home_team": "Napoli",
+    "away_team": "Milan",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
     "date": "2026-04-06",
     "home_team": "Napoli",
     "away_team": "Milan",
@@ -22321,13 +22400,6 @@
     "away_team": "Napoli",
     "home_goals": 0,
     "away_goals": 2
-   },
-   {
-    "date": "2024-02-11",
-    "home_team": "Milan",
-    "away_team": "Napoli",
-    "home_goals": 1,
-    "away_goals": 0
    }
   ],
   "stat_predictions": {
@@ -22425,6 +22497,13 @@
  "2027-04-18_Roma_Lazio": {
   "h2h": [
    {
+    "date": "2026-12-13",
+    "home_team": "Lazio",
+    "away_team": "Roma",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
     "date": "2026-05-17",
     "home_team": "Roma",
     "away_team": "Lazio",
@@ -22450,13 +22529,6 @@
     "home_team": "Roma",
     "away_team": "Lazio",
     "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-04-06",
-    "home_team": "Roma",
-    "away_team": "Lazio",
-    "home_goals": 1,
     "away_goals": 0
    }
   ],
@@ -22790,13 +22862,13 @@
     "home": 5.82,
     "away": 5.1,
     "line": 9.5,
-    "p_over": 0.6331
+    "p_over": 0.633
    },
    "yellow_cards": {
     "home": 1.79,
     "away": 2.47,
     "line": 4.5,
-    "p_over": 0.4214
+    "p_over": 0.4213
    },
    "shots": {
     "home": 18.39,
@@ -22867,7 +22939,7 @@
     "home": 14.91,
     "away": 11.57,
     "line": 24.5,
-    "p_over": 0.6205
+    "p_over": 0.6204
    },
    "shots_on_target": {
     "home": 4.74,
@@ -22991,7 +23063,7 @@
     "home": 1.64,
     "away": 2.32,
     "line": 4.5,
-    "p_over": 0.3634
+    "p_over": 0.3633
    },
    "shots": {
     "home": 16.23,
@@ -23244,7 +23316,7 @@
     "home": 1.23,
     "away": 1.54,
     "line": 4.5,
-    "p_over": 0.1481
+    "p_over": 0.1482
    },
    "shots": {
     "home": 12.4,
@@ -23627,7 +23699,7 @@
     "home": 2.35,
     "away": 2.4,
     "line": 4.5,
-    "p_over": 0.5132
+    "p_over": 0.5131
    },
    "shots": {
     "home": 13.12,
@@ -23813,7 +23885,7 @@
     "home": 5.76,
     "away": 7.02,
     "line": 8.5,
-    "p_over": 0.8674
+    "p_over": 0.8673
    }
   }
  },
@@ -23866,7 +23938,7 @@
     "home": 1.5,
     "away": 1.42,
     "line": 4.5,
-    "p_over": 0.172
+    "p_over": 0.1721
    },
    "shots": {
     "home": 15.26,
@@ -23937,7 +24009,7 @@
     "home": 14.58,
     "away": 11.05,
     "line": 24.5,
-    "p_over": 0.5638
+    "p_over": 0.5637
    },
    "shots_on_target": {
     "home": 4.21,
@@ -24073,7 +24145,7 @@
     "home": 7.02,
     "away": 6.2,
     "line": 8.5,
-    "p_over": 0.8887
+    "p_over": 0.8886
    }
   }
  },
@@ -24327,7 +24399,7 @@
     "home": 17.85,
     "away": 10.25,
     "line": 24.5,
-    "p_over": 0.719
+    "p_over": 0.7189
    },
    "shots_on_target": {
     "home": 6.69,
@@ -24626,7 +24698,7 @@
     "home": 5.77,
     "away": 4.98,
     "line": 9.5,
-    "p_over": 0.6153
+    "p_over": 0.6152
    },
    "yellow_cards": {
     "home": 2.07,
@@ -25015,7 +25087,7 @@
     "home": 1.82,
     "away": 2.24,
     "line": 4.5,
-    "p_over": 0.3828
+    "p_over": 0.3827
    },
    "shots": {
     "home": 12.04,
@@ -25131,7 +25203,7 @@
     "home": 1.47,
     "away": 1.84,
     "line": 4.5,
-    "p_over": 0.2394
+    "p_over": 0.2395
    },
    "shots": {
     "home": 17.37,
@@ -25259,7 +25331,7 @@
     "home": 5.96,
     "away": 3.35,
     "line": 8.5,
-    "p_over": 0.5734
+    "p_over": 0.5733
    }
   }
  },
@@ -26157,7 +26229,7 @@
     "home": 2.28,
     "away": 3.23,
     "line": 4.5,
-    "p_over": 0.6442
+    "p_over": 0.6441
    },
    "shots": {
     "home": 13.23,
