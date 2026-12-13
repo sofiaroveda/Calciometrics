@@ -50,17 +50,29 @@
  {
   "position": 5,
   "team": "Como",
-  "played": 14,
-  "won": 9,
+  "played": 15,
+  "won": 10,
   "drawn": 2,
   "lost": 3,
-  "goals_for": 23,
-  "goals_against": 12,
-  "goal_diff": 11,
-  "points": 29
+  "goals_for": 25,
+  "goals_against": 13,
+  "goal_diff": 12,
+  "points": 32
  },
  {
   "position": 6,
+  "team": "Frosinone",
+  "played": 15,
+  "won": 8,
+  "drawn": 3,
+  "lost": 4,
+  "goals_for": 35,
+  "goals_against": 26,
+  "goal_diff": 9,
+  "points": 27
+ },
+ {
+  "position": 7,
   "team": "Juventus",
   "played": 14,
   "won": 7,
@@ -72,27 +84,15 @@
   "points": 24
  },
  {
-  "position": 7,
-  "team": "Frosinone",
-  "played": 14,
-  "won": 7,
-  "drawn": 3,
-  "lost": 4,
-  "goals_for": 32,
-  "goals_against": 24,
-  "goal_diff": 8,
-  "points": 24
- },
- {
   "position": 8,
   "team": "Bologna",
-  "played": 14,
+  "played": 15,
   "won": 6,
   "drawn": 4,
-  "lost": 4,
-  "goals_for": 18,
-  "goals_against": 15,
-  "goal_diff": 3,
+  "lost": 5,
+  "goals_for": 19,
+  "goals_against": 17,
+  "goal_diff": 2,
   "points": 22
  },
  {
@@ -134,14 +134,14 @@
  {
   "position": 12,
   "team": "Cagliari",
-  "played": 14,
+  "played": 15,
   "won": 5,
-  "drawn": 1,
+  "drawn": 2,
   "lost": 8,
   "goals_for": 11,
   "goals_against": 21,
   "goal_diff": -10,
-  "points": 16
+  "points": 17
  },
  {
   "position": 13,
@@ -158,13 +158,13 @@
  {
   "position": 14,
   "team": "Lecce",
-  "played": 14,
+  "played": 15,
   "won": 4,
   "drawn": 1,
-  "lost": 9,
+  "lost": 10,
   "goals_for": 14,
-  "goals_against": 27,
-  "goal_diff": -13,
+  "goals_against": 28,
+  "goal_diff": -14,
   "points": 13
  },
  {
@@ -193,38 +193,38 @@
  },
  {
   "position": 17,
-  "team": "Venezia",
-  "played": 14,
+  "team": "Sassuolo",
+  "played": 15,
   "won": 3,
-  "drawn": 1,
+  "drawn": 3,
+  "lost": 9,
+  "goals_for": 18,
+  "goals_against": 33,
+  "goal_diff": -15,
+  "points": 12
+ },
+ {
+  "position": 18,
+  "team": "Venezia",
+  "played": 15,
+  "won": 3,
+  "drawn": 2,
   "lost": 10,
   "goals_for": 10,
   "goals_against": 26,
   "goal_diff": -16,
-  "points": 10
- },
- {
-  "position": 18,
-  "team": "Sassuolo",
-  "played": 14,
-  "won": 2,
-  "drawn": 3,
-  "lost": 9,
-  "goals_for": 17,
-  "goals_against": 33,
-  "goal_diff": -16,
-  "points": 9
+  "points": 11
  },
  {
   "position": 19,
   "team": "Udinese",
-  "played": 14,
+  "played": 15,
   "won": 2,
   "drawn": 3,
-  "lost": 9,
-  "goals_for": 14,
-  "goals_against": 30,
-  "goal_diff": -16,
+  "lost": 10,
+  "goals_for": 16,
+  "goals_against": 33,
+  "goal_diff": -17,
   "points": 9
  },
  {

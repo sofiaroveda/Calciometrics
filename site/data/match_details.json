@@ -10573,7 +10573,7 @@
    "away_xg": 0.92
   },
   "scorers": null,
-  "report": "Monza stunned Como 2–0. A real upset: our model gave Monza only a 14% chance. Monza had 11 shots (4 on target) to Como's 14 (3). After the round, Monza's relegation chance went from 46% to 31%, and Como's title chance from 8% to 5%."
+  "report": "Monza stunned Como 2–0. A real upset: our model gave Monza only a 14% chance. Monza had 11 shots (4 on target) to Como's 14 (3). After the round, Monza's relegation chance went from 46% to 30%, and Como's title chance from 8% to 4%."
  },
  "2026-12-05_Frosinone_Inter": {
   "h2h": [
@@ -11218,6 +11218,324 @@
   "scorers": null,
   "report": "Fiorentina beat Cagliari 3–1. It went to form: our model made Fiorentina favourites at 46%. Fiorentina had 27 shots (11 on target) to Cagliari's 5 (3). A deserved win on the chances created (expected goals: Fiorentina 3.3, Cagliari 0.3). Cagliari finished with ten men. After the round, Fiorentina's relegation chance went from 13% to 9%."
  },
+ "2026-12-11_Udinese_Frosinone": {
+  "h2h": [
+   {
+    "date": "2024-05-26",
+    "home_team": "Frosinone",
+    "away_team": "Udinese",
+    "home_goals": 0,
+    "away_goals": 1
+   },
+   {
+    "date": "2023-09-02",
+    "home_team": "Udinese",
+    "away_team": "Frosinone",
+    "home_goals": 0,
+    "away_goals": 0
+   },
+   {
+    "date": "2019-05-12",
+    "home_team": "Frosinone",
+    "away_team": "Udinese",
+    "home_goals": 1,
+    "away_goals": 3
+   },
+   {
+    "date": "2018-12-22",
+    "home_team": "Udinese",
+    "away_team": "Frosinone",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2016-03-06",
+    "home_team": "Frosinone",
+    "away_team": "Udinese",
+    "home_goals": 2,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.69,
+    "away": 6.59,
+    "line": 9.5,
+    "p_over": 0.7556
+   },
+   "yellow_cards": {
+    "home": 2.13,
+    "away": 1.55,
+    "line": 4.5,
+    "p_over": 0.3101
+   },
+   "shots": {
+    "home": 18.87,
+    "away": 18.62,
+    "line": 24.5,
+    "p_over": 0.9743
+   },
+   "shots_on_target": {
+    "home": 5.68,
+    "away": 5.89,
+    "line": 8.5,
+    "p_over": 0.7926
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Frosinone edged past Udinese 3–2 away from home. It went to form: our model made Frosinone favourites at 49%."
+ },
+ "2026-12-12_Cagliari_Venezia": {
+  "h2h": [
+   {
+    "date": "2025-05-18",
+    "home_team": "Cagliari",
+    "away_team": "Venezia",
+    "home_goals": 3,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-12-22",
+    "home_team": "Venezia",
+    "away_team": "Cagliari",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
+    "date": "2022-05-22",
+    "home_team": "Venezia",
+    "away_team": "Cagliari",
+    "home_goals": 0,
+    "away_goals": 0
+   },
+   {
+    "date": "2021-10-01",
+    "home_team": "Cagliari",
+    "away_team": "Venezia",
+    "home_goals": 1,
+    "away_goals": 1
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.53,
+    "away": 4.08,
+    "line": 9.5,
+    "p_over": 0.4867
+   },
+   "yellow_cards": {
+    "home": 1.44,
+    "away": 1.74,
+    "line": 4.5,
+    "p_over": 0.2159
+   },
+   "shots": {
+    "home": 13.18,
+    "away": 14.56,
+    "line": 24.5,
+    "p_over": 0.6982
+   },
+   "shots_on_target": {
+    "home": 4.69,
+    "away": 3.92,
+    "line": 8.5,
+    "p_over": 0.4867
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Cagliari and Venezia played out a goalless draw. Cagliari were favourites (49%) but couldn't find a winner."
+ },
+ "2026-12-12_Lecce_Sassuolo": {
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "home_team": "Sassuolo",
+    "away_team": "Lecce",
+    "home_goals": 2,
+    "away_goals": 3
+   },
+   {
+    "date": "2025-10-18",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "home_goals": 0,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-04-21",
+    "home_team": "Sassuolo",
+    "away_team": "Lecce",
+    "home_goals": 0,
+    "away_goals": 3
+   },
+   {
+    "date": "2023-10-06",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2023-02-25",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "home_goals": 0,
+    "away_goals": 1
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.69,
+    "away": 4.29,
+    "line": 9.5,
+    "p_over": 0.5304
+   },
+   "yellow_cards": {
+    "home": 1.89,
+    "away": 1.84,
+    "line": 4.5,
+    "p_over": 0.3202
+   },
+   "shots": {
+    "home": 14.72,
+    "away": 11.11,
+    "line": 24.5,
+    "p_over": 0.5767
+   },
+   "shots_on_target": {
+    "home": 4.7,
+    "away": 3.94,
+    "line": 8.5,
+    "p_over": 0.4911
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Sassuolo edged past Lecce 1–0 away from home. It went to form: our model made Sassuolo narrow favourites at 38%."
+ },
+ "2026-12-12_Como_Bologna": {
+  "h2h": [
+   {
+    "date": "2026-01-10",
+    "home_team": "Como",
+    "away_team": "Bologna",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-08-30",
+    "home_team": "Bologna",
+    "away_team": "Como",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-02-01",
+    "home_team": "Bologna",
+    "away_team": "Como",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-09-14",
+    "home_team": "Como",
+    "away_team": "Bologna",
+    "home_goals": 2,
+    "away_goals": 2
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 4.77,
+    "away": 3.13,
+    "line": 9.5,
+    "p_over": 0.2786
+   },
+   "yellow_cards": {
+    "home": 2.07,
+    "away": 2.25,
+    "line": 4.5,
+    "p_over": 0.4323
+   },
+   "shots": {
+    "home": 14.09,
+    "away": 9.1,
+    "line": 24.5,
+    "p_over": 0.3857
+   },
+   "shots_on_target": {
+    "home": 4.59,
+    "away": 2.98,
+    "line": 8.5,
+    "p_over": 0.3501
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Como edged past Bologna 2–1. It went to form: our model made Como favourites at 52%."
+ },
  "2026-12-13_Atalanta_Genoa": {
   "h2h": [
    {
@@ -11280,122 +11598,6 @@
     "away": 3.38,
     "line": 8.5,
     "p_over": 0.5148
-   }
-  }
- },
- "2026-12-13_Cagliari_Venezia": {
-  "h2h": [
-   {
-    "date": "2025-05-18",
-    "home_team": "Cagliari",
-    "away_team": "Venezia",
-    "home_goals": 3,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-12-22",
-    "home_team": "Venezia",
-    "away_team": "Cagliari",
-    "home_goals": 2,
-    "away_goals": 1
-   },
-   {
-    "date": "2022-05-22",
-    "home_team": "Venezia",
-    "away_team": "Cagliari",
-    "home_goals": 0,
-    "away_goals": 0
-   },
-   {
-    "date": "2021-10-01",
-    "home_team": "Cagliari",
-    "away_team": "Venezia",
-    "home_goals": 1,
-    "away_goals": 1
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.53,
-    "away": 4.08,
-    "line": 9.5,
-    "p_over": 0.4867
-   },
-   "yellow_cards": {
-    "home": 1.44,
-    "away": 1.74,
-    "line": 4.5,
-    "p_over": 0.2159
-   },
-   "shots": {
-    "home": 13.18,
-    "away": 14.55,
-    "line": 24.5,
-    "p_over": 0.6981
-   },
-   "shots_on_target": {
-    "home": 4.69,
-    "away": 3.92,
-    "line": 8.5,
-    "p_over": 0.4867
-   }
-  }
- },
- "2026-12-13_Como_Bologna": {
-  "h2h": [
-   {
-    "date": "2026-01-10",
-    "home_team": "Como",
-    "away_team": "Bologna",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-08-30",
-    "home_team": "Bologna",
-    "away_team": "Como",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-02-01",
-    "home_team": "Bologna",
-    "away_team": "Como",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-09-14",
-    "home_team": "Como",
-    "away_team": "Bologna",
-    "home_goals": 2,
-    "away_goals": 2
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 4.77,
-    "away": 3.13,
-    "line": 9.5,
-    "p_over": 0.2786
-   },
-   "yellow_cards": {
-    "home": 2.07,
-    "away": 2.25,
-    "line": 4.5,
-    "p_over": 0.4323
-   },
-   "shots": {
-    "home": 14.09,
-    "away": 9.1,
-    "line": 24.5,
-    "p_over": 0.3859
-   },
-   "shots_on_target": {
-    "home": 4.59,
-    "away": 2.98,
-    "line": 8.5,
-    "p_over": 0.3501
    }
   }
  },
@@ -11594,71 +11796,6 @@
    }
   }
  },
- "2026-12-13_Lecce_Sassuolo": {
-  "h2h": [
-   {
-    "date": "2026-05-17",
-    "home_team": "Sassuolo",
-    "away_team": "Lecce",
-    "home_goals": 2,
-    "away_goals": 3
-   },
-   {
-    "date": "2025-10-18",
-    "home_team": "Lecce",
-    "away_team": "Sassuolo",
-    "home_goals": 0,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-04-21",
-    "home_team": "Sassuolo",
-    "away_team": "Lecce",
-    "home_goals": 0,
-    "away_goals": 3
-   },
-   {
-    "date": "2023-10-06",
-    "home_team": "Lecce",
-    "away_team": "Sassuolo",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2023-02-25",
-    "home_team": "Lecce",
-    "away_team": "Sassuolo",
-    "home_goals": 0,
-    "away_goals": 1
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.69,
-    "away": 4.29,
-    "line": 9.5,
-    "p_over": 0.5304
-   },
-   "yellow_cards": {
-    "home": 1.89,
-    "away": 1.84,
-    "line": 4.5,
-    "p_over": 0.3202
-   },
-   "shots": {
-    "home": 14.71,
-    "away": 11.11,
-    "line": 24.5,
-    "p_over": 0.5766
-   },
-   "shots_on_target": {
-    "home": 4.7,
-    "away": 3.94,
-    "line": 8.5,
-    "p_over": 0.4911
-   }
-  }
- },
  "2026-12-13_Napoli_Milan": {
   "h2h": [
    {
@@ -11786,71 +11923,6 @@
     "away": 4.41,
     "line": 8.5,
     "p_over": 0.4152
-   }
-  }
- },
- "2026-12-13_Udinese_Frosinone": {
-  "h2h": [
-   {
-    "date": "2024-05-26",
-    "home_team": "Frosinone",
-    "away_team": "Udinese",
-    "home_goals": 0,
-    "away_goals": 1
-   },
-   {
-    "date": "2023-09-02",
-    "home_team": "Udinese",
-    "away_team": "Frosinone",
-    "home_goals": 0,
-    "away_goals": 0
-   },
-   {
-    "date": "2019-05-12",
-    "home_team": "Frosinone",
-    "away_team": "Udinese",
-    "home_goals": 1,
-    "away_goals": 3
-   },
-   {
-    "date": "2018-12-22",
-    "home_team": "Udinese",
-    "away_team": "Frosinone",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2016-03-06",
-    "home_team": "Frosinone",
-    "away_team": "Udinese",
-    "home_goals": 2,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.69,
-    "away": 6.59,
-    "line": 9.5,
-    "p_over": 0.7556
-   },
-   "yellow_cards": {
-    "home": 2.13,
-    "away": 1.55,
-    "line": 4.5,
-    "p_over": 0.3101
-   },
-   "shots": {
-    "home": 18.87,
-    "away": 18.61,
-    "line": 24.5,
-    "p_over": 0.9743
-   },
-   "shots_on_target": {
-    "home": 5.68,
-    "away": 5.89,
-    "line": 8.5,
-    "p_over": 0.7925
    }
   }
  },
@@ -16875,6 +16947,13 @@
  "2027-02-14_Bologna_Como": {
   "h2h": [
    {
+    "date": "2026-12-12",
+    "home_team": "Como",
+    "away_team": "Bologna",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
     "date": "2026-01-10",
     "home_team": "Como",
     "away_team": "Bologna",
@@ -18088,6 +18167,13 @@
  },
  "2027-02-21_Venezia_Cagliari": {
   "h2h": [
+   {
+    "date": "2026-12-12",
+    "home_team": "Cagliari",
+    "away_team": "Venezia",
+    "home_goals": 0,
+    "away_goals": 0
+   },
    {
     "date": "2025-05-18",
     "home_team": "Cagliari",
@@ -20828,6 +20914,13 @@
  "2027-04-04_Frosinone_Udinese": {
   "h2h": [
    {
+    "date": "2026-12-11",
+    "home_team": "Udinese",
+    "away_team": "Frosinone",
+    "home_goals": 2,
+    "away_goals": 3
+   },
+   {
     "date": "2024-05-26",
     "home_team": "Frosinone",
     "away_team": "Udinese",
@@ -20854,13 +20947,6 @@
     "away_team": "Frosinone",
     "home_goals": 1,
     "away_goals": 1
-   },
-   {
-    "date": "2016-03-06",
-    "home_team": "Frosinone",
-    "away_team": "Udinese",
-    "home_goals": 2,
-    "away_goals": 0
    }
   ],
   "stat_predictions": {
@@ -22404,6 +22490,13 @@
  "2027-04-18_Sassuolo_Lecce": {
   "h2h": [
    {
+    "date": "2026-12-12",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "home_goals": 0,
+    "away_goals": 1
+   },
+   {
     "date": "2026-05-17",
     "home_team": "Sassuolo",
     "away_team": "Lecce",
@@ -22429,13 +22522,6 @@
     "home_team": "Lecce",
     "away_team": "Sassuolo",
     "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2023-02-25",
-    "home_team": "Lecce",
-    "away_team": "Sassuolo",
-    "home_goals": 0,
     "away_goals": 1
    }
   ],
