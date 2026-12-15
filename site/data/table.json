@@ -74,17 +74,29 @@
  {
   "position": 7,
   "team": "Juventus",
-  "played": 14,
+  "played": 15,
   "won": 7,
   "drawn": 3,
-  "lost": 4,
-  "goals_for": 23,
-  "goals_against": 15,
-  "goal_diff": 8,
+  "lost": 5,
+  "goals_for": 24,
+  "goals_against": 17,
+  "goal_diff": 7,
   "points": 24
  },
  {
   "position": 8,
+  "team": "Atalanta",
+  "played": 15,
+  "won": 6,
+  "drawn": 4,
+  "lost": 5,
+  "goals_for": 28,
+  "goals_against": 27,
+  "goal_diff": 1,
+  "points": 22
+ },
+ {
+  "position": 9,
   "team": "Bologna",
   "played": 15,
   "won": 6,
@@ -96,7 +108,7 @@
   "points": 22
  },
  {
-  "position": 9,
+  "position": 10,
   "team": "Napoli",
   "played": 15,
   "won": 5,
@@ -108,27 +120,15 @@
   "points": 20
  },
  {
-  "position": 10,
-  "team": "Atalanta",
-  "played": 14,
-  "won": 5,
-  "drawn": 4,
-  "lost": 5,
-  "goals_for": 25,
-  "goals_against": 27,
-  "goal_diff": -2,
-  "points": 19
- },
- {
   "position": 11,
   "team": "Genoa",
-  "played": 14,
+  "played": 15,
   "won": 5,
   "drawn": 2,
-  "lost": 7,
+  "lost": 8,
   "goals_for": 15,
-  "goals_against": 22,
-  "goal_diff": -7,
+  "goals_against": 25,
+  "goal_diff": -10,
   "points": 17
  },
  {
@@ -157,6 +157,18 @@
  },
  {
   "position": 14,
+  "team": "Monza",
+  "played": 15,
+  "won": 5,
+  "drawn": 1,
+  "lost": 9,
+  "goals_for": 24,
+  "goals_against": 30,
+  "goal_diff": -6,
+  "points": 16
+ },
+ {
+  "position": 15,
   "team": "Lecce",
   "played": 15,
   "won": 4,
@@ -165,18 +177,6 @@
   "goals_for": 14,
   "goals_against": 28,
   "goal_diff": -14,
-  "points": 13
- },
- {
-  "position": 15,
-  "team": "Monza",
-  "played": 14,
-  "won": 4,
-  "drawn": 1,
-  "lost": 9,
-  "goals_for": 22,
-  "goals_against": 29,
-  "goal_diff": -7,
   "points": 13
  },
  {
