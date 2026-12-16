@@ -61,7 +61,7 @@ function scorersBlock(match, scorers) {
       byPlayer.set(g.player, [...(byPlayer.get(g.player) ?? []), label]);
     }
     if (!byPlayer.size) col.append(el("div", "muted small", "–"));
-    for (const [player, minutes] of byPlayer) col.append(el("div", "scorer", `⚽ ${player} ${minutes.join(", ")}`));
+    for (const [player, minutes] of byPlayer) col.append(el("div", "scorer", `${player} ${minutes.join(", ")}`));
     grid.append(col);
   }
   return grid;

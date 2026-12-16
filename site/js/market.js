@@ -19,11 +19,9 @@ function renderMovers(metric) {
     if (Math.round(delta * 100) === 0) continue;
     const card = el("a", "point mover");
     card.href = `team.html?team=${encodeURIComponent(team)}`;
-    const icon = el("span", "point-icon", delta > 0 ? "📈" : "📉");
-    icon.setAttribute("aria-hidden", "true");
     const headline = el("div", "point-headline");
     headline.append(team, " ", changeBadge(prev.teams[team]?.[m.key] ?? 0, last.teams[team][m.key], m.goodIfUp));
-    card.append(icon, el("div", "point-kicker", `${kicker} · ${m.label}`), headline,
+    card.append(el("div", "point-kicker", `${kicker} · ${m.label}`), headline,
       el("div", "point-detail", `${price(prev.teams[team]?.[m.key] ?? 0)} → ${price(last.teams[team][m.key])} since ${prev.label === "Start" ? "the start of the season" : `after ${prev.label}`}`));
     container.append(card);
   }

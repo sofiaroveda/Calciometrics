@@ -38,12 +38,11 @@ function sentence(match) {
 // ---------- Headline cards ----------
 
 function renderHeadlines(rated, upsets) {
-  const cards = [];
+  // One strip of big numbers: the value first, then what it is, then one line of detail
+  const stats = [];
   const [top] = rated;
-  cards.push(["⚡", "Biggest upset", `${top.home_team} ${top.home_goals}–${top.away_goals} ${top.away_team}`,
-    `${oneIn(chanceOfResult(top))}. ${sentence(top)}.`]);
-  cards.push(["🎲", "Upsets so far", `${upsets.length} of ${rated.length} results`,
-    "Results we gave less than a 1-in-4 chance."]);
+  stats.push([oneIn(chanceOfResult(top)), "Biggest upset", `${top.home_team} ${top.home_goals}–${top.away_goals} ${top.away_team}`]);
+  stats.push([`${upsets.length}`, "Upsets so far", `of ${rated.length} results, each under a 1-in-4 chance`]);
 
   // Matchdays with (almost) all games played: the wildest and calmest by average chance of what happened
   const byMatchday = new Map();
@@ -53,19 +52,15 @@ function renderHeadlines(rated, upsets) {
   if (days.length >= 2) {
     const wild = days.reduce((a, b) => (b.avg < a.avg ? b : a));
     const calm = days.reduce((a, b) => (b.avg > a.avg ? b : a));
-    cards.push(["🌪️", "Wildest matchday", `Matchday ${wild.md}`,
-      `On average we gave what happened only a ${percent(wild.avg)} chance.`]);
-    cards.push(["🧘", "Most predictable", `Matchday ${calm.md}`,
-      `On average we gave what happened a ${percent(calm.avg)} chance.`]);
+    stats.push([`MD ${wild.md}`, "Wildest matchday", `on average we gave what happened ${percent(wild.avg)}`]);
+    stats.push([`MD ${calm.md}`, "Most predictable", `on average we gave what happened ${percent(calm.avg)}`]);
   }
 
-  const grid = document.getElementById("headlines");
-  for (const [icon, kicker, headline, detail] of cards) {
-    const card = el("article", "point");
-    const iconEl = el("span", "point-icon", icon);
-    iconEl.setAttribute("aria-hidden", "true");
-    card.append(iconEl, el("div", "point-kicker", kicker), el("div", "point-headline", headline), el("div", "point-detail", detail));
-    grid.append(card);
+  const strip = document.getElementById("headlines");
+  for (const [value, label, detail] of stats) {
+    const box = el("div", "stat");
+    box.append(el("div", "stat-label", label), el("div", "stat-value", value), el("div", "stat-label small", detail));
+    strip.append(box);
   }
 }
 

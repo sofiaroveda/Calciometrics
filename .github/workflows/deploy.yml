@@ -60,7 +60,10 @@ jobs:
         with:
           path: site
       # GitHub's publishing service sometimes can't find the files it was just given
-      # ("No artifacts named github-pages"). If so, wait a minute and try once more.
+      # ("No artifacts named github-pages"). Give it a moment first; if it still fails,
+      # wait a minute and try once more.
+      - name: Give GitHub a moment to register the upload
+        run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v5
         continue-on-error: true

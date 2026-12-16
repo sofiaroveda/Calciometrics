@@ -97,6 +97,16 @@ function shock(games) {
   return rated.length ? rated.reduce((a, b) => (b.chance < a.chance ? b : a)) : null;
 }
 
+/** Where a result ranks among the season's upsets so far (the Upsets page's order), e.g. "the 3rd biggest of the season". */
+function seasonRank(match) {
+  const chance = (m) => probs(m, MAIN)[OUTCOME[m.result]];
+  const played = data.matches.filter((m) => m.status === "played" && probs(m, MAIN));
+  const rank = played.filter((m) => chance(m) < chance(match)).length + 1;
+  if (rank === 1) return "the biggest upset of the season so far";
+  const suffix = rank % 10 === 1 && rank !== 11 ? "st" : rank % 10 === 2 && rank !== 12 ? "nd" : rank % 10 === 3 && rank !== 13 ? "rd" : "th";
+  return `the ${rank}${suffix} biggest of the season so far`;
+}
+
 /** Right picks and probability score for our model and the bookmakers, on the matchday's games. */
 function scorecard(games) {
   const both = games.filter((m) => probs(m, MAIN) && probs(m, MARKET));
@@ -237,8 +247,8 @@ function render(n) {
     const m = surprise.m;
     if (surprise.chance < SHOCK_BELOW) tiles.push({ label: "The shock", big: oneIn(surprise.chance), small: scoreLine(m) });
     stories.push(surprise.chance < SHOCK_BELOW
-      ? story("The shock", `${scoreLine(m)}.`, `We gave ${chanceOf(m, OUTCOME[m.result], surprise.chance)}: a ${oneIn(surprise.chance)} result.`,
-        { text: "Match report →", href: matchUrl(m) })
+      ? story("The shock", `${scoreLine(m)}.`, `We gave ${chanceOf(m, OUTCOME[m.result], surprise.chance)}: a ${oneIn(surprise.chance)} result, ${seasonRank(m)}.`,
+        { text: "All the season's upsets →", href: "upsets.html" })
       : story("No real shocks", "Everything went roughly to plan.",
         `The least likely result was ${scoreLine(m)}, and even that we gave a ${percent(surprise.chance)} chance.`));
   }
