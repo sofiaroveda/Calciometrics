@@ -1,10 +1,10 @@
 // Team page (team.html?team=Inter): the team's "share price" over the season, its biggest
-// moves, form, ratings, next matches and results.
+// moves, form, over/underperformance, ratings, next matches and results.
 import { loadData, el, formatDate, percent, probs, enableTooltips, showError } from "./common.js";
 import { kitBadge } from "./teams.js";
 import { matchUrl } from "./match.js";
-import { METRICS, price, changeBadge, series, teamLink } from "./stocks.js";
-import { priceChart } from "./chart.js";
+import { METRICS, price, changeBadge, series } from "./stocks.js";
+import { priceChart, pointsChart } from "./chart.js";
 
 const MAIN = "dc"; // our prediction = the goals model
 
@@ -129,6 +129,107 @@ function renderForm(team, matches) {
   if (!played.length) results.append(el("li", "muted", "No matches played yet."));
 }
 
+// ---------- Over or underperforming? ----------
+
+/** Points from one game, from the team's point of view. */
+const pointsFrom = (team, m) => ({ W: 3, D: 1, L: 0 })[outcomeFor(team, m)];
+
+/** Points our model expected before kick-off: 3 × chance of winning + 1 × chance of a draw. */
+function expectedPoints(team, m) {
+  const p = probs(m, MAIN);
+  return 3 * (m.home_team === team ? p.home : p.away) + p.draw;
+}
+
+/** Season totals for one team: points vs expected points, and goals vs xG (real chances, from the match stats). */
+function performance(team, matches, details) {
+  const played = matches.filter((m) => m.status === "played" && (m.home_team === team || m.away_team === team) && probs(m, MAIN))
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const totals = { team, games: played, points: 0, expected: 0, goalsFor: 0, goalsAgainst: 0, xgFor: 0, xgAgainst: 0, xgGames: 0, rows: [] };
+  for (const m of played) {
+    const home = m.home_team === team;
+    totals.points += pointsFrom(team, m);
+    totals.expected += expectedPoints(team, m);
+    const stats = details[m.match_id]?.stats;
+    if (stats?.home_xg != null) { // goals vs xG only where xG is known, so the two compare like for like
+      totals.goalsFor += home ? m.home_goals : m.away_goals;
+      totals.goalsAgainst += home ? m.away_goals : m.home_goals;
+      totals.xgFor += home ? stats.home_xg : stats.away_xg;
+      totals.xgAgainst += home ? stats.away_xg : stats.home_xg;
+      totals.xgGames += 1;
+    }
+    const opponent = home ? m.away_team : m.home_team;
+    totals.rows.push({
+      label: String(m.matchday), actual: totals.points, expected: totals.expected,
+      tip: `MD ${m.matchday}, ${home ? "vs" : "at"} ${opponent} (${resultText(team, m)}): ${totals.points} points won, ${totals.expected.toFixed(1)} expected`,
+    });
+  }
+  return totals;
+}
+
+const signed = (x, digits = 1) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(digits)}`;
+
+/** The headline sentence: how far ahead or behind, and where that ranks in the league. */
+function luckVerdict(me, all) {
+  const gap = me.points - me.expected;
+  const rank = [...all].sort((a, b) => (b.points - b.expected) - (a.points - a.expected)).findIndex((t) => t.team === me.team) + 1;
+  if (Math.abs(gap) < 1.5) {
+    return `${me.team} have about the points our predictions expected (${me.points}, against ${me.expected.toFixed(1)}): results match how good we think they are.`;
+  }
+  const where = gap > 0
+    ? (rank <= 3 ? `, the ${rank === 1 ? "biggest" : `${ordinal(rank)} biggest`} overperformance in Serie A` : "")
+    : (rank >= all.length - 2 ? `, the ${rank === all.length ? "biggest" : `${ordinal(all.length - rank + 1)} biggest`} underperformance in Serie A` : "");
+  return gap > 0
+    ? `${me.team} have ${Math.abs(gap).toFixed(1)} more points than our pre-match predictions expected${where}. Either they're better than we think, or results have gone their way.`
+    : `${me.team} have ${Math.abs(gap).toFixed(1)} fewer points than our pre-match predictions expected${where}. Either they're weaker than we think, or results haven't gone their way.`;
+}
+
+/** What the xG says: are they finishing their chances, and is their goalkeeper stopping more than expected? */
+function xgVerdict(me) {
+  if (!me.xgGames) return "";
+  const finishing = me.goalsFor - me.xgFor;
+  const defending = me.xgAgainst - me.goalsAgainst; // positive = conceded fewer than the chances were worth
+  const part = (x, good, bad) => (Math.abs(x) < 2 ? null : x > 0 ? good(Math.abs(x)) : bad(Math.abs(x)));
+  const bits = [
+    part(finishing, (d) => `scored ${d.toFixed(1)} more goals than their chances were worth`, (d) => `scored ${d.toFixed(1)} fewer goals than their chances were worth`),
+    part(defending, (d) => `conceded ${d.toFixed(1)} fewer than the chances against them`, (d) => `conceded ${d.toFixed(1)} more than the chances against them`),
+  ].filter(Boolean);
+  if (!bits.length) return "Goals scored and conceded are close to what their chances were worth (xG), so the finishing isn't unusually hot or cold.";
+  return `By xG, the quality of chances, they've ${bits.join(" and ")}. That kind of gap tends to even out over a season.`;
+}
+
+function renderLuck(team, matches, details, teams) {
+  const all = teams.map((t) => performance(t, matches, details));
+  const me = all.find((t) => t.team === team);
+  const section = document.getElementById("luck");
+  if (!me.games.length) {
+    section.replaceChildren(el("p", "muted", "No matches played yet."));
+    return;
+  }
+  const strip = el("div", "stats strip");
+  const box = (label, value, detail, good) => {
+    const b = el("div", "stat");
+    const v = el("div", "stat-value", value);
+    v.append(" ", el("span", `perf-gap ${good == null ? "" : good ? "good" : "bad"}`, detail));
+    b.append(el("div", "stat-label", label), v);
+    return b;
+  };
+  const gap = me.points - me.expected;
+  strip.append(box("Points · expected " + me.expected.toFixed(1), String(me.points), signed(gap), Math.abs(gap) < 1.5 ? null : gap > 0));
+  if (me.xgGames) {
+    const f = me.goalsFor - me.xgFor, a = me.goalsAgainst - me.xgAgainst;
+    strip.append(
+      box("Goals scored · xG " + me.xgFor.toFixed(1), String(me.goalsFor), signed(f), Math.abs(f) < 2 ? null : f > 0),
+      box("Goals conceded · xG " + me.xgAgainst.toFixed(1), String(me.goalsAgainst), signed(a), Math.abs(a) < 2 ? null : a < 0),
+    );
+  }
+  const chart = el("div", "chart-card");
+  const legend = el("div", "points-legend small muted");
+  legend.append(el("span", "key actual", "Points won"), el("span", "key expected", "Points we expected"));
+  section.replaceChildren(el("p", "perf-verdict", luckVerdict(me, all)), strip, chart, legend, el("p", "muted small", xgVerdict(me)));
+  const width = Math.max(300, chart.clientWidth - 16);
+  chart.append(pointsChart(me.rows, { width, height: width < 500 ? 190 : 220 }));
+}
+
 function renderRatings(team, ratings) {
   const rank = (key, lowerIsBetter = false) => {
     const sorted = [...ratings.teams].sort((a, b) => (lowerIsBetter ? a[key] - b[key] : b[key] - a[key]));
@@ -177,33 +278,61 @@ function renderNext(team, matches) {
   }
 }
 
-function renderTeamList(teams) {
+/** The Teams page: every club in league order, with how far it is ahead of or behind the points we expected. */
+function renderTeamList(teams, table, matches, details) {
   const main = document.querySelector("main");
-  main.replaceChildren(el("h2", "", "Choose a team"));
-  const grid = el("div", "team-grid");
-  for (const team of [...teams].sort()) grid.append(teamLink(team));
-  main.append(grid);
+  const perf = Object.fromEntries(teams.map((t) => [t, performance(t, matches, details)]));
+  const list = el("ul", "list-card team-index");
+  const order = table.length ? table.map((r) => r.team) : [...teams].sort();
+  for (const team of order) {
+    const row = table.find((r) => r.team === team);
+    const p = perf[team];
+    const gap = p.points - p.expected;
+    const item = el("li");
+    const link = el("a", "list-row");
+    link.href = `team.html?team=${encodeURIComponent(team)}`;
+    const name = el("span", "list-main team-index-name");
+    name.append(el("span", "team-index-pos muted", row ? String(row.position) : ""), kitBadge(team), team);
+    const side = el("span", "list-side team-index-side");
+    if (row) side.append(el("span", "muted small", `${row.points} pts`));
+    if (p.games.length) {
+      const badge = el("span", `perf-gap ${Math.abs(gap) < 1.5 ? "" : gap > 0 ? "good" : "bad"}`, signed(gap));
+      badge.dataset.tip = `${p.points} points won, ${p.expected.toFixed(1)} expected from our pre-match predictions`;
+      side.append(badge);
+    }
+    link.append(name, side);
+    item.append(link);
+    list.append(item);
+  }
+  main.replaceChildren(
+    el("h2", "first", "Every club"),
+    el("p", "muted small", "In league order. The number on the right is how many points each team has won above (+) or below (−) what our predictions expected before each game. Tap a team for its full page."),
+    list,
+  );
 }
 
 async function main() {
   enableTooltips();
   try {
-    const [summary, matches, market, sim, ratings, table] = await Promise.all([
+    const [summary, matches, market, sim, ratings, table, details] = await Promise.all([
       loadData("summary"), loadData("matches"), loadData("market"), loadData("simulation"), loadData("ratings"), loadData("table"),
+      loadData("match_details"),
     ]);
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
     const team = new URLSearchParams(location.search).get("team");
     const teams = sim.teams.map((t) => t.team);
     if (!teams.includes(team)) {
       document.getElementById("team-name").textContent = "Teams";
-      document.getElementById("team-summary").textContent = `Every club in Serie A ${summary.season}.`;
-      renderTeamList(teams);
+      document.getElementById("team-summary").textContent =
+        `Every club in Serie A ${summary.season}: its chances through the season, its form, and whether its results match its performances.`;
+      renderTeamList(teams, table, matches, details);
       return;
     }
     renderHeader(team, table, sim.teams.find((t) => t.team === team));
     renderTickers(team, market);
     renderChart(team, market, matches);
     renderForm(team, matches);
+    renderLuck(team, matches, details, teams);
     renderRatings(team, ratings);
     renderNext(team, matches);
   } catch (error) {

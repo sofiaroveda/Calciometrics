@@ -31,7 +31,7 @@ It is an analysis project, not a betting product.
 | Table | Current standings, the predicted final table, and a **"what if?" simulator** that re-runs 10,000 seasons in the browser |
 | Market | Every team's title / top-4 / relegation chances tracked like share prices after each matchday |
 | Upsets | The Surprise Index: every result ranked by how unlikely our pre-match prediction made it ("1 in 10"), who pulls off and suffers upsets, and a check that upsets happen as often as our chances say |
-| Team pages | Price chart and biggest moves, form, ratings, next matches |
+| Teams | Every club in league order with its points above or below expectation; each team's page has its price chart and biggest moves, form, over/underperformance (points vs expected points, goals vs xG), ratings, next matches and results |
 | How it works | The methods in plain English, and how often each one is right |
 | Data lab | Our models side by side with the bookmakers, and the full backtest |
 
@@ -143,7 +143,7 @@ The formulas, a worked example, the tuning and limitations are in [docs/model-gu
 
 Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framework or build step. `python -m pipeline.export` writes `site/data/*.json`, which is committed so GitHub Pages can serve it. Preview locally with `python3 tools/serve.py`, a no-cache server (plain `http.server` lets browsers reuse stale files, and pages opened as files can't load the JSON).
 
-**Pages:** Matches (`index.html`), Table (Now / Predicted / What if?), Market, Upsets, and under **More**: How it works (`model.html`), Data lab (`lab.html`), About. Team pages are `team.html?team=X`; match pages `match.html?id=...`. Shared code: `common.js`, `match.js`, `strip.js` (matchday chips), `teams.js` (kit shirts), `stocks.js`, `chart.js`.
+**Pages:** Matches (`index.html`), Table (Now / Predicted / What if?), Teams (`team.html`, the list; `team.html?team=X` for one club), Market, Upsets, and under **More**: How it works (`model.html`), Data lab (`lab.html`), About. Match pages `match.html?id=...`. Shared code: `common.js`, `match.js`, `strip.js` (matchday chips), `teams.js` (kit shirts), `stocks.js`, `chart.js`.
 
 **Design rules**
 - "Floodlights" look: near-black header and hero (`--pitch: #0c1210`) with the green-white-red stripe on top, a whole pitch drawn faintly in the hero (never cut off), bright green (`--neon`) for highlights, rounded pill chips, Barlow / Barlow Condensed fonts, our own football logo.
@@ -161,6 +161,7 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 - *Prediction record:* `pipeline/ledger.py` appends forecasts for the next round to `predictions/<season>/matchday-NN.json` before kick-off. Append-only: an existing entry is never changed and nothing is recorded after kick-off (`tests/test_ledger.py`); CI checks every push. The strong proof of timing is GitHub's record of when the bot pushed, not local commit dates; the site says this plainly.
 - *Market:* `market.json` is a walk-forward simulation at the start and after each completed matchday (8 or more of 10 played), via `simulate.simulate_as_of`; tracked like share prices with movers and sparklines.
 - *What if?:* re-simulates 10,000 seasons in the browser with the same method as `pipeline/simulate.py`, using a seeded random generator with common random numbers so changes reflect the picks. Browser and Python agree within Monte Carlo noise.
+- *Over or underperforming? (team pages):* expected points = 3 × our pre-match chance of a win + our chance of a draw, summed over games played, against points actually won; goals scored and conceded against real xG from the match stats. Gaps under 1.5 points (2 goals) are called "about as expected". Shown as a running-total chart and one plain-English verdict with the team's league rank when it is in the top or bottom three.
 - *Upsets (Surprise Index):* each result rated "1 in N", where N = 1 / our pre-match chance of what happened. Top 10, upsets pulled off and suffered by team, wildest and calmest matchday, and a check of how many sub-25% results happened against how many our chances implied.
 - *Match pages:* a report generated from the data (`pipeline/report.py`, every sentence from a fact), stats, scorers when openfootball has them (only shown if they add up to the score), stat predictions vs actual, last meetings. Possession, line-ups and who got the cards need a paid source.
 - *Link previews:* Open Graph tags on every page and `site/img/share.png` from `tools/make_share_image.py` (Pillow, `pip install -e ".[tools]"`).
@@ -181,13 +182,12 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 
 ## Roadmap
 
-Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout.
+Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages and a Teams page in the menu.
 
 Next, from reader feedback (in order):
 1. Accuracy over time against the bookmakers, matchday by matchday (a running average, so small samples don't jump around).
-2. Over- and underperformance on team pages: actual points against the points our predictions expected, goals against xG.
-3. A weekly piece written automatically from the data: what the model sees (biggest movers, the most uncertain match, where we disagree with the bookmakers).
-4. A weekly shareable image for social media, posted by hand.
+2. A weekly piece written automatically from the data: what the model sees (biggest movers, the most uncertain match, where we disagree with the bookmakers).
+3. A weekly shareable image for social media, posted by hand.
 
 Later or undecided:
 - The site's name (avoid "Serie A" in a domain). When renamed: `SITE_NAME` in the share-image script, the brand text, `<title>`s and `og:` tags, and the base URL.

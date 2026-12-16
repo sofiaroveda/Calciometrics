@@ -76,3 +76,52 @@ export function sparkline(values, { colour = "var(--accent)", width = 84, height
   svg.append(svgEl("circle", { cx: x(values.length - 1), cy: y(values[values.length - 1]), r: 2.5, fill: colour }));
   return svg;
 }
+
+/**
+ * Two running totals over the season: points actually won (solid) and the points our
+ * pre-match predictions expected (dashed). The gap between them is over/underperformance.
+ * rows: [{ label: "3", actual: 7, expected: 5.4, tip: "text for the tooltip" }, ...] (one per game, in order)
+ */
+export function pointsChart(rows, { width = 640, height = 220 } = {}) {
+  const pad = { top: 14, right: 16, bottom: 28, left: 36 };
+  const max = Math.max(...rows.map((r) => Math.max(r.actual, r.expected)), 3);
+  const step = max <= 20 ? 5 : 10;
+  const top = Math.ceil((max * 1.05) / step) * step;
+  const n = rows.length + 1; // a starting point at zero, then one per game
+  const x = (i) => pad.left + (i / Math.max(1, n - 1)) * (width - pad.left - pad.right);
+  const y = (v) => pad.top + (1 - v / top) * (height - pad.top - pad.bottom);
+
+  const svg = svgEl("svg", { viewBox: `0 0 ${width} ${height}`, class: "price-chart points-chart", role: "img" });
+  const last = rows.at(-1);
+  svg.setAttribute("aria-label", `After ${rows.length} games: ${last.actual} points won, ${last.expected.toFixed(1)} expected`);
+
+  for (let v = 0; v <= top; v += step) {
+    svg.append(svgEl("line", { x1: pad.left, x2: width - pad.right, y1: y(v), y2: y(v), class: "grid" }));
+    const label = svgEl("text", { x: pad.left - 8, y: y(v) + 4, "text-anchor": "end", class: "axis-label" });
+    label.textContent = v;
+    svg.append(label);
+  }
+  const every = Math.max(1, Math.ceil(rows.length / 7));
+  rows.forEach((r, i) => {
+    if ((i + 1) % every && i !== rows.length - 1) return;
+    const label = svgEl("text", { x: x(i + 1), y: height - 8, "text-anchor": "middle", class: "axis-label" });
+    label.textContent = r.label;
+    svg.append(label);
+  });
+
+  const line = (key) => [`${x(0)},${y(0)}`, ...rows.map((r, i) => `${x(i + 1)},${y(r[key])}`)].join(" ");
+  // Shade the gap between the two lines: green when ahead of expectations, red when behind
+  const ahead = last.actual >= last.expected;
+  svg.append(svgEl("polygon", {
+    points: `${line("actual")} ${[...rows].reverse().map((r, i) => `${x(rows.length - i)},${y(r.expected)}`).join(" ")} ${x(0)},${y(0)}`,
+    class: ahead ? "gap ahead" : "gap behind",
+  }));
+  svg.append(svgEl("polyline", { points: line("expected"), class: "expected-line" }));
+  svg.append(svgEl("polyline", { points: line("actual"), class: "actual-line" }));
+  rows.forEach((r, i) => {
+    const hit = svgEl("circle", { cx: x(i + 1), cy: y(r.actual), r: 10, fill: "transparent", class: "hit" });
+    hit.dataset.tip = r.tip;
+    svg.append(svgEl("circle", { cx: x(i + 1), cy: y(r.actual), r: i === rows.length - 1 ? 4.5 : 2.5, class: "actual-dot" }), hit);
+  });
+  return svg;
+}

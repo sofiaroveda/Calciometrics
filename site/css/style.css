@@ -976,3 +976,27 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
   .spotlight-side.draw .spotlight-chance { font-size: 1.4rem; }
   .spotlight-label { display: none; }
 }
+
+/* ---------- Team page: over or underperforming? ---------- */
+
+.perf-verdict { font-size: 1.05rem; margin: 4px 0 12px; max-width: 720px; }
+#luck .stats.strip { margin-bottom: 12px; }
+#luck .stat-value { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.perf-gap { font-family: var(--font); font-size: 0.85rem; font-weight: 700; color: var(--text-muted); }
+.perf-gap.good { color: var(--accent); }
+.perf-gap.bad { color: var(--zone-releg); }
+.points-chart .actual-line { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+.points-chart .expected-line { fill: none; stroke: var(--text-muted); stroke-width: 2; stroke-dasharray: 5 4; }
+.points-chart .actual-dot { fill: var(--accent); }
+.points-chart .gap.ahead { fill: var(--accent); fill-opacity: 0.12; }
+.points-chart .gap.behind { fill: var(--zone-releg); fill-opacity: 0.12; }
+.points-legend { display: flex; gap: 16px; margin: 8px 2px 0; }
+.points-legend .key::before { content: ""; display: inline-block; width: 16px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2.5px solid var(--accent); }
+.points-legend .key.expected::before { border-top: 2px dashed var(--text-muted); }
+
+/* Teams page: one row per club, in league order */
+.team-index-name { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.team-index-name .kit { width: 22px; height: 21px; }
+.team-index-pos { width: 1.6em; text-align: right; font-variant-numeric: tabular-nums; font-weight: 400; }
+.team-index-side { display: flex; align-items: center; gap: 14px; font-variant-numeric: tabular-nums; }
+.team-index-side .perf-gap { min-width: 3.2em; text-align: right; }
