@@ -1008,7 +1008,13 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
 @view-transition { navigation: auto; }
 
 /* The header and menu stay put while the page underneath changes */
-.site-header { view-transition-name: site-header; }
+.site-header {
+  view-transition-name: site-header;
+  /* That name makes the header its own layer, so lift the whole layer above the page: otherwise the
+     hero (drawn later) covers the "More" menu */
+  position: relative;
+  z-index: 30;
+}
 ::view-transition-group(site-header),
 ::view-transition-old(site-header),
 ::view-transition-new(site-header) { animation: none; }
