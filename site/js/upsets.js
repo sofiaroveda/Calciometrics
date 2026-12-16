@@ -3,6 +3,8 @@
 import { loadData, formatDate, percent, el, probs, enableTooltips, showError } from "./common.js";
 import { RESULT_TO_OUTCOME, chanceText, matchHeader, matchUrl } from "./match.js";
 import { teamLink } from "./stocks.js";
+import { shareButton } from "./share.js";
+import { drawUpsetsImage } from "./shareimage.js";
 
 const MAIN = "dc"; // our prediction = the goals model
 const UPSET_BELOW = 0.25; // a result we gave less than a 1-in-4 chance counts as an upset
@@ -66,8 +68,21 @@ function renderHeadlines(rated, upsets) {
 
 // ---------- The ranking ----------
 
-function renderRanking(rated) {
+function renderRanking(rated, season) {
   const list = document.getElementById("ranking");
+  // Share the top 5 as one image
+  const heading = list.previousElementSibling;
+  heading.classList.add("with-action");
+  heading.append(shareButton(() => ({
+    title: "The biggest upsets",
+    filename: "calciometrics-biggest-upsets.png",
+    url: location.href,
+    text: "The biggest upsets of the Serie A season, by how unlikely our model thought they were.",
+    draw: () => drawUpsetsImage(rated.slice(0, 5).map((m) => ({
+      home: m.home_team, away: m.away_team, score: `${m.home_goals}–${m.away_goals}`,
+      index: oneIn(chanceOfResult(m)), detail: `Matchday ${m.matchday}`,
+    })), `Serie A ${season}`),
+  })));
   rated.slice(0, TOP_N).forEach((match, i) => {
     const link = el("a", "match-link");
     link.href = matchUrl(match);
@@ -157,7 +172,7 @@ async function main() {
     }
     const upsets = rated.filter((m) => chanceOfResult(m) < UPSET_BELOW);
     renderHeadlines(rated, upsets);
-    renderRanking(rated);
+    renderRanking(rated, summary.season);
     renderTeams(rated, upsets);
     renderCheck(rated);
   } catch (error) {

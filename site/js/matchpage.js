@@ -1,7 +1,9 @@
 // Match page (match.html?id=...): the report, scorers and stats after full time; our prediction,
 // the most likely scores and the form guide before kick-off; past meetings either way.
 import { loadData, el, formatDate, percent, probs, probabilityBar, enableTooltips, showError } from "./common.js";
-import { RESULT_TO_OUTCOME, verdict } from "./match.js";
+import { RESULT_TO_OUTCOME, chanceText, favourite, verdict } from "./match.js";
+import { shareButton } from "./share.js";
+import { drawMatchImage } from "./shareimage.js";
 import { kitBadge } from "./teams.js";
 import { teamLink } from "./stocks.js";
 
@@ -35,6 +37,37 @@ function renderHero(match) {
   document.getElementById("match-meta").textContent =
     `Matchday ${match.matchday} · ${formatDate(match.date)}` + (match.status === "played" ? " · Full time" : match.time ? ` · ${match.time} kick-off (Italian time)` : "");
   document.title = `${match.home_team} v ${match.away_team} · Calciometrics`;
+  const p = probs(match, MAIN);
+  if (p) document.getElementById("match-meta").after(heroShare(match, p));
+}
+
+/** The Share button: our prediction before kick-off, and after full time whether we called it. */
+function heroShare(match, p) {
+  const played = match.status === "played";
+  const happened = played ? RESULT_TO_OUTCOME[match.result] : null;
+  let verdictLine = null;
+  if (played) {
+    const text = chanceText(match, happened, p[happened]);
+    const upset = happened !== "draw" && p[happened] < 0.25;
+    verdictLine = {
+      title: favourite(p) === happened ? "Called it" : upset ? `Upset · 1 in ${(1 / p[happened]).toFixed(1).replace(/\.0$/, "")}` : "Not this time",
+      text: text[0].toUpperCase() + text.slice(1),
+    };
+  }
+  const name = `${match.home_team} v ${match.away_team}`;
+  const wrap = el("div", "hero-actions");
+  wrap.append(shareButton(() => ({
+    title: name,
+    filename: `calciometrics-${match.match_id.toLowerCase()}.png`,
+    url: location.href,
+    text: played ? `${match.home_team} ${match.home_goals}–${match.away_goals} ${match.away_team}: how our prediction did.` : `${name}: our prediction.`,
+    draw: () => drawMatchImage({
+      home: match.home_team, away: match.away_team, matchday: match.matchday,
+      date: `${formatDate(match.date)}${played ? " · Full time" : match.time ? ` · ${match.time}` : ""}`,
+      p, score: played ? `${match.home_goals}–${match.away_goals}` : null, verdict: verdictLine,
+    }),
+  })));
+  return wrap;
 }
 
 function predictionBlock(match) {

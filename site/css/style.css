@@ -1098,3 +1098,12 @@ main h2.weekly-title::before { display: none; } /* no green marker on the headli
 .share-action.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .share-action[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
 .share-hint { margin: 10px 0 0; }
+
+/* Keep room for the content each page draws after loading its data, so the footer doesn't jump up and back */
+main.container { min-height: 70vh; }
+
+/* Share buttons in page headers and next to section headings */
+.hero-actions { margin-top: 14px; }
+.hero .share-button { background: rgba(255, 255, 255, 0.08); color: var(--on-pitch); border-color: var(--line); }
+.hero .share-button:hover { border-color: var(--neon); color: var(--neon); }
+h2.with-action .share-button { float: right; margin-top: -4px; text-transform: none; letter-spacing: 0; font-family: var(--font); }

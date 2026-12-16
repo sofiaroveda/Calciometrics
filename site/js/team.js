@@ -5,6 +5,8 @@ import { kitBadge } from "./teams.js";
 import { matchUrl } from "./match.js";
 import { METRICS, price, changeBadge, series } from "./stocks.js";
 import { priceChart, pointsChart } from "./chart.js";
+import { shareButton } from "./share.js";
+import { drawTeamImage } from "./shareimage.js";
 
 const MAIN = "dc"; // our prediction = the goals model
 
@@ -203,7 +205,7 @@ function renderLuck(team, matches, details, teams) {
   const section = document.getElementById("luck");
   if (!me.games.length) {
     section.replaceChildren(el("p", "muted", "No matches played yet."));
-    return;
+    return null;
   }
   const strip = el("div", "stats strip");
   const box = (label, value, detail, good) => {
@@ -228,6 +230,36 @@ function renderLuck(team, matches, details, teams) {
   section.replaceChildren(el("p", "perf-verdict", luckVerdict(me, all)), strip, chart, legend, el("p", "muted small", xgVerdict(me)));
   const width = Math.max(300, chart.clientWidth - 16);
   chart.append(pointsChart(me.rows, { width, height: width < 500 ? 190 : 220 }));
+  return { me, all };
+}
+
+/** The Share button in the header: the team's season chances and how its results compare with expectations. */
+function renderShare(team, table, sim, luck) {
+  const row = table.find((t) => t.team === team);
+  const tilesList = [
+    { label: "Title", big: percent(sim.p_title), small: "chance of winning the league" },
+    { label: "Top 4", big: percent(sim.p_top4), small: "chance of the Champions League" },
+    { label: "Relegation", big: percent(sim.p_relegation), small: "chance of going down" },
+  ];
+  let verdict = null;
+  if (luck) {
+    const gap = luck.me.points - luck.me.expected;
+    tilesList.push({ label: "Points vs expected", big: signed(gap), small: `${luck.me.points} won, ${luck.me.expected.toFixed(1)} expected` });
+    verdict = { title: gap > 1.5 ? "Overperforming" : gap < -1.5 ? "Underperforming" : "As expected", text: luckVerdict(luck.me, luck.all).split(". ")[0] + "." };
+  }
+  const wrap = el("div", "hero-actions");
+  wrap.append(shareButton(() => ({
+    title: team,
+    filename: `calciometrics-${team.toLowerCase().replace(/\W+/g, "-")}.png`,
+    url: location.href,
+    text: `${team}'s season so far, by the numbers.`,
+    draw: () => drawTeamImage({
+      team,
+      summary: row ? `${ordinal(row.position)} in Serie A · ${row.points} points from ${row.played} games` : "",
+      tiles: tilesList, verdict,
+    }),
+  })));
+  document.getElementById("team-summary").after(wrap);
 }
 
 function renderRatings(team, ratings) {
@@ -332,7 +364,8 @@ async function main() {
     renderTickers(team, market);
     renderChart(team, market, matches);
     renderForm(team, matches);
-    renderLuck(team, matches, details, teams);
+    const luck = renderLuck(team, matches, details, teams);
+    renderShare(team, table, sim.teams.find((t) => t.team === team), luck);
     renderRatings(team, ratings);
     renderNext(team, matches);
   } catch (error) {
