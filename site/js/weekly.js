@@ -2,11 +2,13 @@
 // numbers. The biggest change in the season chances, the shock result, how our model did against
 // the bookmakers, who is riding their luck, and the game to watch next. Every past matchday stays
 // readable, because the predictions and each matchday's season chances are all kept.
+// Each piece also comes as an image to download and post (drawn by shareimage.js).
 import { loadData, formatDate, percent, el, probs, enableTooltips, showError } from "./common.js";
 import { matchUrl } from "./match.js";
 import { kitBadge } from "./teams.js";
 import { setUpStrip } from "./strip.js";
 import { matchOfTheWeek, whyItMatters } from "./story.js";
+import { drawWeeklyImage } from "./shareimage.js";
 
 const MAIN = "dc"; // our prediction = the goals model
 const MARKET = "p"; // the bookmakers' closing odds
@@ -212,16 +214,20 @@ function render(n) {
   const gap = disagreement(games);
   const luck = luckiest(n);
 
+  const dateText = `${formatDate(dates[0])}${dates.length > 1 && dates.at(-1) !== dates[0] ? ` to ${formatDate(dates.at(-1))}` : ""}`;
+  const title = headline(n, move, surprise);
+  const tiles = []; // the short version of each story, for the share image
   const head = el("header", "weekly-head");
   head.append(
-    el("div", "weekly-kicker", `Matchday ${n} · ${formatDate(dates[0])}${dates.length > 1 && dates.at(-1) !== dates[0] ? ` to ${formatDate(dates.at(-1))}` : ""}`),
-    el("h2", "weekly-title", headline(n, move, surprise)),
+    el("div", "weekly-kicker", `Matchday ${n} · ${dateText}`),
+    el("h2", "weekly-title", title),
     el("p", "weekly-lede", lede(games)),
   );
   const stories = [];
 
   if (move) {
     const { team, metric, from, to, game } = move;
+    tiles.push({ label: "The big move", big: `${percent(from)} → ${percent(to)}`, small: `${team}, ${metric.noun}` });
     stories.push(story("The big move", `${team}: ${metric.noun} ${percent(from)} → ${percent(to)}.`,
       game ? `That came after they ${resultPhrase(game, team)}.` : "They didn't play this matchday: their rivals' results did it.",
       { text: `${team}'s page →`, href: `team.html?team=${encodeURIComponent(team)}` }));
@@ -229,6 +235,7 @@ function render(n) {
 
   if (surprise) {
     const m = surprise.m;
+    if (surprise.chance < SHOCK_BELOW) tiles.push({ label: "The shock", big: oneIn(surprise.chance), small: scoreLine(m) });
     stories.push(surprise.chance < SHOCK_BELOW
       ? story("The shock", `${scoreLine(m)}.`, `We gave ${chanceOf(m, OUTCOME[m.result], surprise.chance)}: a ${oneIn(surprise.chance)} result.`,
         { text: "Match report →", href: matchUrl(m) })
@@ -240,6 +247,8 @@ function render(n) {
     const { ours, market } = card;
     const beat = ours.rps < market.rps;
     const record = seasonRecord(n);
+    tiles.push({ label: "How we did", big: `${ours.hits}/${card.games}`,
+      small: `right picks (bookmakers ${market.hits}/${card.games}). ${beat ? "Beat" : "Behind"} them on probability score` });
     stories.push(story("How we did", `We called ${ours.hits} of ${card.games} results; the bookmakers ${market.hits}.`,
       `Judging the chances themselves, not just the picks, ${beat ? "our model beat the bookmakers this matchday" : "the bookmakers came out ahead this matchday"}. `
       + (record.total > 1 ? `Season so far: we have beaten them in ${record.won} of ${record.total} matchdays.` : ""),
@@ -255,6 +264,8 @@ function render(n) {
 
   if (luck && Math.abs(luck.points - luck.expected) >= 3) {
     const diff = luck.points - luck.expected;
+    tiles.push({ label: diff > 0 ? "Riding their luck" : "Out of luck", big: `${diff > 0 ? "+" : "−"}${Math.abs(diff).toFixed(1)}`,
+      small: `${luck.team}: points against what we expected` });
     stories.push(story(diff > 0 ? "Riding their luck" : "Out of luck",
       `${luck.team}: ${luck.points} points, against ${luck.expected.toFixed(1)} expected.`,
       `That's ${Math.abs(diff).toFixed(1)} ${diff > 0 ? "more" : "fewer"} than our pre-match predictions added up to, the biggest gap in Serie A. `
@@ -287,8 +298,43 @@ function render(n) {
     );
   }
 
-  article.replaceChildren(head, ...stories, ...(next ? [next] : []));
+  // The share image: same facts, shortest form. The shock leads when there was one.
+  tiles.sort((a, b) => (b.label === "The shock") - (a.label === "The shock"));
+  const piece = {
+    n, dates: dateText, headline: title, tiles,
+    next: watch ? { home: watch.home_team, away: watch.away_team, p: probs(watch, MAIN), date: `Matchday ${n + 1} · ${formatDate(watch.date)}` } : null,
+  };
+  article.replaceChildren(head, ...stories, ...(next ? [next] : []), shareSection(piece));
   document.title = `Matchday ${n} · The weekly · Serie A Analytics`;
+}
+
+let lastImageUrl = null;
+let drawing = 0; // so a slow drawing for an old matchday can't replace the current one
+
+/** A preview of the share image and a button to download it. */
+function shareSection(piece) {
+  const section = el("section", "weekly-share");
+  section.append(el("div", "weekly-label", "Share it"),
+    el("p", "muted small", "This matchday as one image, sized for LinkedIn and Instagram (1080 × 1350). Download it and post it with a link to this page."));
+  const preview = el("img", "weekly-share-preview");
+  preview.alt = `Share image for matchday ${piece.n}: ${piece.headline}`;
+  const button = el("a", "button weekly-share-button", "Download image");
+  button.download = `serie-a-analytics-matchday-${piece.n}.png`;
+  button.setAttribute("aria-disabled", "true");
+  section.append(preview, button);
+  const id = ++drawing;
+  drawWeeklyImage(piece).then((canvas) => {
+    if (id !== drawing) return;
+    canvas.toBlob((blob) => {
+      if (id !== drawing || !blob) return;
+      if (lastImageUrl) URL.revokeObjectURL(lastImageUrl); // free the previous matchday's image
+      const url = (lastImageUrl = URL.createObjectURL(blob));
+      preview.src = url;
+      button.href = url;
+      button.removeAttribute("aria-disabled");
+    }, "image/png");
+  });
+  return section;
 }
 
 main();

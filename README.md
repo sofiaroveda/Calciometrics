@@ -29,7 +29,7 @@ It is an analysis project, not a betting product.
 | Matches | Every match by matchday: our prediction, the result and a plain-English verdict; the season's talking points |
 | Team pages are `team.html?team=X` (reached from team names, not the menu); match pages | A written report generated from the data, goals, stats (shots, xG, corners, cards), past meetings |
 | Table | Current standings, the predicted final table, and a **"what if?" simulator** that re-runs 10,000 seasons in the browser |
-| Weekly | A short piece for every finished matchday, written automatically from the numbers: the biggest change in the season chances, the shock result, how our model did against the bookmakers, our biggest disagreement with them, who is riding their luck, and the game to watch next. Past matchdays stay readable |
+| Weekly | A short piece for every finished matchday, written automatically from the numbers: the biggest change in the season chances, the shock result, how our model did against the bookmakers, our biggest disagreement with them, who is riding their luck, and the game to watch next. Past matchdays stay readable. Each piece comes with a 1080 × 1350 share image to download and post |
 | Market | Every team's title / top-4 / relegation chances tracked like share prices after each matchday |
 | Upsets | The Surprise Index: every result ranked by how unlikely our pre-match prediction made it ("1 in 10"), who pulls off and suffers upsets, and a check that upsets happen as often as our chances say |
 | Team pages | Reached by tapping any team name: its price chart and biggest moves, form, over/underperformance (points vs expected points, goals vs xG), ratings, next matches and results |
@@ -144,7 +144,7 @@ The formulas, a worked example, the tuning and limitations are in [docs/model-gu
 
 Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framework or build step. `python -m pipeline.export` writes `site/data/*.json`, which is committed so GitHub Pages can serve it. Preview locally with `python3 tools/serve.py`, a no-cache server (plain `http.server` lets browsers reuse stale files, and pages opened as files can't load the JSON).
 
-**Pages:** Matches (`index.html`), Weekly (`weekly.html`), Table (Now / Predicted / What if?), Market, Upsets, and under **More**: How it works (`model.html`), Data lab (`lab.html`), About. Team pages are `team.html?team=X` (reached from team names, not the menu); match pages `match.html?id=...`. Shared code: `common.js`, `match.js`, `strip.js` (matchday chips), `teams.js` (kit shirts), `story.js` (what's at stake in a match: Match of the week), `stocks.js`, `chart.js`.
+**Pages:** Matches (`index.html`), Weekly (`weekly.html`), Table (Now / Predicted / What if?), Market, Upsets, and under **More**: How it works (`model.html`), Data lab (`lab.html`), About. Team pages are `team.html?team=X` (reached from team names, not the menu); match pages `match.html?id=...`. Shared code: `common.js`, `match.js`, `strip.js` (matchday chips), `teams.js` (kit shirts), `story.js` (what's at stake in a match: Match of the week), `shareimage.js` (the Weekly share image), `stocks.js`, `chart.js`.
 
 **Design rules**
 - "Floodlights" look: near-black header and hero (`--pitch: #0c1210`) with the green-white-red stripe on top, a whole pitch drawn faintly in the hero (never cut off), bright green (`--neon`) for highlights, rounded pill chips, Barlow / Barlow Condensed fonts, our own football logo.
@@ -165,6 +165,7 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 - *Over or underperforming? (team pages):* expected points = 3 × our pre-match chance of a win + our chance of a draw, summed over games played, against points actually won; goals scored and conceded against real xG from the match stats. Gaps under 1.5 points (2 goals) are called "about as expected". Shown as a running-total chart and one plain-English verdict with the team's league rank when it is in the top or bottom three.
 - *Matchday by matchday (Data lab):* each forecaster's running probability score (RPS) and share of right picks after every matchday, worked out in the browser from the published predictions, on the matches all three forecast (so the last point equals the season scoreboard). Plus: matchdays our goals model beat the bookmakers, the current gap, our best matchday, and one sentence on who has led since when.
 - *The weekly:* written in the browser from matches, Market checkpoints and our predictions, so nothing extra is stored and every past matchday can be re-read. A matchday gets a piece once its Market checkpoint exists (8 of its 10 games played). The headline is the shock when we gave it under 15%, otherwise the biggest move. "Next up" uses that matchday's checkpoint, so old pieces show what was at stake then (and how it ended).
+- *Share image:* drawn on a canvas in the visitor's browser from the same facts as the piece (no server, nothing stored), in the floodlights palette with the kit shirts, up to four tiles (the shock first), Next up and the site address. Downloaded by hand to post.
 - *Upsets (Surprise Index):* each result rated "1 in N", where N = 1 / our pre-match chance of what happened. Top 10, upsets pulled off and suffered by team, wildest and calmest matchday, and a check of how many sub-25% results happened against how many our chances implied.
 - *Match pages:* a report generated from the data (`pipeline/report.py`, every sentence from a fact), stats, scorers when openfootball has them (only shown if they add up to the score), stat predictions vs actual, last meetings. Possession, line-ups and who got the cards need a paid source.
 - *Link previews:* Open Graph tags on every page and `site/img/share.png` from `tools/make_share_image.py` (Pillow, `pip install -e ".[tools]"`).
@@ -185,13 +186,12 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 
 ## Roadmap
 
-Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages, smooth page transitions, accuracy matchday by matchday on the Data lab, the Weekly page.
+Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages, smooth page transitions, accuracy matchday by matchday on the Data lab, the Weekly page with a share image for each matchday.
 
-Next, from reader feedback (in order):
-1. A weekly shareable image for social media, made from the Weekly piece, posted by hand.
+All of the first round of reader feedback is done.
 
 Later or undecided:
-- The site's name (avoid "Serie A" in a domain). When renamed: `SITE_NAME` in the share-image script, the brand text, `<title>`s and `og:` tags, and the base URL.
+- The site's name (avoid "Serie A" in a domain). When renamed: `SITE_NAME` in `tools/make_share_image.py` and `site/js/shareimage.js` (and its file names), the brand text, `<title>`s and `og:` tags, and the base URL.
 - Visitor counts with a cookie-free service such as GoatCounter (needs an account).
 - Players and transfer valuations, from a licensed source whose terms allow this use (never Transfermarkt); the key would go in GitHub Actions secrets.
 - An Italian version, Serie B.

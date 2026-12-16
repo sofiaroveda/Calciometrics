@@ -1058,3 +1058,17 @@ main h2.weekly-title::before { display: none; } /* no green marker on the headli
   .weekly-next-teams > .muted { order: 3; }
 }
 .story-more { display: inline-block; margin-top: 10px; }
+
+/* The weekly: share image preview and download button */
+.weekly-share { padding: 18px 0 4px; margin-top: 18px; border-top: 1px solid var(--border); }
+.weekly-share p { margin: 6px 0 12px; }
+.weekly-share-preview {
+  display: block; width: min(100%, 360px); aspect-ratio: 1080 / 1350; border-radius: var(--radius);
+  background: var(--pitch); border: 1px solid var(--border);
+}
+.weekly-share-button {
+  display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 999px; font-weight: 600;
+  background: var(--accent); color: var(--on-accent); text-decoration: none;
+}
+.weekly-share-button:hover { filter: brightness(1.1); }
+.weekly-share-button[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
