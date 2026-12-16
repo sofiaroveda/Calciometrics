@@ -990,3 +990,27 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
 .team-index-pos { width: 1.6em; text-align: right; font-variant-numeric: tabular-nums; font-weight: 400; }
 .team-index-side { display: flex; align-items: center; gap: 14px; font-variant-numeric: tabular-nums; }
 .team-index-side .perf-gap { min-width: 3.2em; text-align: right; }
+
+/* ==========================================================================
+   Page transitions: going from one page to another cross-fades instead of
+   flashing white. Built into the browser (Chrome, Edge, Safari 18+); other
+   browsers simply change page as before, so nothing can get stuck hidden.
+   ========================================================================== */
+
+@view-transition { navigation: auto; }
+
+/* The header and menu stay put while the page underneath changes */
+.site-header { view-transition-name: site-header; }
+::view-transition-group(site-header),
+::view-transition-old(site-header),
+::view-transition-new(site-header) { animation: none; }
+
+/* The old page fades out quickly; the new one fades in and settles up into place */
+::view-transition-old(root) { animation: page-out 0.16s ease-in both; }
+::view-transition-new(root) { animation: page-in 0.32s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes page-out { to { opacity: 0; } }
+@keyframes page-in { from { opacity: 0; transform: translateY(10px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

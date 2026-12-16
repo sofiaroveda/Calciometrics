@@ -27,11 +27,11 @@ It is an analysis project, not a betting product.
 | Page | What it shows |
 |---|---|
 | Matches | Every match by matchday: our prediction, the result and a plain-English verdict; the season's talking points |
-| Match pages | A written report generated from the data, goals, stats (shots, xG, corners, cards), past meetings |
+| Team pages are `team.html?team=X` (reached from team names, not the menu); match pages | A written report generated from the data, goals, stats (shots, xG, corners, cards), past meetings |
 | Table | Current standings, the predicted final table, and a **"what if?" simulator** that re-runs 10,000 seasons in the browser |
 | Market | Every team's title / top-4 / relegation chances tracked like share prices after each matchday |
 | Upsets | The Surprise Index: every result ranked by how unlikely our pre-match prediction made it ("1 in 10"), who pulls off and suffers upsets, and a check that upsets happen as often as our chances say |
-| Teams | Every club in league order with its points above or below expectation; each team's page has its price chart and biggest moves, form, over/underperformance (points vs expected points, goals vs xG), ratings, next matches and results |
+| Team pages | Reached by tapping any team name: its price chart and biggest moves, form, over/underperformance (points vs expected points, goals vs xG), ratings, next matches and results |
 | How it works | The methods in plain English, and how often each one is right |
 | Data lab | Our models side by side with the bookmakers, and the full backtest |
 
@@ -143,13 +143,13 @@ The formulas, a worked example, the tuning and limitations are in [docs/model-gu
 
 Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framework or build step. `python -m pipeline.export` writes `site/data/*.json`, which is committed so GitHub Pages can serve it. Preview locally with `python3 tools/serve.py`, a no-cache server (plain `http.server` lets browsers reuse stale files, and pages opened as files can't load the JSON).
 
-**Pages:** Matches (`index.html`), Table (Now / Predicted / What if?), Teams (`team.html`, the list; `team.html?team=X` for one club), Market, Upsets, and under **More**: How it works (`model.html`), Data lab (`lab.html`), About. Match pages `match.html?id=...`. Shared code: `common.js`, `match.js`, `strip.js` (matchday chips), `teams.js` (kit shirts), `stocks.js`, `chart.js`.
+**Pages:** Matches (`index.html`), Table (Now / Predicted / What if?), Market, Upsets, and under **More**: How it works (`model.html`), Data lab (`lab.html`), About. Team pages are `team.html?team=X` (reached from team names, not the menu); match pages `match.html?id=...`. Shared code: `common.js`, `match.js`, `strip.js` (matchday chips), `teams.js` (kit shirts), `stocks.js`, `chart.js`.
 
 **Design rules**
 - "Floodlights" look: near-black header and hero (`--pitch: #0c1210`) with the green-white-red stripe on top, a whole pitch drawn faintly in the hero (never cut off), bright green (`--neon`) for highlights, rounded pill chips, Barlow / Barlow Condensed fonts, our own football logo.
 - Flat and clean: no drop shadows, hairline borders, rows grouped in one box rather than a box each, soft tints rather than solid colour blocks in tables, sections left out rather than shown empty. The Data lab shows each matchday as one comparison table (a small block per match on phones). Rejected looks: plain white, mown-pitch stripes, a cut-off centre circle, a plain dropdown for matchdays.
 - **Match of the week** in the home page hero: the next matchday's game with the most at stake for both sides (title, top 4 and relegation chances from the season simulation), favouring close games, with big win/draw/lose numbers and one line on why it matters.
-- Atmosphere and motion: soft floodlight beams and faint grain in the dark hero, scores on soft green-grey chips, a glow on the selected matchday, a green marker before section headings, and cards that lift on hover. No entrance animations (fade-ins left content invisible in some browsers until the first click). Hover motion is switched off for visitors who set "reduce motion".
+- Atmosphere and motion: soft floodlight beams and faint grain in the dark hero, scores on soft green-grey chips, a glow on the selected matchday, a green marker before section headings, and cards that lift on hover. Pages cross-fade into each other with the header held still (the browser's built-in view transitions; no script). No entrance animations (fade-ins left content invisible in some browsers until the first click). Hover motion is switched off for visitors who set "reduce motion".
 - Teams are shown as **mini kit shirts** of each club's traditional home colours. **Never use the official Serie A logo or club crests** (trademarks; the site must not look official). The footer says the site is independent.
 - **Keep it simple for casual fans:** the Matches page shows only our prediction (the goals model) and a plain verdict (✓ Called it / ✗ Upset / ✗ Not this time). Bookmaker and Elo comparisons live in the Data lab. Don't show a "results we called right" talking point.
 - **No formulas on the site:** plain descriptions and numbers only; the maths stays in the model guide.
@@ -182,7 +182,7 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 
 ## Roadmap
 
-Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages and a Teams page in the menu.
+Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages, smooth page transitions.
 
 Next, from reader feedback (in order):
 1. Accuracy over time against the bookmakers, matchday by matchday (a running average, so small samples don't jump around).
