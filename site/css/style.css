@@ -916,16 +916,7 @@ a.match-link .match, a.point.mover, .list-row, .compare-match {
 }
 a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); border-color: var(--accent); }
 
-/* Motion: cards fade up one after another; prediction bars fill from left to right */
-@keyframes rise-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-@keyframes bar-fill { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
-.match-grid > *, #talking-points .point, .upset-list > *, .movers > * { animation: rise-in 0.45s ease both; }
-.match-grid > :nth-child(2), #talking-points .point:nth-child(2), .upset-list > :nth-child(2) { animation-delay: 0.05s; }
-.match-grid > :nth-child(3), #talking-points .point:nth-child(3), .upset-list > :nth-child(3) { animation-delay: 0.10s; }
-.match-grid > :nth-child(4), #talking-points .point:nth-child(4), .upset-list > :nth-child(4) { animation-delay: 0.15s; }
-.match-grid > :nth-child(5), #talking-points .point:nth-child(5), .upset-list > :nth-child(5) { animation-delay: 0.20s; }
-.match-grid > :nth-child(n + 6), #talking-points .point:nth-child(n + 6), .upset-list > :nth-child(n + 6) { animation-delay: 0.25s; }
-.prob-bar { animation: bar-fill 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.1s both; }
+/* No entrance animations: some browsers don't repaint until the first click, leaving faded cards on screen */
 
 /* Respect "reduce motion" in the phone or computer's settings */
 @media (prefers-reduced-motion: reduce) {
@@ -945,7 +936,6 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
   border: 1px solid var(--line);
   border-radius: 16px;
   transition: border-color 0.2s ease, transform 0.2s ease;
-  animation: rise-in 0.5s ease both;
 }
 .spotlight:hover { border-color: var(--neon); transform: translateY(-2px); }
 .spotlight-kicker { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--neon); }
