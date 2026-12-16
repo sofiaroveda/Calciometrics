@@ -1,5 +1,5 @@
 // The matchday strip: a swipeable row of chips, one per matchday.
-// Used by the Matches page and the Data lab page.
+// Used by the Matches, Weekly and Data lab pages.
 import { el } from "./common.js";
 
 /** "10–12 Oct", "30 Sept–2 Oct" or "10 Oct". */
@@ -25,8 +25,10 @@ function matchdayDates(matches, n) {
  * Build the strip inside #md-scroller (with #prev / #next arrows) and show a matchday.
  * `onShow(n)` is called whenever matchday n is chosen. The choice is kept in the
  * page address (e.g. #matchday-4) so links can point at a specific matchday.
+ * `next` is marked "Next" (leave it out when every matchday shown is finished); `start` is the one
+ * shown first when the address doesn't name one (default: `next`).
  */
-export function setUpStrip({ matches, total, next, onShow }) {
+export function setUpStrip({ matches, total, next = null, start = next, onShow }) {
   const fromUrl = () => {
     const found = location.hash.match(/^#matchday-(\d+)$/);
     const n = found ? Number(found[1]) : null;
@@ -46,7 +48,7 @@ export function setUpStrip({ matches, total, next, onShow }) {
     chips.push(chip);
   }
 
-  let current = next;
+  let current = start;
   function show(n, smooth = true) {
     current = n;
     chips.forEach((chip, i) => chip.setAttribute("aria-pressed", String(i + 1 === n)));
@@ -65,5 +67,5 @@ export function setUpStrip({ matches, total, next, onShow }) {
   document.getElementById("prev").addEventListener("click", () => show(current - 1));
   document.getElementById("next").addEventListener("click", () => show(current + 1));
   window.addEventListener("hashchange", () => fromUrl() && show(fromUrl()));
-  show(fromUrl() ?? next, false);
+  show(fromUrl() ?? start, false);
 }

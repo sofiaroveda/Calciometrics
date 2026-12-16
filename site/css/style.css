@@ -1024,3 +1024,37 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
 .trend-direction { margin-left: auto; font-style: italic; }
 .points-legend { flex-wrap: wrap; row-gap: 4px; }
 .points-legend > span { white-space: nowrap; }
+
+/* ---------- The weekly: one written piece per matchday ---------- */
+
+.weekly { max-width: 720px; }
+.weekly-head { margin: 4px 0 18px; }
+.weekly-kicker, .weekly-label {
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent);
+}
+.weekly-title {
+  font-family: var(--font-display); font-weight: 700; font-size: 2.4rem; line-height: 1.05;
+  text-transform: none; letter-spacing: 0; margin: 6px 0 10px;
+}
+main h2.weekly-title::before { display: none; } /* no green marker on the headline */
+.weekly-lede { font-size: 1.1rem; color: var(--text-muted); margin: 0; }
+.weekly-story { padding: 16px 0; border-top: 1px solid var(--border); }
+.weekly-story p { margin: 6px 0 0; font-size: 1.02rem; line-height: 1.55; }
+.weekly-link { white-space: nowrap; font-weight: 600; }
+.weekly-next {
+  display: block; margin-top: 8px; padding: 16px 18px; color: inherit; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  transition: border-color 0.18s ease;
+}
+.weekly-next:hover { border-color: var(--accent); }
+.weekly-next-teams { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0 6px; }
+.weekly-next-side { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.weekly-next-side .kit { width: 26px; height: 25px; }
+.weekly-next-side strong { font-family: var(--font-display); font-size: 1.4rem; margin-left: 4px; }
+.weekly-next p { margin: 0; }
+@media (max-width: 520px) {
+  .weekly-title { font-size: 1.8rem; }
+  .weekly-next-teams { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .weekly-next-teams > .muted { order: 3; }
+}
+.story-more { display: inline-block; margin-top: 10px; }
