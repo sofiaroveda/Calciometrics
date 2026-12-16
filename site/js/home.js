@@ -2,6 +2,7 @@
 import { loadData, formatDate, percent, el, probs, probabilityBar, outcomeLegend, enableTooltips, showError } from "./common.js";
 import { RESULT_TO_OUTCOME, chanceText, groupByDate, matchHeader, matchdayStatus, matchUrl, verdict } from "./match.js";
 import { setUpStrip } from "./strip.js";
+import { kitBadge } from "./teams.js";
 
 // Our prediction comes from the goals model (Dixon-Coles), our most accurate model.
 // The bookmakers and Elo are on the Data lab page.
@@ -19,6 +20,7 @@ async function main() {
     allMatches = matches;
     document.getElementById("season").textContent = summary.season;
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
+    renderSpotlight(matches, simulation);
     renderTalkingPoints(matches, simulation);
     setUpStrip({ matches, total: summary.matchdays, next: summary.current_matchday, onShow: renderMatchday });
   } catch (error) {
@@ -27,6 +29,83 @@ async function main() {
 }
 
 // ---------- Small helpers about one match ----------
+
+// ---------- Match of the week: the biggest upcoming game, in the hero ----------
+
+/**
+ * How much is at stake for a team, from the season simulation: title chances count most, and a
+ * top-4 or relegation chance counts most when it is still open (near 50%, not already settled).
+ */
+function stake(t) {
+  const open = (p) => 4 * p * (1 - p); // 0 when settled (0% or 100%), 1 at 50%
+  return 3 * t.p_title + open(t.p_top4) + open(t.p_relegation);
+}
+
+/** The match with the most at stake for both sides among the next matchday's games still to play. */
+function matchOfTheWeek(matches, simulation) {
+  const upcoming = matches.filter((m) => m.status === "upcoming" && probs(m, MAIN));
+  if (!upcoming.length) return null;
+  const nextMatchday = Math.min(...upcoming.map((m) => m.matchday));
+  const teams = Object.fromEntries(simulation.teams.map((t) => [t.team, t]));
+  // Both sides need something at stake (the smaller stake counts double), and a close game beats a mismatch
+  const score = (m) => {
+    const [a, b] = [stake(teams[m.home_team]), stake(teams[m.away_team])];
+    const p = probs(m, MAIN);
+    return (a + b + 2 * Math.min(a, b)) * (1.2 - Math.abs(p.home - p.away));
+  };
+  return upcoming.filter((m) => m.matchday === nextMatchday).reduce((a, b) => (score(b) > score(a) ? b : a));
+}
+
+/** One line on why the match matters, from both teams' chances in the season simulation. */
+function whyItMatters(match, simulation) {
+  const teams = Object.fromEntries(simulation.teams.map((t) => [t.team, t]));
+  const [a, b] = [teams[match.home_team], teams[match.away_team]];
+  if (a.p_title >= 0.08 && b.p_title >= 0.08) {
+    return `A title-race clash: ${a.team} have a ${percent(a.p_title)} chance of winning the league, ${b.team} ${percent(b.p_title)}.`;
+  }
+  if (a.p_relegation >= 0.2 && b.p_relegation >= 0.2) {
+    return `A relegation six-pointer: ${a.team} have a ${percent(a.p_relegation)} chance of going down, ${b.team} ${percent(b.p_relegation)}.`;
+  }
+  const inRace = (t) => t.p_top4 >= 0.15 && t.p_top4 <= 0.95;
+  if (inRace(a) && inRace(b)) {
+    return `A fight for the Champions League: ${a.team} have a ${percent(a.p_top4)} chance of the top 4, ${b.team} ${percent(b.p_top4)}.`;
+  }
+  return `${teamStake(a)}; ${teamStake(b)}.`;
+}
+
+/** What is most at stake for one team, as a short phrase. */
+function teamStake(t) {
+  if (t.p_title >= 0.08) return `${t.team} have a ${percent(t.p_title)} chance of the title`;
+  if (t.p_relegation >= 0.1) return `${t.team} have a ${percent(t.p_relegation)} chance of going down`;
+  if (t.p_top4 >= 0.05 && t.p_top4 <= 0.97) return `${t.team} have a ${percent(t.p_top4)} chance of the top 4`;
+  return `${t.team} are safe in mid-table`;
+}
+
+function renderSpotlight(matches, simulation) {
+  const match = matchOfTheWeek(matches, simulation);
+  const slot = document.getElementById("spotlight");
+  if (!match) return; // season over: no spotlight
+  const p = probs(match, MAIN);
+  const card = el("a", "spotlight");
+  card.href = matchUrl(match);
+  card.append(el("div", "spotlight-kicker",
+    `Match of the week · Matchday ${match.matchday} · ${formatDate(match.date)}${match.time ? ` · ${match.time}` : ""}`));
+
+  const row = el("div", "spotlight-teams");
+  const side = (team, chance, cls) => {
+    const box = el("div", `spotlight-side ${cls}`);
+    const name = el("div", "spotlight-name");
+    name.append(kitBadge(team), el("span", "", team));
+    box.append(name, el("div", "spotlight-chance", percent(chance)), el("div", "spotlight-label", `${team} win`));
+    return box;
+  };
+  const draw = el("div", "spotlight-side draw");
+  draw.append(el("div", "spotlight-name", "v"), el("div", "spotlight-chance", percent(p.draw)), el("div", "spotlight-label", "Draw"));
+  row.append(side(match.home_team, p.home, "home"), draw, side(match.away_team, p.away, "away"));
+
+  card.append(row, probabilityBar(p, match, "Our prediction", null), el("p", "spotlight-why", whyItMatters(match, simulation)));
+  slot.append(card);
+}
 
 // ---------- Talking points: headlines worked out from the results ----------
 
