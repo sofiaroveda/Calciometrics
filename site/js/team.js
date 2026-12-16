@@ -30,7 +30,7 @@ function renderHeader(team, table, sim) {
   const row = table.find((t) => t.team === team);
   const title = document.getElementById("team-name");
   title.replaceChildren(kitBadge(team), team);
-  document.title = `${team} · Serie A Analytics`;
+  document.title = `${team} · Calciometrics`;
   document.getElementById("team-summary").textContent = row
     ? `${ordinal(row.position)} in Serie A · ${row.points} points from ${row.played} games · expected to finish on about ${Math.round(sim.exp_points)} points`
     : "";

@@ -12,9 +12,9 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-SITE_NAME = "SERIE A ANALYTICS"
+SITE_NAME = "CALCIOMETRICS"
 TAGLINE = "Predictions for every Serie A match,\ntested honestly against the betting market"
-FEATURES = "Title race  ·  What if? simulator  ·  Updated daily"
+FEATURES = "Weekly write-ups  ·  What if? simulator  ·  Updated every 2 hours"
 
 OUT = Path(__file__).resolve().parent.parent / "site" / "img"
 FONT = "/System/Library/Fonts/Avenir Next Condensed.ttc"

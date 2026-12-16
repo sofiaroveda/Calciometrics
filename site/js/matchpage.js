@@ -34,7 +34,7 @@ function renderHero(match) {
   title.replaceChildren(home, middle, away);
   document.getElementById("match-meta").textContent =
     `Matchday ${match.matchday} · ${formatDate(match.date)}` + (match.status === "played" ? " · Full time" : match.time ? ` · ${match.time} kick-off (Italian time)` : "");
-  document.title = `${match.home_team} v ${match.away_team} · Serie A Analytics`;
+  document.title = `${match.home_team} v ${match.away_team} · Calciometrics`;
 }
 
 function predictionBlock(match) {

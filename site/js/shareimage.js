@@ -2,7 +2,7 @@
 // largest) drawn in the browser from the same facts as the Weekly piece, to download and post by hand.
 import { kitBadge } from "./teams.js";
 
-export const SITE_NAME = "SERIE A ANALYTICS"; // change here (and in tools/make_share_image.py) if the site is renamed
+export const SITE_NAME = "CALCIOMETRICS"; // change here (and in tools/make_share_image.py) if the site is renamed
 const SITE_URL = "sofiaroveda.github.io/Serie_A_Analytics";
 
 const W = 1080;

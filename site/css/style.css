@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Serie A Analytics: shared styles for every page.
+   Calciometrics: shared styles for every page.
    Colours are defined once as "custom properties" (variables) on :root,
    then redefined for dark mode, so the rest of the file never uses raw hex.
    ========================================================================== */

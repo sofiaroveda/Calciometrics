@@ -305,7 +305,7 @@ function render(n) {
     next: watch ? { home: watch.home_team, away: watch.away_team, p: probs(watch, MAIN), date: `Matchday ${n + 1} · ${formatDate(watch.date)}` } : null,
   };
   article.replaceChildren(head, ...stories, ...(next ? [next] : []), shareSection(piece));
-  document.title = `Matchday ${n} · The weekly · Serie A Analytics`;
+  document.title = `Matchday ${n} · The weekly · Calciometrics`;
 }
 
 let lastImageUrl = null;
@@ -319,7 +319,7 @@ function shareSection(piece) {
   const preview = el("img", "weekly-share-preview");
   preview.alt = `Share image for matchday ${piece.n}: ${piece.headline}`;
   const button = el("a", "button weekly-share-button", "Download image");
-  button.download = `serie-a-analytics-matchday-${piece.n}.png`;
+  button.download = `calciometrics-matchday-${piece.n}.png`;
   button.setAttribute("aria-disabled", "true");
   section.append(preview, button);
   const id = ++drawing;

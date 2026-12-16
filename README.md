@@ -1,4 +1,6 @@
-# Serie A Analytics
+# Calciometrics
+
+Serie A predictions, tested honestly against the betting market.
 
 **Live site: https://sofiaroveda.github.io/Serie_A_Analytics/**
 
