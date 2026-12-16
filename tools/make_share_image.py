@@ -79,7 +79,7 @@ def share_image() -> Image.Image:
     d.multiline_text((72, 250), TAGLINE, font=font(DEMI, 50), fill=WHITE, spacing=14)
     d.rectangle([72, 420, 150, 426], fill=NEON)
     d.text((72, 460), FEATURES, font=font(REGULAR, 34), fill=MUTED)
-    d.text((72, 560), "sofiaroveda.github.io/Serie_A_Analytics", font=font(REGULAR, 28), fill=MUTED)
+    d.text((72, 560), "sofiaroveda.github.io/Calciometrics", font=font(REGULAR, 28), fill=MUTED)
     return img
 
 

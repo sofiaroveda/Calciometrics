@@ -2,7 +2,7 @@
 
 Serie A predictions, tested honestly against the betting market.
 
-**Live site: https://sofiaroveda.github.io/Serie_A_Analytics/**
+**Live site: https://sofiaroveda.github.io/Calciometrics/**
 
 A forecasting project: my own models put a probability on every Serie A match, the rest of the season is simulated 10,000 times, and everything is tested honestly against the betting market. The site updates itself within hours of each match.
 

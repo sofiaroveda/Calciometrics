@@ -3,7 +3,7 @@
 import { kitBadge } from "./teams.js";
 
 export const SITE_NAME = "CALCIOMETRICS"; // change here (and in tools/make_share_image.py) if the site is renamed
-const SITE_URL = "sofiaroveda.github.io/Serie_A_Analytics";
+const SITE_URL = "sofiaroveda.github.io/Calciometrics";
 
 const W = 1080;
 const H = 1350;
