@@ -72,6 +72,20 @@
       <h2 class="first">This season's scoreboard</h2>
       <div id="scoreboard"></div>
 
+      <h2>Matchday by matchday</h2>
+      <p class="muted small">How the season's scores have moved as results came in, for the bookmakers, our goals model and Elo. Early on a few surprising results swing everything; the lines settle as the matches add up.</p>
+      <div id="trend">
+        <p class="perf-verdict" id="trend-verdict"></p>
+        <div class="stats strip" id="trend-stats"></div>
+        <div class="segmented" role="tablist" aria-label="What to show" id="trend-tabs">
+          <button role="tab" data-view="score" aria-selected="true">Probability score</button>
+          <button role="tab" data-view="picks" aria-selected="false">Right picks</button>
+        </div>
+        <div class="chart-card" id="trend-chart"></div>
+        <div class="points-legend small muted" id="trend-legend"></div>
+        <p class="muted small" id="trend-note"></p>
+      </div>
+
       <div id="matchday"></div>
 
       <h2>12 seasons of testing</h2>

@@ -4,6 +4,7 @@ import { loadData, formatDate, percent, el, probs, probabilityBar, outcomeLegend
 import { RESULT_TO_OUTCOME, OUTCOMES, groupByDate, matchdayStatus, matchUrl } from "./match.js";
 import { kitBadge } from "./teams.js";
 import { setUpStrip } from "./strip.js";
+import { lineChart } from "./chart.js";
 
 // Forecasters shown for each match: key prefix in the data files and label
 const FORECASTERS = [
@@ -25,6 +26,7 @@ async function main() {
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
     setUpStrip({ matches, total: summary.matchdays, next: summary.current_matchday, onShow: renderMatchday });
     renderScoreboard(summary);
+    renderTrend(matches);
     renderBacktest(backtest);
     renderHitRates(backtest);
     renderStatsBacktest(statsBacktest);
@@ -141,6 +143,115 @@ function renderScoreboard(summary) {
   }
   container.append(list, el("p", "muted small",
     `Over ${board.matches} matches, ranked by Ranked Probability Score (lower is better). This early in the season the order is mostly luck.`));
+}
+
+// ---------- Matchday by matchday ----------
+
+const TREND_COLOURS = { market: "var(--text)", dc: "var(--accent)", elo: "var(--text-muted)" };
+
+/** Ranked Probability Score of one forecast (the same score as the scoreboard and the 12-season test). */
+function matchRps(p, result) {
+  const o = { H: [1, 0], D: [0, 1], A: [0, 0] }[result];
+  return ((p.home - o[0]) ** 2 + (p.home + p.draw - o[0] - o[1]) ** 2) / 2;
+}
+
+/** The forecasters' pick: the most likely outcome. */
+const pick = (p) => (p.home >= p.draw && p.home >= p.away ? "H" : p.away >= p.draw ? "A" : "D");
+
+/** Per matchday and running totals for each forecaster, on matches all three forecast. */
+function trendData(matches) {
+  const scored = matches.filter((m) => m.status === "played" && FORECASTERS.every((f) => probs(m, f.prefix)));
+  const days = [...new Set(scored.map((m) => m.matchday))].sort((a, b) => a - b);
+  const totals = Object.fromEntries(FORECASTERS.map((f) => [f.key, { rps: 0, hits: 0 }]));
+  let n = 0;
+  return days.map((day) => {
+    const games = scored.filter((m) => m.matchday === day);
+    const row = { day, games: games.length, matchday: {}, running: {} };
+    for (const f of FORECASTERS) {
+      let rps = 0, hits = 0;
+      for (const m of games) {
+        const p = probs(m, f.prefix);
+        rps += matchRps(p, m.result);
+        hits += pick(p) === m.result ? 1 : 0;
+      }
+      totals[f.key].rps += rps;
+      totals[f.key].hits += hits;
+      row.matchday[f.key] = { rps: rps / games.length, hits: hits / games.length };
+    }
+    n += games.length;
+    for (const f of FORECASTERS) row.running[f.key] = { rps: totals[f.key].rps / n, hits: totals[f.key].hits / n };
+    return row;
+  });
+}
+
+function renderTrend(matches) {
+  const rows = trendData(matches);
+  const section = document.getElementById("trend");
+  if (rows.length < 2) {
+    section.replaceChildren(el("p", "muted", "The chart appears after the second matchday."));
+    return;
+  }
+  // Headlines: matchdays where our goals model beat the bookmakers, and where we stand now
+  const beat = rows.filter((r) => r.matchday.dc.rps < r.matchday.market.rps);
+  const last = rows.at(-1);
+  const best = rows.reduce((a, b) => (b.matchday.market.rps - b.matchday.dc.rps > a.matchday.market.rps - a.matchday.dc.rps ? b : a));
+  const gap = last.running.dc.rps - last.running.market.rps;
+  document.getElementById("trend-verdict").textContent = trendVerdict(rows);
+  const strip = document.getElementById("trend-stats");
+  for (const [value, label] of [
+    [`${beat.length} of ${rows.length}`, "matchdays where our goals model beat the bookmakers"],
+    [gap <= 0 ? "Ahead" : `${((gap / last.running.market.rps) * 100).toFixed(1)}% behind`, "the bookmakers' probability score so far this season"],
+    [`MD ${best.day}`, `our best matchday against the bookmakers (${percent(best.matchday.dc.hits)} right picks)`],
+  ]) {
+    const box = el("div", "stat");
+    box.append(el("div", "stat-value", value), el("div", "stat-label", label));
+    strip.append(box);
+  }
+
+  const views = {
+    score: { key: "rps", format: (v) => v.toFixed(3), note: "Probability score so far this season (lower is better): how close each forecaster's chances were to what happened, averaged over every match up to that matchday. It rewards giving the right result a high chance, not just picking it." },
+    picks: { key: "hits", format: (v) => `${Math.round(v * 100)}%`, note: "Right picks so far this season: how often each forecaster's most likely result actually happened, over every match up to that matchday." },
+  };
+  const show = (name) => {
+    const view = views[name];
+    document.querySelectorAll("#trend-tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === name)));
+    const chart = document.getElementById("trend-chart");
+    const width = Math.max(300, chart.clientWidth - 16);
+    const series = FORECASTERS.map((f) => ({
+      name: f.label, colour: TREND_COLOURS[f.key], dashed: f.key === "elo", values: rows.map((r) => r.running[f.key][view.key]),
+    }));
+    const tip = (i) => `After MD ${rows[i].day}: ` + FORECASTERS.map((f) => `${f.label} ${view.format(rows[i].running[f.key][view.key])}`).join(" · ");
+    chart.replaceChildren(lineChart(rows.map((r) => String(r.day)), series, { width, height: width < 500 ? 200 : 240, format: view.format, tip }));
+    document.getElementById("trend-note").textContent = view.note;
+    document.getElementById("trend-direction").textContent = name === "score" ? "Lower is better" : "Higher is better";
+  };
+  document.querySelectorAll("#trend-tabs button").forEach((b) => b.addEventListener("click", () => show(b.dataset.view)));
+  const legend = document.getElementById("trend-legend");
+  for (const f of FORECASTERS) {
+    const key = el("span", `key${f.key === "elo" ? " dashed" : ""}`, f.label);
+    key.style.setProperty("--key", TREND_COLOURS[f.key]);
+    legend.append(key);
+  }
+  legend.append(el("span", "trend-direction", ""));
+  legend.lastChild.id = "trend-direction";
+  show("score");
+}
+
+/** One sentence on the story of the season so far: who has led, and since when. */
+function trendVerdict(rows) {
+  const ahead = (r) => r.running.dc.rps < r.running.market.rps;
+  const last = rows.at(-1);
+  // The run of matchdays the current leader has been ahead for
+  let since = rows.length - 1;
+  while (since > 0 && ahead(rows[since - 1]) === ahead(last)) since--;
+  const sinceText = since === 0 ? "every matchday so far" : `every matchday since MD ${rows[since].day}`;
+  const everLed = rows.some(ahead);
+  if (ahead(last)) return `Our goals model is ahead of the bookmakers this season, and has been after ${sinceText}.`;
+  if (everLed) {
+    const lastLead = rows.findLast(ahead);
+    return `Our goals model was ahead of the bookmakers until MD ${lastLead.day}; they have been in front after ${sinceText}. The gap is small, as it is over whole seasons.`;
+  }
+  return "The bookmakers have been ahead of our goals model after every matchday so far, as they usually are over a whole season.";
 }
 
 // ---------- 12 seasons of testing ----------

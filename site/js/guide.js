@@ -40,7 +40,12 @@ function renderHitRates(backtest, summary) {
   const board = summary.scoreboard;
   document.getElementById("hit-rate-season").textContent =
     `Based on ${backtest.overall.matches.toLocaleString("en-GB")} matches from ${backtest.overall.season}.` +
-    (board ? ` This season so far: ${percent(board.dc_hit_rate)} for our prediction and ${percent(board.market_hit_rate)} for the bookmakers, over ${board.matches} matches.` : "");
+    (board ? ` This season so far: ${percent(board.dc_hit_rate)} for our prediction and ${percent(board.market_hit_rate)} for the bookmakers, over ${board.matches} matches. ` : "");
+  if (board) {
+    const link = el("a", "", "See how it has moved matchday by matchday →");
+    link.href = "lab.html"; // the chart is near the top of the Data lab
+    document.getElementById("hit-rate-season").append(link);
+  }
 }
 
 // ---------- Ratings table ----------

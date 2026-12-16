@@ -1014,3 +1014,13 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
+
+/* Data lab: matchday by matchday */
+#trend .stats.strip, #trend .segmented { margin-bottom: 12px; }
+#trend .stats.strip .stat-value { font-size: 1.45rem; }
+#trend-legend .key::before { border-top-color: var(--key); }
+#trend-legend .key.dashed::before { border-top-style: dashed; border-top-width: 2px; }
+#trend-chart .hit:hover { fill: var(--text); fill-opacity: 0.04; }
+.trend-direction { margin-left: auto; font-style: italic; }
+.points-legend { flex-wrap: wrap; row-gap: 4px; }
+.points-legend > span { white-space: nowrap; }

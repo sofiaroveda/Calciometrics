@@ -33,7 +33,7 @@ It is an analysis project, not a betting product.
 | Upsets | The Surprise Index: every result ranked by how unlikely our pre-match prediction made it ("1 in 10"), who pulls off and suffers upsets, and a check that upsets happen as often as our chances say |
 | Team pages | Reached by tapping any team name: its price chart and biggest moves, form, over/underperformance (points vs expected points, goals vs xG), ratings, next matches and results |
 | How it works | The methods in plain English, and how often each one is right |
-| Data lab | Our models side by side with the bookmakers, and the full backtest |
+| Data lab | The season scoreboard and accuracy matchday by matchday, our models side by side with the bookmakers, and the full backtest |
 
 ## How it's built
 
@@ -162,6 +162,7 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 - *Market:* `market.json` is a walk-forward simulation at the start and after each completed matchday (8 or more of 10 played), via `simulate.simulate_as_of`; tracked like share prices with movers and sparklines.
 - *What if?:* re-simulates 10,000 seasons in the browser with the same method as `pipeline/simulate.py`, using a seeded random generator with common random numbers so changes reflect the picks. Browser and Python agree within Monte Carlo noise.
 - *Over or underperforming? (team pages):* expected points = 3 × our pre-match chance of a win + our chance of a draw, summed over games played, against points actually won; goals scored and conceded against real xG from the match stats. Gaps under 1.5 points (2 goals) are called "about as expected". Shown as a running-total chart and one plain-English verdict with the team's league rank when it is in the top or bottom three.
+- *Matchday by matchday (Data lab):* each forecaster's running probability score (RPS) and share of right picks after every matchday, worked out in the browser from the published predictions, on the matches all three forecast (so the last point equals the season scoreboard). Plus: matchdays our goals model beat the bookmakers, the current gap, our best matchday, and one sentence on who has led since when.
 - *Upsets (Surprise Index):* each result rated "1 in N", where N = 1 / our pre-match chance of what happened. Top 10, upsets pulled off and suffered by team, wildest and calmest matchday, and a check of how many sub-25% results happened against how many our chances implied.
 - *Match pages:* a report generated from the data (`pipeline/report.py`, every sentence from a fact), stats, scorers when openfootball has them (only shown if they add up to the score), stat predictions vs actual, last meetings. Possession, line-ups and who got the cards need a paid source.
 - *Link previews:* Open Graph tags on every page and `site/img/share.png` from `tools/make_share_image.py` (Pillow, `pip install -e ".[tools]"`).
@@ -182,12 +183,11 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 
 ## Roadmap
 
-Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages, smooth page transitions.
+Done: data pipeline, Elo, Dixon-Coles, walk-forward backtest, the site, automation every 2 hours, season simulation, Market and team pages, the what-if simulator, the model guide, match pages, stat predictions, table tie-breaks, link previews, the Upsets page, a cleaner layout, Match of the week, over/underperformance on team pages, smooth page transitions, accuracy matchday by matchday on the Data lab.
 
 Next, from reader feedback (in order):
-1. Accuracy over time against the bookmakers, matchday by matchday (a running average, so small samples don't jump around).
-2. A weekly piece written automatically from the data: what the model sees (biggest movers, the most uncertain match, where we disagree with the bookmakers).
-3. A weekly shareable image for social media, posted by hand.
+1. A weekly piece written automatically from the data: what the model sees (biggest movers, the most uncertain match, where we disagree with the bookmakers).
+2. A weekly shareable image for social media, posted by hand.
 
 Later or undecided:
 - The site's name (avoid "Serie A" in a domain). When renamed: `SITE_NAME` in the share-image script, the brand text, `<title>`s and `og:` tags, and the base URL.

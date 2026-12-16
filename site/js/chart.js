@@ -125,3 +125,56 @@ export function pointsChart(rows, { width = 640, height = 220 } = {}) {
   });
   return svg;
 }
+
+/**
+ * Several lines on one chart, e.g. each forecaster's running score after each matchday.
+ * labels: x-axis labels; series: [{ name, colour, dashed, values: [number|null, ...] }]
+ * format: turns a value into axis/tooltip text; tip(i): the tooltip for column i.
+ */
+export function lineChart(labels, series, { width = 640, height = 220, format = String, tip = null } = {}) {
+  const pad = { top: 14, right: 16, bottom: 28, left: 52 };
+  const all = series.flatMap((s) => s.values).filter((v) => v != null);
+  let [low, high] = [Math.min(...all), Math.max(...all)];
+  const margin = (high - low || Math.abs(high) || 1) * 0.12;
+  [low, high] = [low - margin, high + margin];
+  const x = (i) => pad.left + (labels.length === 1 ? 0.5 : i / (labels.length - 1)) * (width - pad.left - pad.right);
+  const y = (v) => pad.top + (1 - (v - low) / (high - low)) * (height - pad.top - pad.bottom);
+
+  const svg = svgEl("svg", { viewBox: `0 0 ${width} ${height}`, class: "price-chart line-chart", role: "img" });
+  svg.setAttribute("aria-label", series.map((s) => `${s.name}: ${format(s.values.filter((v) => v != null).at(-1))} now`).join(", "));
+
+  for (let k = 0; k <= 4; k++) {
+    const v = low + ((high - low) * k) / 4;
+    svg.append(svgEl("line", { x1: pad.left, x2: width - pad.right, y1: y(v), y2: y(v), class: "grid" }));
+    const label = svgEl("text", { x: pad.left - 8, y: y(v) + 4, "text-anchor": "end", class: "axis-label" });
+    label.textContent = format(v);
+    svg.append(label);
+  }
+  const every = Math.max(1, Math.ceil(labels.length / 8));
+  labels.forEach((text, i) => {
+    if (i % every && i !== labels.length - 1) return;
+    const label = svgEl("text", { x: x(i), y: height - 8, "text-anchor": "middle", class: "axis-label" });
+    label.textContent = text;
+    svg.append(label);
+  });
+
+  for (const s of series) {
+    const pts = s.values.map((v, i) => (v == null ? null : `${x(i)},${y(v)}`)).filter(Boolean).join(" ");
+    svg.append(svgEl("polyline", {
+      points: pts, fill: "none", stroke: s.colour, "stroke-width": s.dashed ? 2 : 2.5, "stroke-linejoin": "round",
+      ...(s.dashed ? { "stroke-dasharray": "5 4" } : {}),
+    }));
+    const lastIndex = s.values.findLastIndex((v) => v != null);
+    if (lastIndex >= 0) svg.append(svgEl("circle", { cx: x(lastIndex), cy: y(s.values[lastIndex]), r: 4, fill: s.colour }));
+  }
+  // One invisible column per matchday for the tooltip, so hovering anywhere above a label works
+  if (tip) {
+    const step = labels.length > 1 ? (width - pad.left - pad.right) / (labels.length - 1) : width;
+    labels.forEach((_, i) => {
+      const hit = svgEl("rect", { x: x(i) - step / 2, y: pad.top, width: step, height: height - pad.top - pad.bottom, fill: "transparent", class: "hit" });
+      hit.dataset.tip = tip(i);
+      svg.append(hit);
+    });
+  }
+  return svg;
+}
