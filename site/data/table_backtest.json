@@ -1,0 +1,74 @@
+{
+ "seasons": "2014/15-2025/26",
+ "n_seasons": 12,
+ "moments": [
+  {
+   "moment": "Start of the season",
+   "ours": {
+    "champion": 7,
+    "top4": 2.92,
+    "relegated": 1.5,
+    "position_error": 2.67,
+    "within_2": 11.8
+   },
+   "guess": {
+    "champion": 6,
+    "top4": 2.75,
+    "relegated": 1.5,
+    "position_error": 2.83,
+    "within_2": 10.8
+   }
+  },
+  {
+   "moment": "After matchday 10",
+   "ours": {
+    "champion": 7,
+    "top4": 3.0,
+    "relegated": 1.58,
+    "position_error": 2.1,
+    "within_2": 13.7
+   },
+   "guess": {
+    "champion": 7,
+    "top4": 2.83,
+    "relegated": 1.75,
+    "position_error": 2.46,
+    "within_2": 12.0
+   }
+  },
+  {
+   "moment": "Halfway",
+   "ours": {
+    "champion": 10,
+    "top4": 3.33,
+    "relegated": 2.25,
+    "position_error": 1.56,
+    "within_2": 15.2
+   },
+   "guess": {
+    "champion": 8,
+    "top4": 3.08,
+    "relegated": 2.25,
+    "position_error": 1.78,
+    "within_2": 14.6
+   }
+  },
+  {
+   "moment": "After matchday 29",
+   "ours": {
+    "champion": 11,
+    "top4": 3.5,
+    "relegated": 2.75,
+    "position_error": 1.07,
+    "within_2": 17.5
+   },
+   "guess": {
+    "champion": 11,
+    "top4": 3.42,
+    "relegated": 2.75,
+    "position_error": 1.15,
+    "within_2": 17.4
+   }
+  }
+ ]
+}

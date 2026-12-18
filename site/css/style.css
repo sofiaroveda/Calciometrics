@@ -1119,3 +1119,36 @@ h2.with-action .share-button { float: right; margin-top: -4px; text-transform: n
 .not-found h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1; margin: 6px 0 14px; text-transform: uppercase; }
 .not-found-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
 .not-found-links .share-action { flex: 0 0 auto; }
+
+/* Predicted table: where we put each team in August, and its track record */
+td.aug { color: var(--text-muted); white-space: nowrap; }
+.aug-move { font-size: 0.6rem; margin-left: 3px; vertical-align: 1px; }
+.aug-move.up { color: var(--good, #2f8f4e); }
+.aug-move.down { color: var(--bad, #c0392b); }
+.track { margin-top: 40px; }
+.track h3 { margin-top: 28px; }
+.track-table td, .track-table th { white-space: nowrap; }
+.track-table th:first-child, .track-moment { text-align: left; font-weight: 600; }
+.track-cell strong { display: block; font-variant-numeric: tabular-nums; }
+.track-cell strong.good { color: var(--accent); }
+
+@media (max-width: 600px) {
+  /* Predicted table: tighter cells so the August column fits beside the chances */
+  .sim-table th, .sim-table td { padding-left: 4px; padding-right: 4px; }
+  .sim-table th:first-child, .sim-table td:first-child { padding-left: 8px; }
+  .sim-table td.aug { font-size: 0.85rem; }
+  /* Track record: one card per moment, four numbers in a 2 × 2 grid */
+  .track .table-wrap { overflow: visible; border: none; background: none; box-shadow: none; }
+  .track-table, .track-table tbody { display: block; }
+  .track-table thead { display: none; }
+  .track-table tr {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; padding: 14px 16px; margin-bottom: 10px;
+    border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
+  }
+  .track-table td { border: none; padding: 0; text-align: left; white-space: normal; }
+  .track-table td.track-moment { grid-column: 1 / -1; font-size: 1.05rem; }
+  .track-cell::before {
+    content: attr(data-label); display: block; font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.03em; color: var(--text-muted);
+  }
+}

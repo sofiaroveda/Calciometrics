@@ -115,6 +115,7 @@
               <tr>
                 <th>#</th>
                 <th class="team">Team</th>
+                <th title="Where we put them in August, before a ball was kicked">Aug</th>
                 <th class="hide-narrow" title="Points now">Now</th>
                 <th title="Expected final points">Pts</th>
                 <th title="Chance of winning the league">Title</th>
@@ -127,6 +128,28 @@
           </table>
         </div>
         <p class="muted small" id="sim-note"></p>
+
+        <section class="track" id="track">
+          <h2>Can you trust this table?</h2>
+          <div id="track-season"></div>
+          <h3>Our record in past seasons</h3>
+          <p class="muted" id="track-intro"></p>
+          <div class="table-wrap">
+            <table class="track-table">
+              <thead>
+                <tr>
+                  <th>Predicted…</th>
+                  <th title="Seasons in which the team we put first won the league">Champion</th>
+                  <th title="Teams we put in the top 4 that finished there (of 4)">Top 4</th>
+                  <th title="Teams we put in the bottom 3 that went down (of 3)">Down</th>
+                  <th title="Average number of places each team finished from where we put them">Places off</th>
+                </tr>
+              </thead>
+              <tbody id="track-body"></tbody>
+            </table>
+          </div>
+          <p class="muted small" id="track-note"></p>
+        </section>
       </section>
       <section id="view-whatif" role="tabpanel" aria-labelledby="tab-whatif" hidden>
         <p>
