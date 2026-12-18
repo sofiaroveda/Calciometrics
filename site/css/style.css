@@ -1122,7 +1122,8 @@ h2.with-action .share-button { float: right; margin-top: -4px; text-transform: n
 
 /* Predicted table: where we put each team in August, and its track record */
 td.aug { color: var(--text-muted); white-space: nowrap; }
-.aug-move { font-size: 0.6rem; margin-left: 3px; vertical-align: 1px; }
+.aug-move { font-size: 0.72rem; font-weight: 600; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.sim-key { margin-top: 10px; }
 .aug-move.up { color: var(--good, #2f8f4e); }
 .aug-move.down { color: var(--bad, #c0392b); }
 .track { margin-top: 40px; }
@@ -1137,6 +1138,10 @@ td.aug { color: var(--text-muted); white-space: nowrap; }
   .sim-table th, .sim-table td { padding-left: 4px; padding-right: 4px; }
   .sim-table th:first-child, .sim-table td:first-child { padding-left: 8px; }
   .sim-table td.aug { font-size: 0.85rem; }
+  .sim-table { font-size: 0.9rem; }
+  .sim-table th { font-size: 0.7rem; letter-spacing: 0.01em; }
+  .sim-table td.aug { line-height: 1.1; }
+  .sim-table td.aug .aug-move { display: block; margin-left: 0; font-size: 0.66rem; }
   /* Track record: one card per moment, four numbers in a 2 × 2 grid */
   .track .table-wrap { overflow: visible; border: none; background: none; box-shadow: none; }
   .track-table, .track-table tbody { display: block; }

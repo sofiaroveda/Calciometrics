@@ -55,14 +55,16 @@ function augustOrder(market) {
   return Object.entries(start.teams).sort((a, b) => b[1].exp_points - a[1].exp_points).map(([team]) => team);
 }
 
+/** Where we predicted the team before the season, and how many places it has moved since ("9 ▲6"). */
 function augustCell(team, now, august) {
   const then = august.indexOf(team) + 1;
   const cell = el("td", "aug", then || "–");
   if (then && then !== now) {
-    const up = then > now; // predicted higher now than in August
-    cell.append(el("span", `aug-move ${up ? "up" : "down"}`, up ? "▲" : "▼"));
-    cell.title = `${then}th in August, ${now}th now`.replace(/\b1th/g, "1st").replace(/\b2th/g, "2nd").replace(/\b3th/g, "3rd")
-      .replace(/\b11st/g, "11th").replace(/\b12nd/g, "12th").replace(/\b13rd/g, "13th");
+    const places = Math.abs(then - now);
+    const up = then > now; // predicted higher now than at the start
+    cell.append(el("span", `aug-move ${up ? "up" : "down"}`, `${up ? "▲" : "▼"}${places}`));
+    cell.title = `Predicted ${ordinal(then)} at the start of the season, ${ordinal(now)} now ` +
+      `(${places} place${places === 1 ? "" : "s"} ${up ? "higher" : "lower"})`;
   }
   return cell;
 }
@@ -105,8 +107,8 @@ function renderSeasonCheck(august, table) {
   const played = table[0]?.played ?? 0;
   const box = document.getElementById("track-season");
   box.replaceChildren(
-    el("p", "", `Before a ball was kicked in August, we picked ${august[0]} as champions, ${list(top)} for the top 4 and ` +
-      `${list(bottom)} to go down. That prediction is locked in (the "Aug" column above) and we'll score it in May.`),
+    el("p", "", `Before the season started, we picked ${august[0]} as champions, ${list(top)} for the top 4 and ` +
+      `${list(bottom)} to go down. That prediction is locked in (the "Start" column above) and we'll score it in May.`),
     el("p", "", `So far, after ${played} games: ${topNow.length} of our 4 ${topNow.length === 1 ? "is" : "are"} in the top 4 ` +
       `and ${bottomNow.length} of our 3 ${bottomNow.length === 1 ? "is" : "are"} in the bottom 3, ` +
       `and ${august[0]} ${nowOrder[0] === august[0] ? "are top of the table" : `are ${ordinal(nowOrder.indexOf(august[0]) + 1)} in the table`}.`),
