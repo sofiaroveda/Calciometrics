@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from pipeline.export import build_site_data, league_table, market_checkpoints, upcoming_from_schedule
+from pipeline.export import build_site_data, league_table, market_checkpoints, sitemap, upcoming_from_schedule
 from pipeline.market import best_available_probabilities, implied_probabilities, overround
 
 
@@ -154,3 +154,11 @@ def test_market_point_for_an_unfinished_matchday_is_dated_now():
     points = market_checkpoints(played, schedule, upcoming_from_schedule(schedule, played))
     assert [label for label, _, _ in points] == ["Start", "MD 1"]
     assert points[-1][2] == pd.Timestamp("2026-08-24")  # "now": the next kick-off, not matchday 2's start
+
+
+def test_sitemap_lists_pages_teams_and_matches():
+    xml = sitemap([{"match_id": "2026-12-14_Juventus_Monza"}], ["Hellas Verona", "Inter"], "2026-12-18")
+    assert "<loc>https://sofiaroveda.github.io/Calciometrics/weekly.html</loc>" in xml
+    assert "team.html?team=Hellas%20Verona" in xml
+    assert "match.html?id=2026-12-14_Juventus_Monza" in xml
+    assert xml.count("<url>") == 8 + 2 + 1

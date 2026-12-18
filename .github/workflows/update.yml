@@ -66,7 +66,7 @@ jobs:
             echo "No new results or forecasts today."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git add site/data predictions
+            git add site/data site/sitemap.xml predictions
             git commit -m "Daily update: results, ratings and forecasts ($(date -u +%Y-%m-%d))"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

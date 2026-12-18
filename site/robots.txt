@@ -1,0 +1,5 @@
+# Everyone is welcome to read and list the site
+User-agent: *
+Allow: /
+
+Sitemap: https://sofiaroveda.github.io/Calciometrics/sitemap.xml

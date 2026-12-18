@@ -1113,3 +1113,9 @@ main.container { min-height: 70vh; }
 .hero .share-button { background: rgba(255, 255, 255, 0.08); color: var(--on-pitch); border-color: var(--line); }
 .hero .share-button:hover { border-color: var(--neon); color: var(--neon); }
 h2.with-action .share-button { float: right; margin-top: -4px; text-transform: none; letter-spacing: 0; font-family: var(--font); }
+
+/* The "page not found" page */
+.not-found { padding-top: 64px; padding-bottom: 64px; max-width: 640px; }
+.not-found h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1; margin: 6px 0 14px; text-transform: uppercase; }
+.not-found-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.not-found-links .share-action { flex: 0 0 auto; }

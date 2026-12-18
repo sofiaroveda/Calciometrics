@@ -18,6 +18,9 @@ from pipeline.scorers import scorers_by_match
 from pipeline.tiebreak import order_teams
 
 SITE_DATA_DIR = ROOT / "site" / "data"
+SITE_URL = "https://sofiaroveda.github.io/Calciometrics/"
+# The site's fixed pages, for the sitemap search engines read
+SITE_PAGES = ["", "weekly.html", "table.html", "market.html", "upsets.html", "model.html", "lab.html", "about.html"]
 
 # Benchmark order (see README.md, "Market comparison"): Pinnacle closing where it
 # exists, otherwise the market-average closing price for that match.
@@ -416,6 +419,20 @@ def match_details(
     return details
 
 
+def sitemap(matches: list[dict], teams: list[str], updated: str) -> str:
+    """sitemap.xml: every page, team page and match page, so search engines can find them all."""
+    from xml.sax.saxutils import escape
+
+    urls = [SITE_URL + page for page in SITE_PAGES]
+    urls += [f"{SITE_URL}team.html?team={team.replace(' ', '%20')}" for team in sorted(teams)]
+    urls += [f"{SITE_URL}match.html?id={m['match_id']}" for m in matches]
+    rows = "".join(f"  <url><loc>{escape(url)}</loc><lastmod>{updated}</lastmod></url>\n" for url in urls)
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "</urlset>\n"
+    )
+
+
 def write_site_data(out_dir: Path = SITE_DATA_DIR) -> None:
     """Read the processed CSVs, run the models and write one JSON file per page dataset."""
     matches = pd.read_csv(PROCESSED_DIR / "matches.csv", parse_dates=["date"])
@@ -460,6 +477,9 @@ def write_site_data(out_dir: Path = SITE_DATA_DIR) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     for name, data in content.items():
         (out_dir / f"{name}.json").write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+    teams = sorted({m["home_team"] for m in content["matches"]} | {m["away_team"] for m in content["matches"]})
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    (out_dir.parent / "sitemap.xml").write_text(sitemap(content["matches"], teams, today))
     print(f"Wrote site data to {out_dir}")
 
 
