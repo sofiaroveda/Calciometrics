@@ -134,6 +134,16 @@
         </p>
         <p class="muted small" id="sim-note"></p>
 
+        <section class="finish" id="finish">
+          <h2>Where every team could finish</h2>
+          <p class="muted">Each row is a team, each column a final league position. The darker the square, the more
+            often the team finished there in our simulated seasons (numbers are percentages). Hover or tap a square for the details.</p>
+          <div class="chart-card finish-card" id="finish-map"></div>
+          <div class="zone-key small muted">
+            <span class="cl">Champions League</span> <span class="europe">Europe</span> <span class="releg">Relegation</span>
+          </div>
+        </section>
+
         <section class="track" id="track">
           <h2>Can you trust this table?</h2>
           <div id="track-season"></div>
@@ -201,5 +211,6 @@
       </div>
     </footer>
     <script type="module" src="js/table.js"></script>
+    <script type="module" src="js/motion.js"></script>
   </body>
 </html>

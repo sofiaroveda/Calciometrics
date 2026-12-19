@@ -5,6 +5,7 @@ import { kitBadge } from "./teams.js";
 import { matchUrl } from "./match.js";
 import { METRICS, price, changeBadge, series } from "./stocks.js";
 import { priceChart, pointsChart } from "./chart.js";
+import { chanceChart, pointsChart as pointsEChart } from "./echart.js";
 import { shareButton } from "./share.js";
 import { drawTeamImage } from "./shareimage.js";
 
@@ -69,8 +70,13 @@ function renderChart(team, market, matches) {
       tip: `${c.label === "Start" ? "Before the season" : `After ${c.label}`}: ${price(values[i])} ${m.long}`,
     }));
     const chart = document.getElementById("price-chart");
-    const width = Math.max(300, chart.clientWidth - 16); // match the box it sits in
-    chart.replaceChildren(priceChart(points, { colour: m.colour, width, height: width < 500 ? 200 : 240 }));
+    chanceChart(chart, points, {
+      colour: m.colour,
+      fallback: () => {
+        const width = Math.max(300, chart.clientWidth - 16); // match the box it sits in
+        chart.replaceChildren(priceChart(points, { colour: m.colour, width, height: width < 500 ? 200 : 240 }));
+      },
+    });
     document.getElementById("chart-note").textContent =
       `${m.label}: the ${m.long} after each matchday (x-axis: matchday), from ${market.n_sims.toLocaleString("en-GB")} simulated seasons.`;
     renderMoves(team, market, matches, m);
@@ -228,8 +234,12 @@ function renderLuck(team, matches, details, teams) {
   const legend = el("div", "points-legend small muted");
   legend.append(el("span", "key actual", "Points won"), el("span", "key expected", "Points we expected"));
   section.replaceChildren(el("p", "perf-verdict", luckVerdict(me, all)), strip, chart, legend, el("p", "muted small", xgVerdict(me)));
-  const width = Math.max(300, chart.clientWidth - 16);
-  chart.append(pointsChart(me.rows, { width, height: width < 500 ? 190 : 220 }));
+  pointsEChart(chart, me.rows, {
+    fallback: () => {
+      const width = Math.max(300, chart.clientWidth - 16);
+      chart.replaceChildren(pointsChart(me.rows, { width, height: width < 500 ? 190 : 220 }));
+    },
+  });
   return { me, all };
 }
 

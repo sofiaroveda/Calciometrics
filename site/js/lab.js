@@ -5,6 +5,7 @@ import { RESULT_TO_OUTCOME, OUTCOMES, groupByDate, matchdayStatus, matchUrl } fr
 import { kitBadge } from "./teams.js";
 import { setUpStrip } from "./strip.js";
 import { lineChart } from "./chart.js";
+import { linesChart } from "./echart.js";
 
 // Forecasters shown for each match: key prefix in the data files and label
 const FORECASTERS = [
@@ -216,12 +217,18 @@ function renderTrend(matches) {
     const view = views[name];
     document.querySelectorAll("#trend-tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === name)));
     const chart = document.getElementById("trend-chart");
-    const width = Math.max(300, chart.clientWidth - 16);
     const series = FORECASTERS.map((f) => ({
       name: f.label, colour: TREND_COLOURS[f.key], dashed: f.key === "elo", values: rows.map((r) => r.running[f.key][view.key]),
     }));
     const tip = (i) => `After MD ${rows[i].day}: ` + FORECASTERS.map((f) => `${f.label} ${view.format(rows[i].running[f.key][view.key])}`).join(" · ");
-    chart.replaceChildren(lineChart(rows.map((r) => String(r.day)), series, { width, height: width < 500 ? 200 : 240, format: view.format, tip }));
+    const labels = rows.map((r) => String(r.day));
+    linesChart(chart, labels, series, {
+      format: view.format, tip,
+      fallback: () => {
+        const width = Math.max(300, chart.clientWidth - 16);
+        chart.replaceChildren(lineChart(labels, series, { width, height: width < 500 ? 200 : 240, format: view.format, tip }));
+      },
+    });
     document.getElementById("trend-note").textContent = view.note;
     document.getElementById("trend-direction").textContent = name === "score" ? "Lower is better" : "Higher is better";
   };

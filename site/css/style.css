@@ -1157,3 +1157,126 @@ td.aug { color: var(--text-muted); white-space: nowrap; }
     letter-spacing: 0.03em; color: var(--text-muted);
   }
 }
+
+/* ==========================================================================
+   Motion and polish (js/motion.js, js/echart.js)
+   ========================================================================== */
+
+/* The green-white-red stripe on top catches the light now and then */
+.site-header::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -5px;
+  height: 5px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent) no-repeat;
+  background-size: 18% 100%;
+  animation: stripe-sheen 8s ease-in-out infinite;
+}
+@keyframes stripe-sheen {
+  0% { background-position: -40% 0; }
+  45%, 100% { background-position: 140% 0; }
+}
+
+/* The floodlights breathe and drift a little */
+.hero::before { animation: floodlights 10s ease-in-out infinite alternate; }
+@keyframes floodlights {
+  from { opacity: 0.7; transform: translateX(-1.5%); }
+  to { opacity: 1; transform: translateX(1.5%); }
+}
+
+/* Menu links: the underline grows in from the middle */
+.nav a { position: relative; transition: color 0.2s; }
+.nav > a:not([aria-current="page"])::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  right: 50%;
+  bottom: -2px;
+  height: 2px;
+  background: var(--on-pitch-muted);
+  transition: left 0.25s ease, right 0.25s ease;
+}
+.nav > a:not([aria-current="page"]):hover::after { left: 0; right: 0; }
+
+/* A soft light follows the pointer across cards */
+@media (hover: hover) {
+  :is(.match, .point, .stat, .card, .list-row, .compare-match, .weekly-story, .team-grid > a):hover {
+    background-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
+  }
+  .spotlight:hover {
+    background:
+      radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(61, 220, 132, 0.13), transparent 70%),
+      linear-gradient(160deg, color-mix(in srgb, var(--pitch), white 8%), color-mix(in srgb, var(--pitch), white 3%));
+  }
+}
+
+/* Match of the week: a faint LED dot grid, like a stadium scoreboard */
+.spotlight { position: relative; isolation: isolate; }
+.spotlight::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.3px) 0 0 / 6px 6px;
+  mask-image: linear-gradient(180deg, #000, transparent 75%);
+}
+.spotlight-chance { text-shadow: 0 0 22px currentColor; }
+
+/* Shirts swing on their hanger when you point at a team */
+a.team-link:hover .kit, .spotlight:hover .kit, a.match-link:hover .kit {
+  animation: kit-swing 0.7s ease;
+  transform-origin: 50% 8%;
+}
+@keyframes kit-swing {
+  25% { transform: rotate(-9deg); }
+  55% { transform: rotate(6deg); }
+  80% { transform: rotate(-2deg); }
+}
+
+/* Tabs: one green pill slides to the chosen tab (placed by js/motion.js) */
+.segmented.has-thumb { position: relative; }
+.seg-thumb {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 0;
+  border-radius: 999px;
+  background: var(--neon);
+}
+.segmented.has-thumb button { position: relative; z-index: 1; transition: color 0.2s; }
+.segmented.has-thumb button[aria-selected="true"] { background: transparent; }
+.segmented button:active, .md-chip:active, .strip-arrow:active { transform: scale(0.95); }
+.md-chip { transition: background 0.15s, border-color 0.15s, transform 0.15s; }
+
+/* The little green-white-red burst when you press a tab or matchday */
+.spark-layer { position: fixed; z-index: 100; width: 0; height: 0; pointer-events: none; }
+.spark-layer span {
+  position: absolute;
+  left: -1px;
+  top: -5px;
+  width: 2px;
+  height: 10px;
+  border-radius: 2px;
+  transform-origin: 50% 100%;
+}
+
+/* Table rows light up under the pointer */
+tbody tr { transition: background-color 0.15s; }
+@media (hover: hover) {
+  tbody tr:hover { background-color: color-mix(in srgb, var(--accent) 6%, transparent); }
+}
+
+/* ECharts boxes */
+.echart { width: 100%; height: 240px; }
+.chart-card .echart { margin-bottom: 4px; }
+
+/* Table page: where every team could finish */
+.finish h2 { margin-top: 36px; }
+.finish-card { padding: 6px 4px 0; }
+.finish .zone-key { margin-top: 8px; }

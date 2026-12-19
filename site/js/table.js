@@ -3,6 +3,7 @@
 // and its track record (data/market.json, data/table_backtest.json), and the What if? simulator (js/whatif.js).
 import { loadData, el, formatDate, showError } from "./common.js";
 import { teamLink } from "./stocks.js";
+import { finishMap } from "./echart.js";
 
 /** Zone for a league position (Serie A: top 4 Champions League, 5-6 Europe, bottom 3 relegated). */
 function zone(position, teams) {
@@ -85,6 +86,8 @@ function renderPredicted(sim, august) {
     );
     body.append(row);
   });
+  const zoneName = (position) => zone(position, sim.teams.length).replace("zone-", "");
+  finishMap(document.getElementById("finish-map"), sim.teams, { seasons: sim.n_sims, zone: zoneName });
   document.getElementById("sim-note").textContent =
     "Ordered by expected final points. \"Pts\" is the average final total across all simulated seasons. Each " +
     "simulated season, every team is randomly a little stronger or weaker than its current rating, because form, " +
