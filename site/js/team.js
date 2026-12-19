@@ -1,7 +1,7 @@
 // Team page (team.html?team=Inter): the team's "share price" over the season, its biggest
 // moves, form, over/underperformance, ratings, next matches and results.
 import { loadData, el, formatDate, percent, probs, enableTooltips, showError } from "./common.js";
-import { kitBadge, kitColours } from "./teams.js";
+import { kitBadge, kitColours, teamColour } from "./teams.js";
 import { matchUrl } from "./match.js";
 import { METRICS, price, changeBadge, series } from "./stocks.js";
 import { priceChart, pointsChart } from "./chart.js";
@@ -39,6 +39,7 @@ function tintHero(team) {
       ? `linear-gradient(90deg, ${base} 50%, ${detail} 50%)`
       : `linear-gradient(90deg, ${base} 0 80%, ${detail} 80%)`;
   hero.style.setProperty("--kit-a", base);
+  hero.style.setProperty("--kit-main", teamColour(team) ?? base); // Inter's blue rather than black
   hero.style.setProperty("--kit-b", detail);
   hero.style.setProperty("--kit-band", band);
   hero.classList.add("team-hero");

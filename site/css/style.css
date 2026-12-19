@@ -1442,14 +1442,15 @@ html:not(.loaded) .hero .slot:empty {
 
 /* Header and hero: plain dark band, no pitch drawing, no drifting lights, no grain */
 .v2 .site-header::before { content: none; }
-.v2 .hero { background: var(--pitch); padding: 28px 0 0; border-bottom: none; }
-.v2 .hero::before, .v2 .hero::after { content: none; }
+.v2 .hero { background: var(--pitch); padding: 28px 0 30px; border-bottom: none; }
+.v2 .hero:has(.md-strip) { padding-bottom: 0; } /* the matchday tabs sit on the bottom edge */
+.v2 .hero:not(.match-hero)::before, .v2 .hero::after { content: none; }
 .v2 .hero h1 { font-family: var(--font); text-transform: none; font-weight: 700; font-size: 2.1rem; letter-spacing: -0.02em; }
 .v2 .hero h1 + p { font-size: 1rem; }
 .v2 a.team-link:hover .kit, .v2 a.match-link:hover .kit { animation: none; }
 
 /* Headings: sentence case in the text font; the condensed font is kept for numbers and scores */
-.v2 main h2 {
+.v2 main h2:not(.weekly-title) {
   font-family: var(--font);
   text-transform: none;
   font-weight: 700;
@@ -1600,4 +1601,134 @@ a.story-item:hover .story-headline { color: var(--accent); }
   .fixture { grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr); column-gap: 8px; }
   .fx-team { font-size: 0.95rem; gap: 6px; }
   .fx-score { font-size: 1.3rem; }
+}
+
+/* ---------- New design on every page: the shared pieces ---------- */
+
+/* Smaller headings and the Weekly headline in sentence case too */
+.v2 main h3 { font-family: var(--font); text-transform: none; letter-spacing: -0.01em; }
+.v2 .section-kicker { font-family: var(--font); text-transform: none; letter-spacing: 0; font-size: 1.05rem; color: var(--text); }
+.v2 main h2.weekly-title { font-family: var(--font); text-transform: none; letter-spacing: -0.02em; font-weight: 700; }
+.v2 .hero h1 .kit { flex: none; }
+.v2 .hero-score { font-family: var(--font-display); }
+
+/* Tabs: text with a sliding underline instead of a green pill */
+.v2 .segmented {
+  display: flex;
+  gap: 22px;
+  padding: 0;
+  margin-bottom: 18px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+}
+.v2 .segmented button { padding: 10px 0; border-radius: 0; font-weight: 600; color: var(--text-muted); }
+.v2 .segmented button:hover { color: var(--text); }
+.v2 .segmented button[aria-selected="true"] { background: none; color: var(--text); box-shadow: inset 0 -2px var(--accent); }
+.v2 .segmented.has-thumb button[aria-selected="true"] { box-shadow: none; }
+.v2 .seg-thumb { top: auto; bottom: -1px; height: 2px; border-radius: 0; background: var(--accent); }
+.v2 .segmented button:active { transform: none; }
+
+/* Fewer boxes: tiles, tables, charts and lists sit on the page between hairlines */
+.v2 .stats { gap: 0 24px; }
+.v2 .stats .stat { background: none; border: none; border-radius: 0; border-top: 1px solid var(--border); padding: 14px 0; }
+.v2 .stats.strip { gap: 0; background: none; border: none; border-radius: 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.v2 .stats.strip .stat { border-top: none; padding: 14px 16px 14px 0; }
+.v2 .stats.strip .stat + .stat { padding-left: 16px; }
+.v2 .table-wrap { background: none; border: none; border-radius: 0; }
+.v2 .table-wrap table thead th { border-bottom: 1px solid var(--text-muted); }
+.v2 .chart-card { background: none; border: none; border-radius: 0; padding: 4px 0 0; }
+.v2 .list-card { background: none; border: none; border-radius: 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.v2 .list-row { padding-left: 0; padding-right: 0; }
+@media (hover: hover) { .v2 .list-row:hover { background: none; } .v2 .list-row:hover strong { color: var(--accent); } }
+.v2 .meters { background: none; border: none; border-radius: 0; padding: 0; }
+.v2 .cards { gap: 0 28px; }
+.v2 .card { background: none; border: none; border-radius: 0; border-top: 1px solid var(--border); padding: 16px 0; }
+.v2 .card h3 { text-transform: none; }
+.v2 .team-grid { gap: 0 24px; }
+.v2 .team-grid a.team-link { background: none; border: none; border-radius: 0; border-bottom: 1px solid var(--border); padding: 10px 0; }
+
+/* Cards that tell a story (Market risers and fallers) look like the home page's story strip */
+.v2 .points .point {
+  background: none;
+  border: none;
+  border-radius: 0;
+  border-top: 1px solid var(--border);
+  padding: 16px 0 18px;
+}
+.v2 .point-kicker { text-transform: none; letter-spacing: 0; font-size: 0.8rem; color: var(--text-muted); }
+.v2 .point-headline { font-size: 1.55rem; margin: 4px 0 2px; }
+.v2 a.point.mover:hover { transform: none; }
+.v2 a.point.mover:hover .point-headline { color: var(--accent); }
+.v2 .points { column-gap: 28px; row-gap: 0; }
+
+/* Upsets: each upset is a block between hairlines rather than a card */
+.v2 .upset-list { gap: 0 28px; }
+.v2 a.match-link .match, .v2 .match {
+  background: none;
+  border: none;
+  border-radius: 0;
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
+  margin: 0;
+}
+.v2 a.match-link:hover .match { transform: none; }
+.v2 a.match-link:hover .team-name .label { color: var(--accent); }
+
+/* Weekly: "Next up" box washed lightly instead of a bordered card */
+.v2 .weekly-next { background: color-mix(in srgb, var(--accent) 6%, transparent); border: none; }
+
+/* Match pages: the hero is washed in both clubs' colours, like Match of the week */
+.v2 .hero.match-hero {
+  background: linear-gradient(100deg,
+    color-mix(in srgb, var(--home-c) 34%, var(--pitch)) 0%,
+    color-mix(in srgb, var(--home-c) 8%, var(--pitch)) 40%,
+    color-mix(in srgb, var(--away-c) 8%, var(--pitch)) 60%,
+    color-mix(in srgb, var(--away-c) 34%, var(--pitch)) 100%);
+  padding-bottom: 28px;
+}
+.v2 .hero.match-hero::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 3px;
+  animation: none;
+  transform: none;
+  opacity: 1;
+  background: linear-gradient(90deg, var(--home-c) 50%, var(--away-c) 50%);
+}
+/* Team pages: the hero is washed in the club's colour, with the shirt as a band along the bottom */
+.v2 .hero.team-hero {
+  background: linear-gradient(100deg, color-mix(in srgb, var(--kit-main) 38%, var(--pitch)) 0%, var(--pitch) 60%);
+  padding-bottom: 28px;
+  border-bottom: 5px solid;
+  border-image: var(--kit-band) 1;
+}
+
+/* ---------- The shimmer on the most important numbers ----------
+   A soft highlight passes across the number every few seconds (after reactbits.dev's Shiny Text).
+   Used sparingly: Match of the week, the title race, a team's chances, the biggest upset. */
+.v2 :is(.motw-side:not(.draw) .motw-pct, .story-item:first-child .story-headline, #tickers .stat-value, #headlines .stat:first-child .stat-value, .movers .point-headline) {
+  --shine-base: var(--text);
+  --shine-glint: color-mix(in srgb, var(--accent) 55%, var(--surface));
+  background: linear-gradient(110deg, var(--shine-base) 0 40%, var(--shine-glint) 50%, var(--shine-base) 60% 100%) 0 0 / 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 5.5s ease-in-out 1s infinite;
+}
+.v2 .motw-side:not(.draw) .motw-pct { --shine-base: var(--on-pitch); --shine-glint: var(--neon); }
+@keyframes shine {
+  0% { background-position: 100% 0; }
+  35%, 100% { background-position: 0% 0; }
+}
+.v2 .leaderboard { background: none; border: none; border-radius: 0; padding: 0; border-top: 1px solid var(--border); }
+.v2 .leaderboard li { padding: 12px 0; }
+.v2 .leaderboard li:last-child { border-bottom: 1px solid var(--border); }
+.v2 .weekly-kicker, .v2 .weekly-label { font-size: 0.82rem; letter-spacing: 0; text-transform: none; }
+@media (max-width: 760px) {
+  /* Upsets: the four headline numbers wrap to two rows; the second row starts flush left */
+  .v2 .stats.strip.upset-strip .stat:nth-child(3) { border-left: none; padding-left: 0; }
+  .v2 .stats.strip.upset-strip .stat:nth-child(n + 3) { border-top: 1px solid var(--border); }
 }

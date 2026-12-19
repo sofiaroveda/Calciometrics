@@ -24,7 +24,7 @@ const REVEAL = [
   "tbody > tr", ".track-table tbody tr", ".compare-match", ".team-grid > *", ".fixtures > .fixture", ".story > *",
 ].join(",");
 // Numbers that count up
-const COUNT = ".stat-value, .spotlight-chance, .meter-value, .pick-chance, .track-cell strong";
+const COUNT = ".stat-value, .spotlight-chance, .motw-pct, .meter-value, .pick-chance, .track-cell strong";
 // Cards the pointer light follows
 const GLOW = ".match, .point, .stat, .card, .spotlight, .list-row, .compare-match, .weekly-story, .team-grid > a";
 

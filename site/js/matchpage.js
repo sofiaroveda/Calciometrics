@@ -4,7 +4,7 @@ import { loadData, el, formatDate, percent, probs, probabilityBar, enableTooltip
 import { RESULT_TO_OUTCOME, chanceText, favourite, verdict } from "./match.js";
 import { shareButton } from "./share.js";
 import { drawMatchImage } from "./shareimage.js";
-import { kitBadge } from "./teams.js";
+import { kitBadge, teamColour } from "./teams.js";
 import { teamLink } from "./stocks.js";
 
 const MAIN = "dc"; // our prediction = the goals model
@@ -34,6 +34,11 @@ function renderHero(match) {
   away.append(match.away_team, kitBadge(match.away_team));
   const middle = el("span", "hero-score", match.status === "played" ? `${match.home_goals}–${match.away_goals}` : "v");
   title.replaceChildren(home, middle, away);
+  // The hero is washed in the two clubs' colours (home from the left, away from the right)
+  const hero = document.querySelector(".hero");
+  hero.style.setProperty("--home-c", teamColour(match.home_team) ?? "#d9d9d9");
+  hero.style.setProperty("--away-c", teamColour(match.away_team) ?? "#d9d9d9");
+  hero.classList.add("match-hero");
   document.getElementById("match-meta").textContent =
     `Matchday ${match.matchday} · ${formatDate(match.date)}` + (match.status === "played" ? " · Full time" : match.time ? ` · ${match.time} kick-off (Italian time)` : "");
   document.title = `${match.home_team} v ${match.away_team} · Calciometrics`;
