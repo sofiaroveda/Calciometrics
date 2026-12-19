@@ -2357,145 +2357,145 @@
   {
    "label": "Now",
    "matchday": 15,
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "teams": {
     "Inter": {
-     "p_title": 0.4292,
-     "p_top4": 0.9347,
+     "p_title": 0.4342,
+     "p_top4": 0.9382,
      "p_relegation": 0.0,
-     "exp_points": 82.6,
+     "exp_points": 82.5,
      "points": 37
     },
     "Lazio": {
-     "p_title": 0.2309,
-     "p_top4": 0.8432,
+     "p_title": 0.2301,
+     "p_top4": 0.8507,
      "p_relegation": 0.0,
      "exp_points": 79.0,
      "points": 42
     },
     "Roma": {
-     "p_title": 0.2091,
-     "p_top4": 0.8442,
+     "p_title": 0.2039,
+     "p_top4": 0.8411,
      "p_relegation": 0.0,
      "exp_points": 78.7,
      "points": 33
     },
     "Milan": {
-     "p_title": 0.0685,
-     "p_top4": 0.5963,
+     "p_title": 0.071,
+     "p_top4": 0.5958,
      "p_relegation": 0.0,
-     "exp_points": 73.6,
+     "exp_points": 73.5,
      "points": 34
     },
     "Como": {
-     "p_title": 0.0596,
-     "p_top4": 0.5908,
+     "p_title": 0.0581,
+     "p_top4": 0.5865,
      "p_relegation": 0.0,
-     "exp_points": 73.3,
+     "exp_points": 73.2,
      "points": 32
     },
     "Juventus": {
-     "p_title": 0.0016,
-     "p_top4": 0.0708,
-     "p_relegation": 0.0001,
+     "p_title": 0.001,
+     "p_top4": 0.0747,
+     "p_relegation": 0.0002,
      "exp_points": 61.5,
      "points": 24
     },
     "Napoli": {
-     "p_title": 0.0002,
-     "p_top4": 0.0346,
+     "p_title": 0.0004,
+     "p_top4": 0.0331,
      "p_relegation": 0.0004,
      "exp_points": 58.9,
      "points": 20
     },
     "Atalanta": {
-     "p_title": 0.0004,
-     "p_top4": 0.0423,
-     "p_relegation": 0.0002,
-     "exp_points": 58.7,
+     "p_title": 0.0009,
+     "p_top4": 0.0392,
+     "p_relegation": 0.0007,
+     "exp_points": 58.8,
      "points": 22
     },
     "Frosinone": {
-     "p_title": 0.0002,
-     "p_top4": 0.0257,
-     "p_relegation": 0.0006,
-     "exp_points": 56.6,
+     "p_title": 0.0003,
+     "p_top4": 0.0255,
+     "p_relegation": 0.0013,
+     "exp_points": 56.5,
      "points": 27
     },
     "Bologna": {
-     "p_title": 0.0003,
-     "p_top4": 0.0168,
-     "p_relegation": 0.0008,
+     "p_title": 0.0001,
+     "p_top4": 0.0144,
+     "p_relegation": 0.0011,
      "exp_points": 55.7,
      "points": 22
     },
     "Genoa": {
      "p_title": 0.0,
-     "p_top4": 0.0002,
-     "p_relegation": 0.0547,
-     "exp_points": 44.3,
+     "p_top4": 0.0001,
+     "p_relegation": 0.0558,
+     "exp_points": 44.4,
      "points": 17
     },
     "Torino": {
      "p_title": 0.0,
-     "p_top4": 0.0002,
-     "p_relegation": 0.0655,
-     "exp_points": 44.0,
+     "p_top4": 0.0004,
+     "p_relegation": 0.0637,
+     "exp_points": 43.9,
      "points": 16
     },
     "Cagliari": {
      "p_title": 0.0,
-     "p_top4": 0.0,
-     "p_relegation": 0.1006,
-     "exp_points": 41.9,
+     "p_top4": 0.0001,
+     "p_relegation": 0.0996,
+     "exp_points": 41.8,
      "points": 17
     },
     "Monza": {
      "p_title": 0.0,
-     "p_top4": 0.0001,
-     "p_relegation": 0.1457,
-     "exp_points": 40.8,
+     "p_top4": 0.0002,
+     "p_relegation": 0.1406,
+     "exp_points": 40.9,
      "points": 16
     },
     "Fiorentina": {
      "p_title": 0.0,
-     "p_top4": 0.0001,
-     "p_relegation": 0.1542,
-     "exp_points": 40.6,
+     "p_top4": 0.0,
+     "p_relegation": 0.1514,
+     "exp_points": 40.5,
      "points": 12
     },
     "Sassuolo": {
      "p_title": 0.0,
      "p_top4": 0.0,
-     "p_relegation": 0.2965,
-     "exp_points": 37.3,
-     "points": 12
-    },
-    "Parma": {
-     "p_title": 0.0,
-     "p_top4": 0.0,
-     "p_relegation": 0.4315,
-     "exp_points": 34.5,
-     "points": 11
+     "p_relegation": 0.1758,
+     "exp_points": 39.7,
+     "points": 15
     },
     "Udinese": {
      "p_title": 0.0,
      "p_top4": 0.0,
-     "p_relegation": 0.4863,
-     "exp_points": 33.7,
+     "p_relegation": 0.4966,
+     "exp_points": 33.5,
      "points": 9
     },
     "Lecce": {
      "p_title": 0.0,
      "p_top4": 0.0,
-     "p_relegation": 0.5572,
+     "p_relegation": 0.5491,
      "exp_points": 32.7,
      "points": 13
+    },
+    "Parma": {
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_relegation": 0.555,
+     "exp_points": 32.6,
+     "points": 11
     },
     "Venezia": {
      "p_title": 0.0,
      "p_top4": 0.0,
-     "p_relegation": 0.7057,
+     "p_relegation": 0.7087,
      "exp_points": 30.0,
      "points": 11
     }
