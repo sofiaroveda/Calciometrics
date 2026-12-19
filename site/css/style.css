@@ -6,19 +6,20 @@
 
 :root {
   color-scheme: light;
-  --bg: #f3f2ec; /* warm chalk */
+  --bg: #f1f4f0; /* touchline chalk: white with a breath of grass */
   --surface: #ffffff;
-  --surface-2: #f7f6f1;
-  --border: #e6e4dc;
+  --surface-2: #f6f8f5;
+  --border: #e0e6de;
   --text: #14171a;
   --text-muted: #5a5f5a;
   --accent: #0d6b44; /* links: pitch green */
   --on-accent: #ffffff; /* text on an accent-coloured fill */
 
-  --pitch: #0c1210; /* header and hero: near-black, like a floodlit night match */
+  --pitch: #0f3b2b; /* header and hero: a floodlit pitch at night */
+  --board: #0c1210; /* the near-black of a stadium scoreboard, behind club colours */
   --on-pitch: #ffffff;
-  --on-pitch-muted: #9fb3a8;
-  --line: #2c3a33; /* hairlines on the dark header */
+  --on-pitch-muted: #b3cdbf;
+  --line: #2b5744; /* hairlines on the green header */
   --neon: #3ddc84; /* bright pitch green for highlights on the dark header */
   --on-neon: #06301a;
 
@@ -51,6 +52,8 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
+    --pitch: #0b2a1f;
+    --line: #23473a;
     --bg: #0d1411;
     --surface: #16201b;
     --surface-2: #1b2721;
@@ -72,6 +75,8 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --pitch: #0b2a1f;
+  --line: #23473a;
   --bg: #0d1411;
   --surface: #16201b;
   --surface-2: #1b2721;
@@ -1471,10 +1476,10 @@ html:not(.loaded) .hero .slot:empty {
   border-radius: 14px;
   background:
     linear-gradient(100deg,
-      color-mix(in srgb, var(--home-c) 34%, var(--pitch)) 0%,
-      color-mix(in srgb, var(--home-c) 10%, var(--pitch)) 38%,
-      color-mix(in srgb, var(--away-c) 10%, var(--pitch)) 62%,
-      color-mix(in srgb, var(--away-c) 34%, var(--pitch)) 100%);
+      color-mix(in srgb, var(--home-c) 34%, var(--board)) 0%,
+      color-mix(in srgb, var(--home-c) 10%, var(--board)) 38%,
+      color-mix(in srgb, var(--away-c) 10%, var(--board)) 62%,
+      color-mix(in srgb, var(--away-c) 34%, var(--board)) 100%);
   border: 1px solid rgba(255, 255, 255, 0.08);
   position: relative;
   overflow: hidden;
@@ -1681,10 +1686,10 @@ a.story-item:hover .story-headline { color: var(--accent); }
 /* Match pages: the hero is washed in both clubs' colours, like Match of the week */
 .v2 .hero.match-hero {
   background: linear-gradient(100deg,
-    color-mix(in srgb, var(--home-c) 34%, var(--pitch)) 0%,
-    color-mix(in srgb, var(--home-c) 8%, var(--pitch)) 40%,
-    color-mix(in srgb, var(--away-c) 8%, var(--pitch)) 60%,
-    color-mix(in srgb, var(--away-c) 34%, var(--pitch)) 100%);
+    color-mix(in srgb, var(--home-c) 34%, var(--board)) 0%,
+    color-mix(in srgb, var(--home-c) 8%, var(--board)) 40%,
+    color-mix(in srgb, var(--away-c) 8%, var(--board)) 60%,
+    color-mix(in srgb, var(--away-c) 34%, var(--board)) 100%);
   padding-bottom: 28px;
 }
 .v2 .hero.match-hero::before {
@@ -1699,7 +1704,7 @@ a.story-item:hover .story-headline { color: var(--accent); }
 }
 /* Team pages: the hero is washed in the club's colour, with the shirt as a band along the bottom */
 .v2 .hero.team-hero {
-  background: linear-gradient(100deg, color-mix(in srgb, var(--kit-main) 38%, var(--pitch)) 0%, var(--pitch) 60%);
+  background: linear-gradient(100deg, color-mix(in srgb, var(--kit-main) 38%, var(--board)) 0%, var(--board) 60%);
   padding-bottom: 28px;
   border-bottom: 5px solid;
   border-image: var(--kit-band) 1;
