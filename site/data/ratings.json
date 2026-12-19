@@ -92,16 +92,16 @@
    "defence": 1.22
   },
   {
-   "team": "Udinese",
-   "elo": 1433,
-   "attack": 0.91,
-   "defence": 1.13
-  },
-  {
    "team": "Cagliari",
    "elo": 1433,
    "attack": 0.8,
    "defence": 1.01
+  },
+  {
+   "team": "Udinese",
+   "elo": 1433,
+   "attack": 0.91,
+   "defence": 1.13
   },
   {
    "team": "Parma",
