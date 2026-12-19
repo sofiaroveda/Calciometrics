@@ -3,8 +3,8 @@
  "teams": [
   {
    "team": "Inter",
-   "elo": 1648,
-   "attack": 1.97,
+   "elo": 1644,
+   "attack": 1.93,
    "defence": 0.87
   },
   {
@@ -21,8 +21,8 @@
   },
   {
    "team": "Lazio",
-   "elo": 1581,
-   "attack": 1.33,
+   "elo": 1574,
+   "attack": 1.26,
    "defence": 0.8
   },
   {
@@ -35,73 +35,73 @@
    "team": "Napoli",
    "elo": 1558,
    "attack": 1.15,
-   "defence": 0.71
+   "defence": 0.72
   },
   {
    "team": "Juventus",
    "elo": 1556,
    "attack": 1.23,
-   "defence": 0.76
+   "defence": 0.77
   },
   {
    "team": "Atalanta",
    "elo": 1538,
-   "attack": 1.33,
+   "attack": 1.34,
    "defence": 0.92
   },
   {
    "team": "Bologna",
    "elo": 1517,
-   "attack": 1.07,
+   "attack": 1.08,
    "defence": 0.86
   },
   {
    "team": "Frosinone",
-   "elo": 1479,
-   "attack": 1.61,
-   "defence": 1.47
+   "elo": 1486,
+   "attack": 1.6,
+   "defence": 1.32
   },
   {
    "team": "Fiorentina",
    "elo": 1462,
-   "attack": 1.04,
-   "defence": 1.06
+   "attack": 1.05,
+   "defence": 1.07
   },
   {
    "team": "Torino",
    "elo": 1458,
-   "attack": 0.99,
-   "defence": 1.07
+   "attack": 1.0,
+   "defence": 1.08
   },
   {
    "team": "Genoa",
    "elo": 1453,
-   "attack": 0.87,
-   "defence": 0.99
+   "attack": 0.88,
+   "defence": 1.0
   },
   {
    "team": "Monza",
    "elo": 1446,
-   "attack": 1.03,
-   "defence": 1.3
+   "attack": 1.04,
+   "defence": 1.31
   },
   {
    "team": "Sassuolo",
    "elo": 1443,
    "attack": 1.04,
-   "defence": 1.22
+   "defence": 1.23
   },
   {
    "team": "Udinese",
    "elo": 1433,
-   "attack": 0.91,
-   "defence": 1.13
+   "attack": 0.92,
+   "defence": 1.14
   },
   {
    "team": "Cagliari",
    "elo": 1433,
-   "attack": 0.79,
-   "defence": 1.01
+   "attack": 0.8,
+   "defence": 1.02
   },
   {
    "team": "Parma",
@@ -113,19 +113,19 @@
    "team": "Venezia",
    "elo": 1414,
    "attack": 0.63,
-   "defence": 1.13
+   "defence": 1.14
   },
   {
    "team": "Lecce",
-   "elo": 1408,
+   "elo": 1412,
    "attack": 0.7,
-   "defence": 1.12
+   "defence": 1.08
   }
  ],
  "goals_model": {
-  "base_goals": 1.185,
-  "home_boost": 1.147,
-  "rho": 0.026
+  "base_goals": 1.171,
+  "home_boost": 1.16,
+  "rho": 0.021
  },
  "elo_k": 10.0
 }
