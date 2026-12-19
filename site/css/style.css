@@ -1637,7 +1637,6 @@ a.story-item:hover .story-headline { color: var(--accent); }
 .v2 .stats.strip .stat { border-top: none; padding: 14px 16px 14px 0; }
 .v2 .stats.strip .stat + .stat { padding-left: 16px; }
 .v2 .table-wrap { background: none; border: none; border-radius: 0; }
-.v2 .table-wrap table thead th { border-bottom: 1px solid var(--text-muted); }
 .v2 .chart-card { background: none; border: none; border-radius: 0; padding: 4px 0 0; }
 .v2 .list-card { background: none; border: none; border-radius: 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .v2 .list-row { padding-left: 0; padding-right: 0; }
@@ -1709,19 +1708,27 @@ a.story-item:hover .story-headline { color: var(--accent); }
 /* ---------- The shimmer on the most important numbers ----------
    A soft highlight passes across the number every few seconds (after reactbits.dev's Shiny Text).
    Used sparingly: Match of the week, the title race, a team's chances, the biggest upset. */
-.v2 :is(.motw-side:not(.draw) .motw-pct, .story-item:first-child .story-headline, #tickers .stat-value, #headlines .stat:first-child .stat-value, .movers .point-headline) {
+.v2 :where(.motw-pct, .story-headline, .stat-value, .movers .point-headline, .hero-score, .fx-score, .track-cell strong) {
   --shine-base: var(--text);
-  --shine-glint: color-mix(in srgb, var(--accent) 55%, var(--surface));
-  background: linear-gradient(110deg, var(--shine-base) 0 40%, var(--shine-glint) 50%, var(--shine-base) 60% 100%) 0 0 / 250% 100%;
+  --shine-glint: var(--accent);
+  background: linear-gradient(105deg, var(--shine-base) 0 38%, var(--shine-glint) 46%, var(--shine-glint) 54%, var(--shine-base) 62% 100%) 0 0 / 260% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: shine 5.5s ease-in-out 1s infinite;
+  animation: shine 6s ease-in-out 1.2s infinite;
 }
-.v2 .motw-side:not(.draw) .motw-pct { --shine-base: var(--on-pitch); --shine-glint: var(--neon); }
+/* Not every number at once: neighbours take turns */
+.v2 :where(.stat:nth-child(2), .story-item:nth-child(2), .fixture:nth-child(2)) :where(.stat-value, .story-headline, .fx-score) { animation-delay: 2.2s; }
+.v2 :where(.stat:nth-child(3), .story-item:nth-child(3), .fixture:nth-child(3)) :where(.stat-value, .story-headline, .fx-score) { animation-delay: 3.2s; }
+.v2 :where(.stat:nth-child(n + 4), .story-item:nth-child(n + 4), .fixture:nth-child(n + 4)) :where(.stat-value, .story-headline, .fx-score) { animation-delay: 4.2s; }
+/* On the dark band (Match of the week, match pages): white numbers, a bright green glint */
+.v2 :where(.hero) :where(.motw-pct, .hero-score) { --shine-base: var(--on-pitch); --shine-glint: var(--neon); }
+.v2 :where(.hero) .motw-side.draw .motw-pct { --shine-base: var(--on-pitch-muted); }
+/* Badges inside a number keep their own colours */
+.v2 .stat-value .change, .v2 .stat-value .perf-gap, .v2 .point-headline .change { -webkit-text-fill-color: initial; }
 @keyframes shine {
   0% { background-position: 100% 0; }
-  35%, 100% { background-position: 0% 0; }
+  30%, 100% { background-position: 0% 0; }
 }
 .v2 .leaderboard { background: none; border: none; border-radius: 0; padding: 0; border-top: 1px solid var(--border); }
 .v2 .leaderboard li { padding: 12px 0; }
@@ -1732,3 +1739,21 @@ a.story-item:hover .story-headline { color: var(--accent); }
   .v2 .stats.strip.upset-strip .stat:nth-child(3) { border-left: none; padding-left: 0; }
   .v2 .stats.strip.upset-strip .stat:nth-child(n + 3) { border-top: 1px solid var(--border); }
 }
+
+/* ---------- Tables, new style: quiet headings, zone shown on the position number ---------- */
+.v2 th { text-transform: none; letter-spacing: 0; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); padding-top: 6px; padding-bottom: 10px; }
+.v2 td.pos { border-left: none; text-align: center; padding-left: 4px; padding-right: 6px; }
+.pos-n {
+  display: inline-grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 4px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+tr.zone-cl .pos-n { background: color-mix(in srgb, var(--zone-cl) 16%, transparent); color: var(--zone-cl); }
+tr.zone-europe .pos-n { background: color-mix(in srgb, var(--zone-europe) 18%, transparent); color: color-mix(in srgb, var(--zone-europe) 80%, var(--text)); }
+tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, transparent); color: var(--zone-releg); }
+.v2 .zone-key span::before { border-radius: 4px; }

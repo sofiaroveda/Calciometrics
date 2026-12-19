@@ -339,7 +339,7 @@ export function raceChart(container, labels, teams, { tip, label = "" } = {}) {
     return {
       animationDuration: 1400,
       animationEasing: "cubicOut",
-      grid: { left: 44, right: narrow ? 74 : 96, top: 16, bottom: 28 },
+      grid: { left: 44, right: narrow ? 92 : 118, top: 16, bottom: 28 }, // room for "● Inter 43%" at the line ends
       tooltip: {
         ...t.tooltip, trigger: "axis", order: "valueDesc",
         axisPointer: { type: "line", lineStyle: { color: t.muted, type: "dashed" } },

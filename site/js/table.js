@@ -29,6 +29,13 @@ function chanceCell(p, kind, extraClass = "") {
   return cell;
 }
 
+/** The position, on a small tile tinted by its zone (blue Champions League, orange Europe, red relegation). */
+function posCell(position) {
+  const cell = el("td", "pos");
+  cell.append(el("span", "pos-n", position));
+  return cell;
+}
+
 function teamCell(team) {
   const cell = el("td", "team");
   cell.append(teamLink(team)); // links to the team's page
@@ -41,7 +48,7 @@ function renderNow(table) {
     const goalDiff = team.goal_diff > 0 ? `+${team.goal_diff}` : String(team.goal_diff);
     const row = el("tr", zone(team.position, table.length));
     row.append(
-      el("td", "pos", team.position), teamCell(team.team),
+      posCell(team.position), teamCell(team.team),
       el("td", "", team.played), el("td", "", team.won), el("td", "", team.drawn), el("td", "", team.lost),
       el("td", "hide-narrow", team.goals_for), el("td", "hide-narrow", team.goals_against),
       el("td", "", goalDiff), el("td", "pts", team.points),
@@ -79,7 +86,7 @@ function renderPredicted(sim, august) {
   sim.teams.forEach((team, i) => {
     const row = el("tr", zone(i + 1, sim.teams.length));
     row.append(
-      el("td", "pos", i + 1), teamCell(team.team), augustCell(team.team, i + 1, august),
+      posCell(i + 1), teamCell(team.team), augustCell(team.team, i + 1, august),
       el("td", "hide-narrow muted", team.points), el("td", "pts", Math.round(team.exp_points)),
       chanceCell(team.p_title, "good"), chanceCell(team.p_top4, "good"),
       chanceCell(team.p_europe, "good", "hide-narrow"), chanceCell(team.p_relegation, "bad"),
