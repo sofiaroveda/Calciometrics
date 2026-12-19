@@ -21,7 +21,7 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const REVEAL = [
   ".match-grid > *", ".points > .point", ".upset-list > *", ".movers > *", ".stats > .stat",
   ".cards > .card", ".list-row", ".weekly-story", ".leaderboard > li",
-  "tbody > tr", ".track-table tbody tr", ".compare-match", ".team-grid > *",
+  "tbody > tr", ".track-table tbody tr", ".compare-match", ".team-grid > *", ".fixtures > .fixture", ".story > *",
 ].join(",");
 // Numbers that count up
 const COUNT = ".stat-value, .spotlight-chance, .meter-value, .pick-chance, .track-cell strong";
@@ -30,7 +30,11 @@ const GLOW = ".match, .point, .stat, .card, .spotlight, .list-row, .compare-matc
 
 /* ---------- The pointer light (no library needed) ---------- */
 
-if (matchMedia("(hover: hover)").matches) {
+// Pages in the new, calmer design (<body class="v2">) skip the decorative effects:
+// no pointer light and no burst; only motion that shows something (bars filling, rows arriving).
+const calm = document.body.classList.contains("v2");
+
+if (!calm && matchMedia("(hover: hover)").matches) {
   let frame = 0;
   document.addEventListener("pointermove", (event) => {
     if (frame) return;
@@ -135,7 +139,7 @@ async function start() {
     }
   }
 
-  document.addEventListener("pointerdown", spark, { passive: true });
+  if (!calm) document.addEventListener("pointerdown", spark, { passive: true });
 }
 
 /** After `ms`, finish the animation if it hasn't finished, and tidy up the elements. */
