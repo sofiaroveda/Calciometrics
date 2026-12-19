@@ -1787,3 +1787,17 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
 @media (max-width: 600px) {
   .v2 .hero:not(.match-hero):not(.team-hero)::before { background-size: auto 100%; background-position: right -120px top 10px; opacity: 0.06; }
 }
+
+/* Match of the week: a stronger shimmer, so it reads on the dark panel as clearly as on the light pages */
+.v2 .hero .motw .motw-pct {
+  --shine-base: #dfe9e3;
+  --shine-glint: #7dffb6;
+  background: linear-gradient(105deg, var(--shine-base) 0 32%, #ffffff 40%, var(--shine-glint) 47%, var(--shine-glint) 53%, #ffffff 60%, var(--shine-base) 68% 100%) 0 0 / 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 4.5s ease-in-out 0.8s infinite;
+}
+.v2 .hero .motw .motw-side.draw .motw-pct { --shine-base: var(--on-pitch-muted); animation-delay: 1.4s; }
+.v2 .hero .motw .motw-side:last-child .motw-pct { animation-delay: 2s; }
+@media (prefers-reduced-motion: reduce) { .v2 .hero .motw .motw-pct { animation: none; } }
