@@ -196,14 +196,87 @@ function statPredictionsBlock(match, info) {
   return [wrap, note];
 }
 
-function topScoresBlock(match) {
-  const scores = match.dc_top_scores;
-  const wrap = el("div", "top-scores");
-  for (const [h, a, p] of scores ?? []) {
-    const chip = el("div", "score-chip");
-    chip.append(el("strong", "", `${h}–${a}`), el("span", "", percent(p)));
-    wrap.append(chip);
+/* ---------- Every scoreline: a 6 x 6 grid ---------- */
+
+const GRID_MAX = 5; // the grid shows 0-5 goals a side; the model goes to 10 (the rest is tiny)
+
+/**
+ * The goals model's chance of every score, rebuilt from the match's expected goals and the model's
+ * small correction for low scores (rho), the same way pipeline/dixon_coles.py does it.
+ */
+function scoreMatrix(lam, mu, rho) {
+  const pmf = (k, l) => { let f = 1; for (let i = 2; i <= k; i++) f *= i; return Math.exp(-l) * l ** k / f; };
+  const m = [];
+  let total = 0;
+  for (let i = 0; i <= 10; i++) {
+    m.push([]);
+    for (let j = 0; j <= 10; j++) {
+      let p = pmf(i, lam) * pmf(j, mu);
+      if (i === 0 && j === 0) p *= 1 - lam * mu * rho;
+      if (i === 0 && j === 1) p *= 1 + lam * rho;
+      if (i === 1 && j === 0) p *= 1 + mu * rho;
+      if (i === 1 && j === 1) p *= 1 - rho;
+      m[i].push(p);
+      total += p;
+    }
   }
+  return m.map((row) => row.map((p) => p / total));
+}
+
+function scoreGridBlock(match, rho) {
+  if (match.dc_xg_home == null) return [];
+  const m = scoreMatrix(match.dc_xg_home, match.dc_xg_away, match.dc_rho ?? rho);
+  const played = match.status === "played";
+  const max = Math.max(...m.slice(0, GRID_MAX + 1).flatMap((row) => row.slice(0, GRID_MAX + 1)));
+  const ranked = m.flatMap((row, i) => row.map((p, j) => ({ i, j, p }))).sort((a, b) => b.p - a.p);
+
+  const grid = el("div", "score-grid");
+  grid.style.setProperty("--n", GRID_MAX + 1);
+  grid.setAttribute("role", "img");
+  grid.setAttribute("aria-label", `Chance of each score. Most likely: ${ranked.slice(0, 3).map((r) => `${r.i}–${r.j} ${percent(r.p)}`).join(", ")}`);
+  const corner = el("div", "sg-corner");
+  corner.append(el("span", "sg-away-label", `${match.away_team} →`), el("span", "sg-home-label", `${match.home_team} ↓`));
+  grid.append(corner);
+  for (let j = 0; j <= GRID_MAX; j++) grid.append(el("div", "sg-head", j));
+  for (let i = 0; i <= GRID_MAX; i++) {
+    grid.append(el("div", "sg-head side", i));
+    for (let j = 0; j <= GRID_MAX; j++) {
+      const p = m[i][j];
+      const outcome = i > j ? "home" : i === j ? "draw" : "away";
+      const cell = el("div", `sg-cell ${outcome}`, p >= 0.005 ? percent(p) : "");
+      cell.style.setProperty("--p", `${Math.round((p / max) * 100)}%`);
+      if (p / max > 0.62) cell.classList.add("strong");
+      const isActual = played && match.home_goals === i && match.away_goals === j;
+      if (isActual) cell.classList.add("actual");
+      cell.dataset.tip = `${match.home_team} ${i}–${j} ${match.away_team}: ${p < 0.005 ? "under 1%" : percent(p)}${isActual ? " (the final score)" : ""}`;
+      grid.append(cell);
+    }
+  }
+  const key = el("p", "muted small sg-key");
+  key.append(
+    el("span", "sg-swatch home"), `${match.home_team} win `, el("span", "sg-swatch draw"), "draw ",
+    el("span", "sg-swatch away"), `${match.away_team} win. The darker the square, the likelier the score.`,
+  );
+  const out = [grid, key];
+  if (played) {
+    const rank = ranked.findIndex((r) => r.i === match.home_goals && r.j === match.away_goals) + 1;
+    const p = m[match.home_goals]?.[match.away_goals];
+    if (p !== undefined && rank) {
+      out.unshift(el("p", "sg-verdict", rank === 1
+        ? `The final score, ${match.home_goals}–${match.away_goals}, was the one we thought most likely (${percent(p)}).`
+        : `We gave the final score, ${match.home_goals}–${match.away_goals}, a ${p < 0.005 ? "under 1%" : percent(p)} chance: the ${ordinal(rank)} most likely score.`));
+    }
+  }
+  return out;
+}
+
+function ordinal(n) {
+  const suffix = n % 100 >= 11 && n % 100 <= 13 ? "th" : { 1: "st", 2: "nd", 3: "rd" }[n % 10] ?? "th";
+  return `${n}${suffix}`;
+}
+
+function topScoresBlock(match, rho) {
+  const grid = scoreGridBlock(match, rho);
   const facts = el("div", "facts");
   const add = (label, value) => {
     const item = el("span", "", `${label} `);
@@ -213,7 +286,7 @@ function topScoresBlock(match) {
   if (match.dc_xg_home !== null) add("Expected goals", `${match.dc_xg_home.toFixed(1)}–${match.dc_xg_away.toFixed(1)}`);
   if (match.dc_over_2_5 !== null) add("Over 2.5 goals", percent(match.dc_over_2_5));
   if (match.dc_btts !== null) add("Both teams score", percent(match.dc_btts));
-  return [wrap, facts];
+  return [...grid, facts];
 }
 
 function formBlock(match, matches) {
@@ -252,7 +325,11 @@ function h2hBlock(h2h) {
 async function main() {
   enableTooltips();
   try {
-    const [summary, matches, details] = await Promise.all([loadData("summary"), loadData("matches"), loadData("match_details")]);
+    const [summary, matches, details, ratings] = await Promise.all([
+      loadData("summary"), loadData("matches"), loadData("match_details"), loadData("ratings"),
+    ]);
+    // Each prediction's own low-score correction is in the match (dc_rho); older data falls back to today's
+    const rho = ratings.goals_model?.rho ?? 0;
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
     const id = new URLSearchParams(location.search).get("id");
     const match = matches.find((m) => m.match_id === id);
@@ -270,13 +347,14 @@ async function main() {
         // Scorers only appear once openfootball's volunteers add them; until then the section is left out
         ...(info.scorers ? [section("Goals", scorersBlock(match, info.scorers))] : []),
         section("Our prediction", predictionBlock(match)),
+        ...(match.dc_xg_home != null ? [section("Every score we considered", ...scoreGridBlock(match, rho))] : []),
         section("Match stats", statsBlock(match, info.stats ?? {})),
         section("Predicted vs actual", ...[statPredictionsBlock(match, info)].flat()),
       );
     } else {
       main.append(
         section("Our prediction", predictionBlock(match)),
-        section("Most likely scores", ...topScoresBlock(match)),
+        section("Every score, and its chance", ...topScoresBlock(match, rho)),
         section("Match stats predictions", ...[statPredictionsBlock(match, info)].flat()),
         section("Form", formBlock(match, matches)),
       );

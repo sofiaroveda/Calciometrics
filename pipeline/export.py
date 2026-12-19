@@ -32,6 +32,7 @@ MODELS = {"elo": "Elo", "dc": "Goals model"}
 EXTRA_OUTPUTS = {
     "exp_home_goals": "xg_home", "exp_away_goals": "xg_away", "p_over_2_5": "over_2_5", "p_btts": "btts",
     "most_likely_score": "score", "top_scores": "top_scores",
+    "rho": "rho",  # the low-score correction, so the site can rebuild the full scoreline grid
 }  # fmt: skip
 
 SOURCE_LABELS = {

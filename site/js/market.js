@@ -2,6 +2,8 @@
 import { loadData, el, formatDate, enableTooltips, showError } from "./common.js";
 import { METRICS, price, changeBadge, series, teamLink } from "./stocks.js";
 import { sparkline } from "./chart.js";
+import { raceChart } from "./echart.js";
+import { teamColour } from "./teams.js";
 
 let market;
 
@@ -54,6 +56,28 @@ function renderBoard(metric) {
     `Latest results: ${formatDate(last.as_of)}.`;
 }
 
+/** The race: the five teams with the best (or, for relegation, the biggest) chance now, over the season. */
+function renderRace(metric) {
+  const m = METRICS[metric];
+  const last = market.checkpoints.at(-1);
+  const leaders = Object.keys(last.teams).sort((a, b) => last.teams[b][m.key] - last.teams[a][m.key]).slice(0, 5);
+  const labels = market.checkpoints.map((c) => (c.label === "Start" ? "Start" : c.label.replace("MD ", "")));
+  const teams = leaders.map((team) => ({ team, colour: teamColour(team), values: series(market, team, m.key) }));
+  const tip = (i) => {
+    const c = market.checkpoints[i];
+    const rows = [...teams].sort((a, b) => b.values[i] - a.values[i]).map((x) => `${x.team} ${price(x.values[i])}`);
+    return `<strong>${c.label === "Start" ? "Before the season" : `After ${c.label}`}</strong><br>${rows.join("<br>")}`;
+  };
+  document.getElementById("race-title").textContent =
+    { title: "The title race", top4: "The race for the top 4", relegation: "The fight to stay up" }[metric];
+  document.getElementById("race-note").textContent =
+    `The five teams with the highest ${m.long} now, after every matchday of the season.` +
+    (metric === "relegation" ? " Higher is worse news." : "");
+  raceChart(document.getElementById("race-chart"), labels, teams, {
+    tip, label: teams.map((x) => `${x.team}: ${price(x.values.at(-1))}`).join(", "),
+  });
+}
+
 function setUpMetricTabs(onChange) {
   const buttons = [...document.querySelectorAll("#metric-tabs button")];
   const show = (metric) => {
@@ -74,6 +98,7 @@ async function main() {
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
     setUpMetricTabs((metric) => {
       renderMovers(metric);
+      renderRace(metric);
       renderBoard(metric);
     });
   } catch (error) {

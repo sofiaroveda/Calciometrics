@@ -84,6 +84,8 @@ export async function chart(container, build, { height = () => 240, label = "", 
     }).observe(box);
     // Light/dark switch: redraw with the new colours
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => entry.instance && draw(entry, true));
+    new MutationObserver(() => entry.instance && draw(entry, true))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   }
   entry.build = build;
   entry.height = height;
@@ -257,6 +259,8 @@ function ordinal(n) {
  * shaded by the share of simulated seasons in which the team finished there.
  * teams: [{ team, positions: [p1st, p2nd, ...] }] in table order; zone(position) -> "cl" | "europe" | "releg" | "".
  */
+const ZONES = ["cl", "europe", "", "releg"];
+
 export function finishMap(container, teams, { seasons = 10000, zone = () => "" } = {}) {
   const n = teams.length;
   const data = [];
@@ -290,12 +294,16 @@ export function finishMap(container, teams, { seasons = 10000, zone = () => "" }
         axisLine: { show: false }, axisTick: { show: false },
         axisLabel: { color: t.text, fontFamily: t.font, fontSize: narrow ? 11 : 13, fontWeight: 600, width: narrow ? 70 : 92, overflow: "truncate" },
       },
-      visualMap: {
-        show: false, min: 0, max: Math.min(max, 0.6), dimension: 2,
-        inRange: { color: [fade(t.accent, 0.08), fade(t.accent, 0.45), t.accent] },
-      },
-      series: [{
-        type: "heatmap", data,
+      // One shade per zone: Champions League blue, Europe orange, mid-table green, relegation red
+      visualMap: ZONES.map((z, seriesIndex) => {
+        const c = z === "" ? t.accent : zoneColour[z];
+        return {
+          show: false, seriesIndex, min: 0, max: Math.min(max, 0.6), dimension: 2,
+          inRange: { color: [fade(c, 0.1), fade(c, 0.5), c] },
+        };
+      }),
+      series: ZONES.map((z) => ({
+        type: "heatmap", data: data.filter(([col]) => zone(col + 1) === z),
         itemStyle: { borderColor: t.surface, borderWidth: narrow ? 1.5 : 2.5, borderRadius: narrow ? 2 : 4 },
         emphasis: { itemStyle: { borderColor: t.text, borderWidth: 1.5 } },
         label: {
@@ -304,10 +312,62 @@ export function finishMap(container, teams, { seasons = 10000, zone = () => "" }
           formatter: ({ value: [, , p] }) => (p < 0.1 ? "" : `{${p >= 0.3 ? "dark" : "light"}|${Math.round(p * 100)}}`),
           rich: { dark: { color: "#ffffff", fontWeight: 700 }, light: { color: t.text, fontWeight: 600 } },
         },
-      }],
+      })),
     };
   }, {
     height: (w) => (w < 600 ? 22 : 27) * n + 40,
     label: teams.map((t) => `${t.team}: most likely ${ordinal(t.positions.indexOf(Math.max(...t.positions)) + 1)}`).join(", "),
   });
+}
+
+/**
+ * The race: the leading teams' chances over the season, one line each in a shirt colour,
+ * with the team's name at the end of its line.
+ * labels: x-axis labels; teams: [{ team, colour (or null), values }]; tips(i): tooltip for column i.
+ */
+export function raceChart(container, labels, teams, { tip, label = "" } = {}) {
+  return chart(container, (t, width) => {
+    const narrow = width < 500;
+    const top = niceTop(Math.max(...teams.flatMap((x) => x.values), 0.01));
+    // Two teams with near-identical shirts (Inter and Como are both blue): draw the second one dashed
+    const used = [];
+    const close = (a, b) => {
+      const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+      const [x, y] = [rgb(a), rgb(b)];
+      return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]) < 90;
+    };
+    return {
+      animationDuration: 1400,
+      animationEasing: "cubicOut",
+      grid: { left: 44, right: narrow ? 74 : 96, top: 16, bottom: 28 },
+      tooltip: {
+        ...t.tooltip, trigger: "axis", order: "valueDesc",
+        axisPointer: { type: "line", lineStyle: { color: t.muted, type: "dashed" } },
+        formatter: (items) => tip(items[0].dataIndex),
+      },
+      xAxis: { type: "category", boundaryGap: false, data: labels, ...axisStyle(t), splitLine: { show: false } },
+      yAxis: {
+        type: "value", min: 0, max: top, interval: top <= 0.25 ? 0.05 : 0.25,
+        ...axisStyle(t), axisLine: { show: false },
+        axisLabel: { ...axisStyle(t).axisLabel, formatter: (v) => `${Math.round(v * 100)}%` },
+      },
+      series: teams.map((x) => {
+        const c = x.colour ?? t.text;
+        const dashed = x.colour && used.some((u) => close(u, x.colour));
+        if (x.colour) used.push(x.colour);
+        return {
+          name: x.team, type: "line", data: x.values, symbol: "circle", symbolSize: 5, showSymbol: false,
+          lineStyle: { width: 2.8, color: c, type: dashed ? [6, 4] : "solid" }, itemStyle: { color: c },
+          emphasis: { focus: "series", lineStyle: { width: 4 } },
+          endLabel: {
+            // the name in the text colour (readable on light and dark), led by a dot in the team's colour
+            show: true, color: t.text, fontFamily: t.font, fontWeight: 700, fontSize: narrow ? 11 : 13,
+            formatter: ({ value }) => `{dot|●} ${x.team} ${Math.round(value * 100)}%`,
+            rich: { dot: { color: c, fontSize: narrow ? 11 : 13 } },
+          },
+          labelLayout: { moveOverlap: "shiftY" },
+        };
+      }),
+    };
+  }, { height: (w) => (w < 500 ? 240 : 300), label });
 }

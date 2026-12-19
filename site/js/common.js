@@ -1,12 +1,58 @@
 // Shared helpers used by every page. Each page's own script imports what it needs:
 //   import { loadData, probabilityBar } from "./common.js";
 
+/* ---------- Loading placeholders ----------
+   While the data loads, empty boxes on the page show a soft grey shimmer in their place
+   (the CSS is under "Loading placeholders"). Once every data file has arrived, or after
+   10 seconds whatever happens, the page is marked loaded and the shimmer stops, so a box
+   that is meant to stay empty never shimmers forever. */
+const root = document.documentElement;
+for (const box of document.querySelectorAll(":is(main, .hero) :is(div, section, article, ul)[id]:empty")) box.classList.add("slot");
+let pending = 0;
+const markLoaded = () => root.classList.add("loaded");
+setTimeout(markLoaded, 10000);
+
 /** Fetch one of the JSON files the Python pipeline writes to site/data/. */
 export async function loadData(name) {
-  const response = await fetch(`data/${name}.json`, { cache: "no-cache" }); // always check for fresh data
-  if (!response.ok) throw new Error(`Could not load data/${name}.json (${response.status})`);
-  return response.json();
+  pending++;
+  try {
+    const response = await fetch(`data/${name}.json`, { cache: "no-cache" }); // always check for fresh data
+    if (!response.ok) throw new Error(`Could not load data/${name}.json (${response.status})`);
+    return await response.json();
+  } finally {
+    pending--;
+    // wait a moment: the page draws right after the data arrives, and may ask for another file
+    setTimeout(() => pending === 0 && markLoaded(), 80);
+  }
 }
+
+/* ---------- Light / dark switch ----------
+   A button in the header. The choice is remembered on this device; a small script in each
+   page's <head> applies it before the page is drawn, so there is no flash of the wrong colours. */
+const SUN = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+const MOON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>';
+const prefersDark = matchMedia("(prefers-color-scheme: dark)");
+const currentTheme = () => root.dataset.theme ?? (prefersDark.matches ? "dark" : "light");
+
+function themeButton() {
+  const button = el("button", "theme-toggle");
+  button.type = "button";
+  const update = () => {
+    const dark = currentTheme() === "dark";
+    button.innerHTML = dark ? SUN : MOON;
+    button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    button.title = button.getAttribute("aria-label");
+  };
+  button.addEventListener("click", () => {
+    root.dataset.theme = currentTheme() === "dark" ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch { /* private browsing: just this visit */ }
+    update();
+  });
+  prefersDark.addEventListener("change", update);
+  update();
+  return button;
+}
+document.querySelector(".site-header .container")?.append(themeButton());
 
 /** "2026-09-20" -> "Sun 20 Sep" */
 export function formatDate(isoDate) {

@@ -67,3 +67,29 @@ export function kitBadge(team) {
     `<path class="kit-outline" d="${SHIRT}" fill="none" stroke-width="1.4"/>`; // colour set in the CSS (light/dark)
   return svg;
 }
+
+/** How colourful a hex colour is (0 for black, white and greys). */
+function saturation(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const max = Math.max(r, g, b), min = Math.min(r, g, b);
+  return max === 0 ? 0 : (max - min) / max;
+}
+
+/**
+ * One colour to draw a team's line in a chart: its main shirt colour, or the trim when the
+ * shirt is black or white (Inter's blue rather than black). Null for black-and-white clubs (Juventus, Udinese, Parma),
+ * which are drawn in the page's text colour instead.
+ */
+export function teamColour(team) {
+  const kit = KITS[team];
+  if (!kit) return null;
+  // The main shirt colour when it is colourful (Roma's red), otherwise the trim (Inter's blue)
+  const best = [kit.base, kit.detail].find((c) => saturation(c) >= 0.25);
+  return best ?? null;
+}
+
+/** Both shirt colours, for tinting a team's page. */
+export function kitColours(team) {
+  const kit = KITS[team] ?? { base: "#9a9a9a", detail: "#d0d0d0", pattern: "plain" };
+  return kit;
+}

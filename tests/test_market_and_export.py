@@ -162,3 +162,19 @@ def test_sitemap_lists_pages_teams_and_matches():
     assert "team.html?team=Hellas%20Verona" in xml
     assert "match.html?id=2026-12-14_Juventus_Monza" in xml
     assert xml.count("<url>") == 8 + 2 + 1
+
+
+def test_model_extras_include_the_low_score_correction():
+    """The site rebuilds each match's scoreline grid from xG and rho, so rho must be exported."""
+    import pandas as pd
+
+    from pipeline.export import _with_model
+
+    matches = pd.DataFrame({"match_id": ["a"]})
+    predictions = pd.DataFrame({
+        "match_id": ["a"], "p_home": [0.5], "p_draw": [0.3], "p_away": [0.2],
+        "exp_home_goals": [1.4], "exp_away_goals": [0.9], "rho": [-0.12],
+    })  # fmt: skip
+    out = _with_model(matches, predictions, "dc")
+    assert out.loc[0, "dc_rho"] == -0.12
+    assert out.loc[0, "dc_xg_home"] == 1.4

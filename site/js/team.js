@@ -1,7 +1,7 @@
 // Team page (team.html?team=Inter): the team's "share price" over the season, its biggest
 // moves, form, over/underperformance, ratings, next matches and results.
 import { loadData, el, formatDate, percent, probs, enableTooltips, showError } from "./common.js";
-import { kitBadge } from "./teams.js";
+import { kitBadge, kitColours } from "./teams.js";
 import { matchUrl } from "./match.js";
 import { METRICS, price, changeBadge, series } from "./stocks.js";
 import { priceChart, pointsChart } from "./chart.js";
@@ -29,11 +29,27 @@ function resultText(team, m) {
   return phrases[outcomeFor(team, m)];
 }
 
+/** The hero takes the club's shirt colours: a glow from each top corner, and the shirt as a band along the bottom. */
+function tintHero(team) {
+  const hero = document.querySelector(".hero");
+  const { pattern, base, detail } = kitColours(team);
+  const band = pattern === "stripes"
+    ? `repeating-linear-gradient(90deg, ${base} 0 18px, ${detail} 18px 36px)`
+    : pattern === "halves"
+      ? `linear-gradient(90deg, ${base} 50%, ${detail} 50%)`
+      : `linear-gradient(90deg, ${base} 0 80%, ${detail} 80%)`;
+  hero.style.setProperty("--kit-a", base);
+  hero.style.setProperty("--kit-b", detail);
+  hero.style.setProperty("--kit-band", band);
+  hero.classList.add("team-hero");
+}
+
 function renderHeader(team, table, sim) {
   const row = table.find((t) => t.team === team);
   const title = document.getElementById("team-name");
   title.replaceChildren(kitBadge(team), team);
   document.title = `${team} · Calciometrics`;
+  tintHero(team);
   document.getElementById("team-summary").textContent = row
     ? `${ordinal(row.position)} in Serie A · ${row.points} points from ${row.played} games · expected to finish on about ${Math.round(sim.exp_points)} points`
     : "";
