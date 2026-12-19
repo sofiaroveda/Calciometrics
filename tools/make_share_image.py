@@ -20,11 +20,11 @@ OUT = Path(__file__).resolve().parent.parent / "site" / "img"
 FONT = "/System/Library/Fonts/Avenir Next Condensed.ttc"
 BOLD, DEMI, REGULAR = 0, 2, 7  # font indexes inside the .ttc collection (checked with ImageFont.truetype(...).getname())
 
-PITCH = (12, 18, 16)  # --pitch
+PITCH = (20, 39, 29)  # --pitch, forest green
 WHITE = (255, 255, 255)
-MUTED = (159, 179, 168)  # --on-pitch-muted
+MUTED = (169, 188, 176)  # --on-pitch-muted
 NEON = (61, 220, 132)  # --neon
-LINES = (255, 255, 255, 38)  # faint chalk
+LINES = (255, 255, 255, 46)  # faint chalk
 FLAG = [(0, 146, 70), (255, 255, 255), (206, 43, 55)]
 
 
@@ -66,8 +66,20 @@ def draw_pitch(layer: Image.Image, box: tuple[int, int, int, int]) -> None:
 
 def share_image() -> Image.Image:
     img = Image.new("RGB", (1200, 630), PITCH)
+    stripes = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(stripes)
+    for x in range(0, 1200, 120):  # mown grass, barely there, as in the site's banner
+        sd.rectangle([x, 0, x + 59, 630], fill=(255, 255, 255, 5))
+    img.paste(stripes, (0, 0), stripes)
     overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    draw_pitch(overlay, (640, 120, 1160, 458))
+    draw_pitch(overlay, (600, 110, 1180, 487))
+    # Fade the pitch in from the left so it never sits behind the text
+    row = [max(0, min(255, int((x - 560) * 255 / 320))) for x in range(img.width)]  # 0 at x 560, full by x 880
+    fade = Image.new("L", (img.width, 1))
+    fade.putdata(row)
+    fade = fade.resize(img.size)
+    alpha = Image.composite(overlay.getchannel("A"), Image.new("L", img.size, 0), fade)
+    overlay.putalpha(alpha)
     img.paste(overlay, (0, 0), overlay)
     d = ImageDraw.Draw(img)
 
