@@ -11299,7 +11299,7 @@
    "away_xg": 2.05
   },
   "scorers": null,
-  "report": "Frosinone edged past Udinese 3–2 away from home. It went to form: our model made Frosinone favourites at 49%. Udinese had 19 shots (5 on target) to Frosinone's 19 (11). After the round, Udinese's relegation chance went from 40% to 49%."
+  "report": "Frosinone edged past Udinese 3–2 away from home. It went to form: our model made Frosinone favourites at 49%. Udinese had 19 shots (5 on target) to Frosinone's 19 (11). After the round, Udinese's relegation chance went from 40% to 50%."
  },
  "2026-12-12_Cagliari_Venezia": {
   "h2h": [
@@ -11375,7 +11375,7 @@
    "away_xg": 0.44
   },
   "scorers": null,
-  "report": "Cagliari and Venezia played out a goalless draw. Cagliari were favourites (49%) but couldn't find a winner. Cagliari had 16 shots (4 on target) to Venezia's 11 (1). After the round, Cagliari's relegation chance went from 8% to 11%, and Venezia's from 69% to 72%."
+  "report": "Cagliari and Venezia played out a goalless draw. Cagliari were favourites (49%) but couldn't find a winner. Cagliari had 16 shots (4 on target) to Venezia's 11 (1). After the round, Cagliari's relegation chance went from 8% to 10%, and Venezia's from 69% to 73%."
  },
  "2026-12-12_Lecce_Sassuolo": {
   "h2h": [
@@ -11783,7 +11783,7 @@
    "away_xg": 2.1
   },
   "scorers": null,
-  "report": "Parma edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (43%). Parma had 13 shots (2 on target) to Fiorentina's 21 (3). Parma won despite creating less (expected goals: Parma 0.6, Fiorentina 2.1). After the round, Parma's relegation chance went from 56% to 45%, and Fiorentina's from 9% to 16%."
+  "report": "Parma edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (43%). Parma had 13 shots (2 on target) to Fiorentina's 21 (3). Parma won despite creating less (expected goals: Parma 0.6, Fiorentina 2.1). After the round, Parma's relegation chance went from 56% to 45%, and Fiorentina's from 9% to 15%."
  },
  "2026-12-13_Napoli_Milan": {
   "h2h": [
@@ -12034,6 +12034,172 @@
   "scorers": null,
   "report": "Monza stunned Juventus 2–1 away from home. A real upset: our model gave Monza only a 13% chance. Juventus had 13 shots (3 on target) to Monza's 5 (2). Monza won despite creating less (expected goals: Juventus 1.5, Monza 0.2). After the round, Juventus's top-4 chance went from 16% to 9%, and Monza's relegation chance from 30% to 16%."
  },
+ "2026-12-18_Frosinone_Lazio": {
+  "h2h": [
+   {
+    "date": "2024-03-16",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "home_goals": 2,
+    "away_goals": 3
+   },
+   {
+    "date": "2023-12-29",
+    "home_team": "Lazio",
+    "away_team": "Frosinone",
+    "home_goals": 3,
+    "away_goals": 1
+   },
+   {
+    "date": "2019-02-04",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "home_goals": 0,
+    "away_goals": 1
+   },
+   {
+    "date": "2018-09-02",
+    "home_team": "Lazio",
+    "away_team": "Frosinone",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2016-02-21",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "home_goals": 0,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 6.7,
+    "away": 4.9,
+    "line": 9.5,
+    "p_over": 0.6988
+   },
+   "yellow_cards": {
+    "home": 2.57,
+    "away": 2.68,
+    "line": 4.5,
+    "p_over": 0.6026
+   },
+   "shots": {
+    "home": 20.19,
+    "away": 15.34,
+    "line": 24.5,
+    "p_over": 0.9544
+   },
+   "shots_on_target": {
+    "home": 6.58,
+    "away": 5.39,
+    "line": 8.5,
+    "p_over": 0.8205
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Lazio thrashed Frosinone 6–2 away from home. It went to form: our model made Lazio narrow favourites at 44%."
+ },
+ "2026-12-18_Lecce_Inter": {
+  "h2h": [
+   {
+    "date": "2026-02-21",
+    "home_team": "Lecce",
+    "away_team": "Inter",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
+    "date": "2026-01-14",
+    "home_team": "Inter",
+    "away_team": "Lecce",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-01-26",
+    "home_team": "Lecce",
+    "away_team": "Inter",
+    "home_goals": 0,
+    "away_goals": 4
+   },
+   {
+    "date": "2024-08-24",
+    "home_team": "Inter",
+    "away_team": "Lecce",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-02-25",
+    "home_team": "Lecce",
+    "away_team": "Inter",
+    "home_goals": 0,
+    "away_goals": 4
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 3.81,
+    "away": 6.02,
+    "line": 9.5,
+    "p_over": 0.5121
+   },
+   "yellow_cards": {
+    "home": 1.55,
+    "away": 1.48,
+    "line": 4.5,
+    "p_over": 0.1893
+   },
+   "shots": {
+    "home": 9.76,
+    "away": 16.75,
+    "line": 24.5,
+    "p_over": 0.6227
+   },
+   "shots_on_target": {
+    "home": 3.04,
+    "away": 5.81,
+    "line": 8.5,
+    "p_over": 0.5173
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Inter thrashed Lecce 5–1 away from home. It went to form: our model made Inter favourites at 74%."
+ },
  "2026-12-20_Atalanta_Napoli": {
   "h2h": [
    {
@@ -12164,71 +12330,6 @@
    }
   }
  },
- "2026-12-20_Frosinone_Lazio": {
-  "h2h": [
-   {
-    "date": "2024-03-16",
-    "home_team": "Frosinone",
-    "away_team": "Lazio",
-    "home_goals": 2,
-    "away_goals": 3
-   },
-   {
-    "date": "2023-12-29",
-    "home_team": "Lazio",
-    "away_team": "Frosinone",
-    "home_goals": 3,
-    "away_goals": 1
-   },
-   {
-    "date": "2019-02-04",
-    "home_team": "Frosinone",
-    "away_team": "Lazio",
-    "home_goals": 0,
-    "away_goals": 1
-   },
-   {
-    "date": "2018-09-02",
-    "home_team": "Lazio",
-    "away_team": "Frosinone",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2016-02-21",
-    "home_team": "Frosinone",
-    "away_team": "Lazio",
-    "home_goals": 0,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 6.7,
-    "away": 4.9,
-    "line": 9.5,
-    "p_over": 0.6988
-   },
-   "yellow_cards": {
-    "home": 2.57,
-    "away": 2.68,
-    "line": 4.5,
-    "p_over": 0.6025
-   },
-   "shots": {
-    "home": 20.19,
-    "away": 15.34,
-    "line": 24.5,
-    "p_over": 0.9543
-   },
-   "shots_on_target": {
-    "home": 6.58,
-    "away": 5.39,
-    "line": 8.5,
-    "p_over": 0.8205
-   }
-  }
- },
  "2026-12-20_Genoa_Udinese": {
   "h2h": [
    {
@@ -12291,71 +12392,6 @@
     "away": 3.6,
     "line": 8.5,
     "p_over": 0.3621
-   }
-  }
- },
- "2026-12-20_Lecce_Inter": {
-  "h2h": [
-   {
-    "date": "2026-02-21",
-    "home_team": "Lecce",
-    "away_team": "Inter",
-    "home_goals": 0,
-    "away_goals": 2
-   },
-   {
-    "date": "2026-01-14",
-    "home_team": "Inter",
-    "away_team": "Lecce",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-01-26",
-    "home_team": "Lecce",
-    "away_team": "Inter",
-    "home_goals": 0,
-    "away_goals": 4
-   },
-   {
-    "date": "2024-08-24",
-    "home_team": "Inter",
-    "away_team": "Lecce",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-02-25",
-    "home_team": "Lecce",
-    "away_team": "Inter",
-    "home_goals": 0,
-    "away_goals": 4
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 3.81,
-    "away": 6.02,
-    "line": 9.5,
-    "p_over": 0.5121
-   },
-   "yellow_cards": {
-    "home": 1.55,
-    "away": 1.48,
-    "line": 4.5,
-    "p_over": 0.1893
-   },
-   "shots": {
-    "home": 9.76,
-    "away": 16.75,
-    "line": 24.5,
-    "p_over": 0.6226
-   },
-   "shots_on_target": {
-    "home": 3.04,
-    "away": 5.81,
-    "line": 8.5,
-    "p_over": 0.5173
    }
   }
  },
@@ -19172,6 +19208,13 @@
  "2027-03-07_Lazio_Frosinone": {
   "h2h": [
    {
+    "date": "2026-12-18",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "home_goals": 2,
+    "away_goals": 6
+   },
+   {
     "date": "2024-03-16",
     "home_team": "Frosinone",
     "away_team": "Lazio",
@@ -19197,13 +19240,6 @@
     "home_team": "Lazio",
     "away_team": "Frosinone",
     "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2016-02-21",
-    "home_team": "Frosinone",
-    "away_team": "Lazio",
-    "home_goals": 0,
     "away_goals": 0
    }
   ],
@@ -24253,6 +24289,13 @@
  "2027-05-09_Inter_Lecce": {
   "h2h": [
    {
+    "date": "2026-12-18",
+    "home_team": "Lecce",
+    "away_team": "Inter",
+    "home_goals": 1,
+    "away_goals": 5
+   },
+   {
     "date": "2026-02-21",
     "home_team": "Lecce",
     "away_team": "Inter",
@@ -24279,13 +24322,6 @@
     "away_team": "Lecce",
     "home_goals": 2,
     "away_goals": 0
-   },
-   {
-    "date": "2024-02-25",
-    "home_team": "Lecce",
-    "away_team": "Inter",
-    "home_goals": 0,
-    "away_goals": 4
    }
   ],
   "stat_predictions": {
