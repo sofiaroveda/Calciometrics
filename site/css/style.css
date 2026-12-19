@@ -1801,3 +1801,17 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
 .v2 .hero .motw .motw-side.draw .motw-pct { --shine-base: var(--on-pitch-muted); animation-delay: 1.4s; }
 .v2 .hero .motw .motw-side:last-child .motw-pct { animation-delay: 2s; }
 @media (prefers-reduced-motion: reduce) { .v2 .hero .motw .motw-pct { animation: none; } }
+
+/* Small tablets and narrow windows: keep the menu on one line */
+@media (min-width: 601px) and (max-width: 820px) {
+  .site-header .nav { flex-wrap: nowrap; gap: 4px 14px; font-size: 0.92rem; }
+  .brand { font-size: 1.15rem; }
+  .brand svg { width: 26px; height: 26px; }
+}
+
+/* Match report: plain text on the page, like the rest of the new design */
+.v2 p.report { background: none; border: none; padding: 0; font-size: 1.15rem; line-height: 1.65; max-width: 720px; }
+.v2 .not-found h1 { font-family: var(--font); text-transform: none; letter-spacing: -0.02em; font-weight: 700; font-size: 2.1rem; }
+/* What if?: matchday groups on the page between hairlines, sentence-case headings */
+.v2 .whatif-md { background: none; border: none; border-top: 1px solid var(--border); border-radius: 0; box-shadow: none; padding: 12px 0 4px; margin: 0; }
+.v2 .whatif-md summary { font-family: var(--font); text-transform: none; letter-spacing: 0; font-size: 1.05rem; }
