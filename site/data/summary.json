@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T20:08+00:00",
+ "generated_at": "2026-12-20T23:38+00:00",
  "season": "2026/27",
- "matches_played": 159,
+ "matches_played": 160,
  "last_result_date": "2026-12-20",
  "favourite_win_rate": 0.6067,
  "scoreboard": {
@@ -13,6 +13,6 @@
   "dc_rps": 0.1963,
   "dc_hit_rate": 0.5933
  },
- "current_matchday": 16,
+ "current_matchday": 17,
  "matchdays": 38
 }
