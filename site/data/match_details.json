@@ -12442,71 +12442,6 @@
   "scorers": null,
   "report": "Juventus stunned Roma 3–0 away from home. A real upset: our model gave Juventus only a 25% chance."
  },
- "2026-12-20_Atalanta_Napoli": {
-  "h2h": [
-   {
-    "date": "2026-02-22",
-    "home_team": "Atalanta",
-    "away_team": "Napoli",
-    "home_goals": 2,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-11-22",
-    "home_team": "Napoli",
-    "away_team": "Atalanta",
-    "home_goals": 3,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-01-18",
-    "home_team": "Atalanta",
-    "away_team": "Napoli",
-    "home_goals": 2,
-    "away_goals": 3
-   },
-   {
-    "date": "2024-11-03",
-    "home_team": "Napoli",
-    "away_team": "Atalanta",
-    "home_goals": 0,
-    "away_goals": 3
-   },
-   {
-    "date": "2024-03-30",
-    "home_team": "Napoli",
-    "away_team": "Atalanta",
-    "home_goals": 0,
-    "away_goals": 3
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 4.48,
-    "away": 4.63,
-    "line": 9.5,
-    "p_over": 0.4252
-   },
-   "yellow_cards": {
-    "home": 1.43,
-    "away": 1.11,
-    "line": 4.5,
-    "p_over": 0.1148
-   },
-   "shots": {
-    "home": 14.09,
-    "away": 14.52,
-    "line": 24.5,
-    "p_over": 0.7462
-   },
-   "shots_on_target": {
-    "home": 4.24,
-    "away": 4.91,
-    "line": 8.5,
-    "p_over": 0.555
-   }
-  }
- },
  "2026-12-20_Fiorentina_Bologna": {
   "h2h": [
    {
@@ -12556,7 +12491,7 @@
     "home": 2.36,
     "away": 2.43,
     "line": 4.5,
-    "p_over": 0.5204
+    "p_over": 0.5205
    },
    "shots": {
     "home": 12.91,
@@ -12569,6 +12504,89 @@
     "away": 4.03,
     "line": 8.5,
     "p_over": 0.3974
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Bologna beat Fiorentina 3–1 away from home. It went to form: our model made Bologna narrow favourites at 40%."
+ },
+ "2026-12-20_Atalanta_Napoli": {
+  "h2h": [
+   {
+    "date": "2026-02-22",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-11-22",
+    "home_team": "Napoli",
+    "away_team": "Atalanta",
+    "home_goals": 3,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-01-18",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "home_goals": 2,
+    "away_goals": 3
+   },
+   {
+    "date": "2024-11-03",
+    "home_team": "Napoli",
+    "away_team": "Atalanta",
+    "home_goals": 0,
+    "away_goals": 3
+   },
+   {
+    "date": "2024-03-30",
+    "home_team": "Napoli",
+    "away_team": "Atalanta",
+    "home_goals": 0,
+    "away_goals": 3
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 4.48,
+    "away": 4.63,
+    "line": 9.5,
+    "p_over": 0.4252
+   },
+   "yellow_cards": {
+    "home": 1.43,
+    "away": 1.11,
+    "line": 4.5,
+    "p_over": 0.1149
+   },
+   "shots": {
+    "home": 14.09,
+    "away": 14.51,
+    "line": 24.5,
+    "p_over": 0.746
+   },
+   "shots_on_target": {
+    "home": 4.24,
+    "away": 4.91,
+    "line": 8.5,
+    "p_over": 0.555
    }
   }
  },
@@ -12627,7 +12645,7 @@
     "home": 13.29,
     "away": 12.27,
     "line": 24.5,
-    "p_over": 0.5583
+    "p_over": 0.5581
    },
    "shots_on_target": {
     "home": 4.06,
@@ -12692,7 +12710,7 @@
     "home": 14.07,
     "away": 11.32,
     "line": 24.5,
-    "p_over": 0.546
+    "p_over": 0.5458
    },
    "shots_on_target": {
     "home": 4.4,
@@ -12733,10 +12751,10 @@
     "p_over": 0.2835
    },
    "shots": {
-    "home": 16.16,
-    "away": 12.3,
+    "home": 16.17,
+    "away": 12.29,
     "line": 24.5,
-    "p_over": 0.7385
+    "p_over": 0.7384
    },
    "shots_on_target": {
     "home": 4.96,
@@ -12801,7 +12819,7 @@
     "home": 11.55,
     "away": 11.6,
     "line": 24.5,
-    "p_over": 0.3829
+    "p_over": 0.3831
    },
    "shots_on_target": {
     "home": 3.3,
@@ -12863,10 +12881,10 @@
     "p_over": 0.2741
    },
    "shots": {
-    "home": 12.96,
+    "home": 12.95,
     "away": 11.59,
     "line": 24.5,
-    "p_over": 0.4856
+    "p_over": 0.4855
    },
    "shots_on_target": {
     "home": 3.84,
@@ -13051,8 +13069,8 @@
     "p_over": 0.2557
    },
    "shots": {
-    "home": 23.66,
-    "away": 8.71,
+    "home": 23.65,
+    "away": 8.7,
     "line": 24.5,
     "p_over": 0.8926
    },
@@ -13119,7 +13137,7 @@
     "home": 11.76,
     "away": 12.2,
     "line": 24.5,
-    "p_over": 0.4433
+    "p_over": 0.4432
    },
    "shots_on_target": {
     "home": 3.99,
@@ -13246,16 +13264,16 @@
     "p_over": 0.4656
    },
    "shots": {
-    "home": 23.69,
+    "home": 23.71,
     "away": 15.0,
     "line": 24.5,
-    "p_over": 0.9823
+    "p_over": 0.9824
    },
    "shots_on_target": {
     "home": 7.23,
     "away": 5.46,
     "line": 8.5,
-    "p_over": 0.8627
+    "p_over": 0.8626
    }
   }
  },
@@ -13301,13 +13319,13 @@
     "home": 1.36,
     "away": 1.76,
     "line": 4.5,
-    "p_over": 0.2046
+    "p_over": 0.2047
    },
    "shots": {
-    "home": 13.96,
+    "home": 13.95,
     "away": 14.2,
     "line": 24.5,
-    "p_over": 0.7221
+    "p_over": 0.722
    },
    "shots_on_target": {
     "home": 4.92,
@@ -13369,10 +13387,10 @@
     "p_over": 0.1629
    },
    "shots": {
-    "home": 14.65,
+    "home": 14.64,
     "away": 13.82,
     "line": 24.5,
-    "p_over": 0.739
+    "p_over": 0.7387
    },
    "shots_on_target": {
     "home": 4.51,
@@ -13430,7 +13448,7 @@
     "home": 11.94,
     "away": 14.97,
     "line": 24.5,
-    "p_over": 0.6484
+    "p_over": 0.6483
    },
    "shots_on_target": {
     "home": 4.28,
@@ -13493,9 +13511,9 @@
    },
    "shots": {
     "home": 17.53,
-    "away": 16.45,
+    "away": 16.46,
     "line": 24.5,
-    "p_over": 0.9296
+    "p_over": 0.9298
    },
    "shots_on_target": {
     "home": 5.68,
@@ -13553,7 +13571,7 @@
     "home": 13.2,
     "away": 11.87,
     "line": 24.5,
-    "p_over": 0.5232
+    "p_over": 0.5233
    },
    "shots_on_target": {
     "home": 4.55,
@@ -13612,7 +13630,7 @@
     "home": 1.12,
     "away": 1.9,
     "line": 4.5,
-    "p_over": 0.1886
+    "p_over": 0.1887
    },
    "shots": {
     "home": 18.44,
@@ -13683,7 +13701,7 @@
     "home": 10.69,
     "away": 15.95,
     "line": 24.5,
-    "p_over": 0.6311
+    "p_over": 0.6312
    },
    "shots_on_target": {
     "home": 3.94,
@@ -13742,13 +13760,13 @@
     "home": 1.59,
     "away": 1.66,
     "line": 4.5,
-    "p_over": 0.2285
+    "p_over": 0.2286
    },
    "shots": {
     "home": 15.16,
     "away": 9.96,
     "line": 24.5,
-    "p_over": 0.5274
+    "p_over": 0.5273
    },
    "shots_on_target": {
     "home": 4.04,
@@ -13813,7 +13831,7 @@
     "home": 13.37,
     "away": 11.36,
     "line": 24.5,
-    "p_over": 0.4992
+    "p_over": 0.4991
    },
    "shots_on_target": {
     "home": 5.29,
@@ -13875,10 +13893,10 @@
     "p_over": 0.169
    },
    "shots": {
-    "home": 18.2,
+    "home": 18.19,
     "away": 9.23,
     "line": 24.5,
-    "p_over": 0.6801
+    "p_over": 0.6799
    },
    "shots_on_target": {
     "home": 5.92,
@@ -13937,13 +13955,13 @@
     "home": 1.55,
     "away": 2.28,
     "line": 4.5,
-    "p_over": 0.3382
+    "p_over": 0.3381
    },
    "shots": {
     "home": 13.99,
-    "away": 13.79,
+    "away": 13.78,
     "line": 24.5,
-    "p_over": 0.7005
+    "p_over": 0.7002
    },
    "shots_on_target": {
     "home": 4.6,
@@ -14060,17 +14078,17 @@
     "home": 2.08,
     "away": 2.2,
     "line": 4.5,
-    "p_over": 0.4246
+    "p_over": 0.4245
    },
    "shots": {
     "home": 15.38,
     "away": 8.73,
     "line": 24.5,
-    "p_over": 0.4535
+    "p_over": 0.4536
    },
    "shots_on_target": {
     "home": 4.59,
-    "away": 2.62,
+    "away": 2.63,
     "line": 8.5,
     "p_over": 0.3046
    }
@@ -14128,10 +14146,10 @@
     "p_over": 0.282
    },
    "shots": {
-    "home": 14.56,
+    "home": 14.55,
     "away": 12.2,
     "line": 24.5,
-    "p_over": 0.6384
+    "p_over": 0.6382
    },
    "shots_on_target": {
     "home": 4.78,
@@ -14186,10 +14204,10 @@
     "p_over": 0.5587
    },
    "shots": {
-    "home": 16.29,
-    "away": 8.65,
+    "home": 16.28,
+    "away": 8.66,
     "line": 24.5,
-    "p_over": 0.5143
+    "p_over": 0.5144
    },
    "shots_on_target": {
     "home": 5.34,
@@ -14254,7 +14272,7 @@
     "home": 15.62,
     "away": 9.96,
     "line": 24.5,
-    "p_over": 0.5598
+    "p_over": 0.5596
    },
    "shots_on_target": {
     "home": 5.06,
@@ -14319,7 +14337,7 @@
     "home": 15.81,
     "away": 10.99,
     "line": 24.5,
-    "p_over": 0.6414
+    "p_over": 0.6415
    },
    "shots_on_target": {
     "home": 4.62,
@@ -14351,7 +14369,7 @@
     "home": 4.89,
     "away": 5.81,
     "line": 9.5,
-    "p_over": 0.6102
+    "p_over": 0.6101
    },
    "yellow_cards": {
     "home": 2.2,
@@ -14360,10 +14378,10 @@
     "p_over": 0.3938
    },
    "shots": {
-    "home": 18.18,
+    "home": 18.19,
     "away": 18.5,
     "line": 24.5,
-    "p_over": 0.9673
+    "p_over": 0.9674
    },
    "shots_on_target": {
     "home": 5.73,
@@ -14472,7 +14490,7 @@
     "home": 15.33,
     "away": 9.89,
     "line": 24.5,
-    "p_over": 0.5345
+    "p_over": 0.5346
    },
    "shots_on_target": {
     "home": 5.04,
@@ -14537,7 +14555,7 @@
     "home": 13.43,
     "away": 14.44,
     "line": 24.5,
-    "p_over": 0.706
+    "p_over": 0.7058
    },
    "shots_on_target": {
     "home": 4.31,
@@ -14602,7 +14620,7 @@
     "home": 12.52,
     "away": 14.57,
     "line": 24.5,
-    "p_over": 0.6595
+    "p_over": 0.6592
    },
    "shots_on_target": {
     "home": 3.24,
@@ -14667,7 +14685,7 @@
     "home": 13.32,
     "away": 15.42,
     "line": 24.5,
-    "p_over": 0.7532
+    "p_over": 0.7531
    },
    "shots_on_target": {
     "home": 5.21,
@@ -14732,7 +14750,7 @@
     "home": 9.36,
     "away": 15.68,
     "line": 24.5,
-    "p_over": 0.5212
+    "p_over": 0.5213
    },
    "shots_on_target": {
     "home": 2.95,
@@ -14797,7 +14815,7 @@
     "home": 17.64,
     "away": 8.33,
     "line": 24.5,
-    "p_over": 0.5867
+    "p_over": 0.5868
    },
    "shots_on_target": {
     "home": 5.6,
@@ -14862,7 +14880,7 @@
     "home": 11.28,
     "away": 11.65,
     "line": 24.5,
-    "p_over": 0.3673
+    "p_over": 0.3675
    },
    "shots_on_target": {
     "home": 3.96,
@@ -14924,10 +14942,10 @@
     "p_over": 0.2526
    },
    "shots": {
-    "home": 13.11,
+    "home": 13.1,
     "away": 11.68,
     "line": 24.5,
-    "p_over": 0.5032
+    "p_over": 0.503
    },
    "shots_on_target": {
     "home": 3.99,
@@ -14992,7 +15010,7 @@
     "home": 15.36,
     "away": 9.32,
     "line": 24.5,
-    "p_over": 0.4954
+    "p_over": 0.4953
    },
    "shots_on_target": {
     "home": 5.37,
@@ -15057,7 +15075,7 @@
     "home": 15.86,
     "away": 11.69,
     "line": 24.5,
-    "p_over": 0.6873
+    "p_over": 0.6871
    },
    "shots_on_target": {
     "home": 5.68,
@@ -15120,9 +15138,9 @@
    },
    "shots": {
     "home": 9.34,
-    "away": 20.36,
+    "away": 20.37,
     "line": 24.5,
-    "p_over": 0.7989
+    "p_over": 0.799
    },
    "shots_on_target": {
     "home": 2.83,
@@ -15187,7 +15205,7 @@
     "home": 13.89,
     "away": 13.33,
     "line": 24.5,
-    "p_over": 0.6679
+    "p_over": 0.6677
    },
    "shots_on_target": {
     "home": 5.16,
@@ -15218,10 +15236,10 @@
     "home": 2.24,
     "away": 1.7,
     "line": 4.5,
-    "p_over": 0.3581
+    "p_over": 0.3582
    },
    "shots": {
-    "home": 20.82,
+    "home": 20.83,
     "away": 19.28,
     "line": 24.5,
     "p_over": 0.9887
@@ -15286,10 +15304,10 @@
     "p_over": 0.2522
    },
    "shots": {
-    "home": 15.34,
+    "home": 15.33,
     "away": 10.87,
     "line": 24.5,
-    "p_over": 0.6025
+    "p_over": 0.6023
    },
    "shots_on_target": {
     "home": 4.87,
@@ -15352,7 +15370,7 @@
    },
    "shots": {
     "home": 15.31,
-    "away": 10.51,
+    "away": 10.52,
     "line": 24.5,
     "p_over": 0.5769
    },
@@ -15419,7 +15437,7 @@
     "home": 18.44,
     "away": 10.63,
     "line": 24.5,
-    "p_over": 0.7692
+    "p_over": 0.7691
    },
    "shots_on_target": {
     "home": 5.88,
@@ -15484,7 +15502,7 @@
     "home": 18.45,
     "away": 15.72,
     "line": 24.5,
-    "p_over": 0.9331
+    "p_over": 0.9332
    },
    "shots_on_target": {
     "home": 6.37,
@@ -15549,13 +15567,13 @@
     "home": 15.37,
     "away": 10.47,
     "line": 24.5,
-    "p_over": 0.5775
+    "p_over": 0.5776
    },
    "shots_on_target": {
     "home": 4.1,
     "away": 2.92,
     "line": 8.5,
-    "p_over": 0.2799
+    "p_over": 0.28
    }
   }
  },
@@ -15611,10 +15629,10 @@
     "p_over": 0.2027
    },
    "shots": {
-    "home": 21.82,
+    "home": 21.81,
     "away": 10.13,
     "line": 24.5,
-    "p_over": 0.8809
+    "p_over": 0.8808
    },
    "shots_on_target": {
     "home": 7.76,
@@ -15673,13 +15691,13 @@
     "home": 1.11,
     "away": 1.98,
     "line": 4.5,
-    "p_over": 0.1998
+    "p_over": 0.1999
    },
    "shots": {
     "home": 18.43,
     "away": 8.13,
     "line": 24.5,
-    "p_over": 0.6257
+    "p_over": 0.6258
    },
    "shots_on_target": {
     "home": 6.06,
@@ -15744,7 +15762,7 @@
     "home": 13.69,
     "away": 10.71,
     "line": 24.5,
-    "p_over": 0.4751
+    "p_over": 0.4749
    },
    "shots_on_target": {
     "home": 3.91,
@@ -15806,7 +15824,7 @@
     "p_over": 0.5258
    },
    "shots": {
-    "home": 12.88,
+    "home": 12.87,
     "away": 11.91,
     "line": 24.5,
     "p_over": 0.5032
@@ -15939,7 +15957,7 @@
     "home": 15.05,
     "away": 13.67,
     "line": 24.5,
-    "p_over": 0.7521
+    "p_over": 0.7519
    },
    "shots_on_target": {
     "home": 5.79,
@@ -15998,13 +16016,13 @@
     "home": 1.55,
     "away": 1.46,
     "line": 4.5,
-    "p_over": 0.1866
+    "p_over": 0.1867
    },
    "shots": {
     "home": 15.0,
     "away": 10.93,
     "line": 24.5,
-    "p_over": 0.5841
+    "p_over": 0.584
    },
    "shots_on_target": {
     "home": 4.18,
@@ -16069,7 +16087,7 @@
     "home": 12.64,
     "away": 10.94,
     "line": 24.5,
-    "p_over": 0.4148
+    "p_over": 0.4147
    },
    "shots_on_target": {
     "home": 4.03,
@@ -16134,7 +16152,7 @@
     "home": 14.86,
     "away": 12.32,
     "line": 24.5,
-    "p_over": 0.6649
+    "p_over": 0.6648
    },
    "shots_on_target": {
     "home": 5.82,
@@ -16264,13 +16282,13 @@
     "home": 11.45,
     "away": 15.37,
     "line": 24.5,
-    "p_over": 0.6425
+    "p_over": 0.6426
    },
    "shots_on_target": {
     "home": 4.05,
     "away": 5.59,
     "line": 8.5,
-    "p_over": 0.611
+    "p_over": 0.6109
    }
   }
  },
@@ -16329,7 +16347,7 @@
     "home": 12.99,
     "away": 15.0,
     "line": 24.5,
-    "p_over": 0.7126
+    "p_over": 0.7125
    },
    "shots_on_target": {
     "home": 4.49,
@@ -16439,13 +16457,13 @@
     "home": 1.93,
     "away": 1.66,
     "line": 4.5,
-    "p_over": 0.2913
+    "p_over": 0.2914
    },
    "shots": {
-    "home": 17.24,
-    "away": 19.45,
+    "home": 17.25,
+    "away": 19.46,
     "line": 24.5,
-    "p_over": 0.9674
+    "p_over": 0.9675
    },
    "shots_on_target": {
     "home": 5.39,
@@ -16507,7 +16525,7 @@
     "p_over": 0.3453
    },
    "shots": {
-    "home": 11.56,
+    "home": 11.55,
     "away": 12.86,
     "line": 24.5,
     "p_over": 0.4762
@@ -16572,10 +16590,10 @@
     "p_over": 0.3522
    },
    "shots": {
-    "home": 14.99,
+    "home": 14.98,
     "away": 11.95,
     "line": 24.5,
-    "p_over": 0.65
+    "p_over": 0.6498
    },
    "shots_on_target": {
     "home": 5.32,
@@ -16691,7 +16709,7 @@
     "home": 17.86,
     "away": 8.57,
     "line": 24.5,
-    "p_over": 0.6173
+    "p_over": 0.6174
    },
    "shots_on_target": {
     "home": 6.76,
@@ -16753,10 +16771,10 @@
     "p_over": 0.4082
    },
    "shots": {
-    "home": 16.43,
+    "home": 16.42,
     "away": 11.17,
     "line": 24.5,
-    "p_over": 0.6901
+    "p_over": 0.6899
    },
    "shots_on_target": {
     "home": 5.09,
@@ -16813,7 +16831,7 @@
    },
    "yellow_cards": {
     "home": 1.13,
-    "away": 1.74,
+    "away": 1.75,
     "line": 4.5,
     "p_over": 0.1634
    },
@@ -16886,7 +16904,7 @@
     "home": 19.82,
     "away": 8.77,
     "line": 24.5,
-    "p_over": 0.7452
+    "p_over": 0.7451
    },
    "shots_on_target": {
     "home": 6.97,
@@ -16949,9 +16967,9 @@
    },
    "shots": {
     "home": 11.16,
-    "away": 13.86,
+    "away": 13.85,
     "line": 24.5,
-    "p_over": 0.5199
+    "p_over": 0.5197
    },
    "shots_on_target": {
     "home": 2.82,
@@ -17000,9 +17018,9 @@
    },
    "shots": {
     "home": 16.04,
-    "away": 21.54,
+    "away": 21.55,
     "line": 24.5,
-    "p_over": 0.975
+    "p_over": 0.9751
    },
    "shots_on_target": {
     "home": 4.57,
@@ -17067,7 +17085,7 @@
     "home": 19.35,
     "away": 9.07,
     "line": 24.5,
-    "p_over": 0.736
+    "p_over": 0.7361
    },
    "shots_on_target": {
     "home": 5.76,
@@ -17130,7 +17148,7 @@
    },
    "shots": {
     "home": 16.26,
-    "away": 11.5,
+    "away": 11.49,
     "line": 24.5,
     "p_over": 0.6994
    },
@@ -17197,7 +17215,7 @@
     "home": 11.11,
     "away": 11.81,
     "line": 24.5,
-    "p_over": 0.3664
+    "p_over": 0.3666
    },
    "shots_on_target": {
     "home": 3.53,
@@ -17256,11 +17274,11 @@
     "home": 2.46,
     "away": 1.82,
     "line": 4.5,
-    "p_over": 0.4245
+    "p_over": 0.4246
    },
    "shots": {
-    "home": 11.75,
-    "away": 12.51,
+    "home": 11.74,
+    "away": 12.52,
     "line": 24.5,
     "p_over": 0.4649
    },
@@ -17325,7 +17343,7 @@
    },
    "shots": {
     "home": 20.28,
-    "away": 17.55,
+    "away": 17.56,
     "line": 24.5,
     "p_over": 0.9769
    },
@@ -17386,13 +17404,13 @@
     "home": 1.28,
     "away": 1.98,
     "line": 4.5,
-    "p_over": 0.2301
+    "p_over": 0.2302
    },
    "shots": {
     "home": 13.24,
     "away": 13.81,
     "line": 24.5,
-    "p_over": 0.6573
+    "p_over": 0.6571
    },
    "shots_on_target": {
     "home": 3.99,
@@ -17520,9 +17538,9 @@
    },
    "shots": {
     "home": 13.52,
-    "away": 10.87,
+    "away": 10.88,
     "line": 24.5,
-    "p_over": 0.4748
+    "p_over": 0.4747
    },
    "shots_on_target": {
     "home": 4.63,
@@ -17587,7 +17605,7 @@
     "home": 13.08,
     "away": 12.57,
     "line": 24.5,
-    "p_over": 0.5644
+    "p_over": 0.5643
    },
    "shots_on_target": {
     "home": 3.94,
@@ -17649,10 +17667,10 @@
     "p_over": 0.3195
    },
    "shots": {
-    "home": 21.42,
+    "home": 21.43,
     "away": 8.44,
     "line": 24.5,
-    "p_over": 0.8056
+    "p_over": 0.8057
    },
    "shots_on_target": {
     "home": 5.95,
@@ -17717,7 +17735,7 @@
     "home": 15.13,
     "away": 12.21,
     "line": 24.5,
-    "p_over": 0.6747
+    "p_over": 0.6745
    },
    "shots_on_target": {
     "home": 5.07,
@@ -17779,10 +17797,10 @@
     "p_over": 0.2491
    },
    "shots": {
-    "home": 15.22,
+    "home": 15.21,
     "away": 13.6,
     "line": 24.5,
-    "p_over": 0.7568
+    "p_over": 0.7566
    },
    "shots_on_target": {
     "home": 5.14,
@@ -17847,7 +17865,7 @@
     "home": 16.43,
     "away": 11.83,
     "line": 24.5,
-    "p_over": 0.7281
+    "p_over": 0.728
    },
    "shots_on_target": {
     "home": 6.74,
@@ -17974,8 +17992,8 @@
     "p_over": 0.3152
    },
    "shots": {
-    "home": 12.24,
-    "away": 16.01,
+    "home": 12.23,
+    "away": 16.02,
     "line": 24.5,
     "p_over": 0.7271
    },
@@ -18036,13 +18054,13 @@
     "home": 1.65,
     "away": 2.04,
     "line": 4.5,
-    "p_over": 0.3099
+    "p_over": 0.31
    },
    "shots": {
     "home": 13.88,
     "away": 9.65,
     "line": 24.5,
-    "p_over": 0.4111
+    "p_over": 0.4113
    },
    "shots_on_target": {
     "home": 4.61,
@@ -18101,13 +18119,13 @@
     "home": 1.95,
     "away": 2.02,
     "line": 4.5,
-    "p_over": 0.364
+    "p_over": 0.3641
    },
    "shots": {
-    "home": 12.23,
-    "away": 13.2,
+    "home": 12.22,
+    "away": 13.19,
     "line": 24.5,
-    "p_over": 0.5485
+    "p_over": 0.5484
    },
    "shots_on_target": {
     "home": 3.66,
@@ -18155,16 +18173,16 @@
     "p_over": 0.3567
    },
    "shots": {
-    "home": 16.76,
+    "home": 16.77,
     "away": 17.72,
     "line": 24.5,
-    "p_over": 0.9386
+    "p_over": 0.9388
    },
    "shots_on_target": {
     "home": 4.91,
     "away": 6.25,
     "line": 8.5,
-    "p_over": 0.7602
+    "p_over": 0.7601
    }
   }
  },
@@ -18353,7 +18371,7 @@
     "home": 17.0,
     "away": 10.48,
     "line": 24.5,
-    "p_over": 0.6832
+    "p_over": 0.683
    },
    "shots_on_target": {
     "home": 4.63,
@@ -18416,9 +18434,9 @@
    },
    "shots": {
     "home": 16.99,
-    "away": 11.22,
+    "away": 11.21,
     "line": 24.5,
-    "p_over": 0.7246
+    "p_over": 0.7245
    },
    "shots_on_target": {
     "home": 4.44,
@@ -18548,7 +18566,7 @@
     "home": 12.97,
     "away": 12.82,
     "line": 24.5,
-    "p_over": 0.574
+    "p_over": 0.5737
    },
    "shots_on_target": {
     "home": 4.13,
@@ -18669,14 +18687,14 @@
     "p_over": 0.6731
    },
    "yellow_cards": {
-    "home": 1.75,
+    "home": 1.76,
     "away": 1.65,
     "line": 4.5,
     "p_over": 0.2571
    },
    "shots": {
     "home": 18.99,
-    "away": 18.63,
+    "away": 18.64,
     "line": 24.5,
     "p_over": 0.9754
    },
@@ -18743,7 +18761,7 @@
     "home": 12.04,
     "away": 11.98,
     "line": 24.5,
-    "p_over": 0.447
+    "p_over": 0.4471
    },
    "shots_on_target": {
     "home": 3.59,
@@ -18808,7 +18826,7 @@
     "home": 21.0,
     "away": 10.3,
     "line": 24.5,
-    "p_over": 0.8605
+    "p_over": 0.8603
    },
    "shots_on_target": {
     "home": 6.8,
@@ -18871,9 +18889,9 @@
    },
    "shots": {
     "home": 10.66,
-    "away": 14.65,
+    "away": 14.66,
     "line": 24.5,
-    "p_over": 0.5412
+    "p_over": 0.5414
    },
    "shots_on_target": {
     "home": 3.12,
@@ -18935,10 +18953,10 @@
     "p_over": 0.3012
    },
    "shots": {
-    "home": 14.08,
+    "home": 14.07,
     "away": 13.52,
     "line": 24.5,
-    "p_over": 0.69
+    "p_over": 0.6898
    },
    "shots_on_target": {
     "home": 4.3,
@@ -18993,7 +19011,7 @@
     "p_over": 0.3667
    },
    "shots": {
-    "home": 19.18,
+    "home": 19.17,
     "away": 10.95,
     "line": 24.5,
     "p_over": 0.8168
@@ -19061,7 +19079,7 @@
     "home": 12.26,
     "away": 14.33,
     "line": 24.5,
-    "p_over": 0.6281
+    "p_over": 0.628
    },
    "shots_on_target": {
     "home": 4.23,
@@ -19120,13 +19138,13 @@
     "home": 1.17,
     "away": 1.5,
     "line": 4.5,
-    "p_over": 0.1329
+    "p_over": 0.133
    },
    "shots": {
     "home": 17.28,
     "away": 11.22,
     "line": 24.5,
-    "p_over": 0.7407
+    "p_over": 0.7405
    },
    "shots_on_target": {
     "home": 5.88,
@@ -19188,10 +19206,10 @@
     "p_over": 0.4225
    },
    "shots": {
-    "home": 17.01,
+    "home": 17.0,
     "away": 12.37,
     "line": 24.5,
-    "p_over": 0.7838
+    "p_over": 0.7836
    },
    "shots_on_target": {
     "home": 5.71,
@@ -19256,7 +19274,7 @@
     "home": 14.22,
     "away": 11.61,
     "line": 24.5,
-    "p_over": 0.577
+    "p_over": 0.5772
    },
    "shots_on_target": {
     "home": 5.24,
@@ -19318,10 +19336,10 @@
     "p_over": 0.6084
    },
    "shots": {
-    "home": 18.36,
+    "home": 18.37,
     "away": 16.87,
     "line": 24.5,
-    "p_over": 0.9502
+    "p_over": 0.9504
    },
    "shots_on_target": {
     "home": 6.37,
@@ -19444,7 +19462,7 @@
     "home": 15.35,
     "away": 8.97,
     "line": 24.5,
-    "p_over": 0.4687
+    "p_over": 0.4686
    },
    "shots_on_target": {
     "home": 5.51,
@@ -19567,7 +19585,7 @@
     "home": 20.17,
     "away": 8.92,
     "line": 24.5,
-    "p_over": 0.7704
+    "p_over": 0.7703
    },
    "shots_on_target": {
     "home": 5.96,
@@ -19617,7 +19635,7 @@
   ],
   "stat_predictions": {
    "corners": {
-    "home": 4.17,
+    "home": 4.18,
     "away": 4.66,
     "line": 9.5,
     "p_over": 0.3919
@@ -19697,7 +19715,7 @@
     "home": 10.95,
     "away": 17.61,
     "line": 24.5,
-    "p_over": 0.7435
+    "p_over": 0.7434
    },
    "shots_on_target": {
     "home": 3.49,
@@ -19762,13 +19780,13 @@
     "home": 13.11,
     "away": 11.45,
     "line": 24.5,
-    "p_over": 0.487
+    "p_over": 0.4869
    },
    "shots_on_target": {
     "home": 3.5,
     "away": 3.82,
     "line": 8.5,
-    "p_over": 0.3172
+    "p_over": 0.3173
    }
   }
  },
@@ -19821,13 +19839,13 @@
     "home": 2.05,
     "away": 1.83,
     "line": 4.5,
-    "p_over": 0.3465
+    "p_over": 0.3466
    },
    "shots": {
     "home": 11.79,
     "away": 14.32,
     "line": 24.5,
-    "p_over": 0.5966
+    "p_over": 0.5965
    },
    "shots_on_target": {
     "home": 3.98,
@@ -19892,7 +19910,7 @@
     "home": 17.98,
     "away": 8.86,
     "line": 24.5,
-    "p_over": 0.6441
+    "p_over": 0.644
    },
    "shots_on_target": {
     "home": 6.03,
@@ -19933,10 +19951,10 @@
     "p_over": 0.4094
    },
    "shots": {
-    "home": 22.14,
-    "away": 15.19,
+    "home": 22.15,
+    "away": 15.2,
     "line": 24.5,
-    "p_over": 0.9731
+    "p_over": 0.9732
    },
    "shots_on_target": {
     "home": 8.34,
@@ -19995,13 +20013,13 @@
     "home": 1.8,
     "away": 2.54,
     "line": 4.5,
-    "p_over": 0.4362
+    "p_over": 0.4361
    },
    "shots": {
     "home": 10.7,
     "away": 15.46,
     "line": 24.5,
-    "p_over": 0.5996
+    "p_over": 0.5998
    },
    "shots_on_target": {
     "home": 3.52,
@@ -20066,7 +20084,7 @@
     "home": 10.77,
     "away": 13.36,
     "line": 24.5,
-    "p_over": 0.4553
+    "p_over": 0.4555
    },
    "shots_on_target": {
     "home": 3.46,
@@ -20128,10 +20146,10 @@
     "p_over": 0.3786
    },
    "shots": {
-    "home": 16.51,
+    "home": 16.5,
     "away": 9.67,
     "line": 24.5,
-    "p_over": 0.6007
+    "p_over": 0.6005
    },
    "shots_on_target": {
     "home": 6.34,
@@ -20193,8 +20211,8 @@
     "p_over": 0.2326
    },
    "shots": {
-    "home": 11.93,
-    "away": 12.66,
+    "home": 11.92,
+    "away": 12.67,
     "line": 24.5,
     "p_over": 0.489
    },
@@ -20326,7 +20344,7 @@
     "home": 16.22,
     "away": 14.31,
     "line": 24.5,
-    "p_over": 0.8329
+    "p_over": 0.8327
    },
    "shots_on_target": {
     "home": 4.35,
@@ -20391,7 +20409,7 @@
     "home": 13.69,
     "away": 12.24,
     "line": 24.5,
-    "p_over": 0.5842
+    "p_over": 0.584
    },
    "shots_on_target": {
     "home": 5.14,
@@ -20456,7 +20474,7 @@
     "home": 16.41,
     "away": 10.1,
     "line": 24.5,
-    "p_over": 0.6226
+    "p_over": 0.6225
    },
    "shots_on_target": {
     "home": 4.72,
@@ -20518,7 +20536,7 @@
     "p_over": 0.2718
    },
    "shots": {
-    "home": 26.96,
+    "home": 26.97,
     "away": 13.88,
     "line": 24.5,
     "p_over": 0.9911
@@ -20583,10 +20601,10 @@
     "p_over": 0.2794
    },
    "shots": {
-    "home": 12.74,
+    "home": 12.75,
     "away": 11.27,
     "line": 24.5,
-    "p_over": 0.4468
+    "p_over": 0.447
    },
    "shots_on_target": {
     "home": 4.31,
@@ -20648,10 +20666,10 @@
     "p_over": 0.3905
    },
    "shots": {
-    "home": 11.18,
+    "home": 11.17,
     "away": 12.77,
     "line": 24.5,
-    "p_over": 0.4419
+    "p_over": 0.442
    },
    "shots_on_target": {
     "home": 3.57,
@@ -20710,13 +20728,13 @@
     "home": 1.01,
     "away": 2.15,
     "line": 4.5,
-    "p_over": 0.2115
+    "p_over": 0.2116
    },
    "shots": {
-    "home": 18.05,
+    "home": 18.04,
     "away": 11.58,
     "line": 24.5,
-    "p_over": 0.7957
+    "p_over": 0.7954
    },
    "shots_on_target": {
     "home": 6.62,
@@ -20781,7 +20799,7 @@
     "home": 11.36,
     "away": 13.87,
     "line": 24.5,
-    "p_over": 0.5348
+    "p_over": 0.535
    },
    "shots_on_target": {
     "home": 3.29,
@@ -20911,7 +20929,7 @@
     "home": 14.6,
     "away": 12.16,
     "line": 24.5,
-    "p_over": 0.6389
+    "p_over": 0.6386
    },
    "shots_on_target": {
     "home": 4.62,
@@ -20976,7 +20994,7 @@
     "home": 15.35,
     "away": 11.26,
     "line": 24.5,
-    "p_over": 0.6295
+    "p_over": 0.6292
    },
    "shots_on_target": {
     "home": 4.49,
@@ -21035,13 +21053,13 @@
     "home": 1.68,
     "away": 1.12,
     "line": 4.5,
-    "p_over": 0.1519
+    "p_over": 0.152
    },
    "shots": {
-    "home": 11.05,
+    "home": 11.04,
     "away": 15.2,
     "line": 24.5,
-    "p_over": 0.6054
+    "p_over": 0.6053
    },
    "shots_on_target": {
     "home": 2.92,
@@ -21104,9 +21122,9 @@
    },
    "shots": {
     "home": 16.35,
-    "away": 9.9,
+    "away": 9.91,
     "line": 24.5,
-    "p_over": 0.6059
+    "p_over": 0.606
    },
    "shots_on_target": {
     "home": 5.81,
@@ -21177,7 +21195,7 @@
     "home": 7.43,
     "away": 4.77,
     "line": 8.5,
-    "p_over": 0.8348
+    "p_over": 0.8347
    }
   }
  },
@@ -21236,7 +21254,7 @@
     "home": 9.9,
     "away": 17.59,
     "line": 24.5,
-    "p_over": 0.6839
+    "p_over": 0.684
    },
    "shots_on_target": {
     "home": 3.08,
@@ -21363,7 +21381,7 @@
     "p_over": 0.3385
    },
    "shots": {
-    "home": 14.6,
+    "home": 14.61,
     "away": 9.83,
     "line": 24.5,
     "p_over": 0.4775
@@ -21431,7 +21449,7 @@
     "home": 14.56,
     "away": 10.36,
     "line": 24.5,
-    "p_over": 0.5126
+    "p_over": 0.5129
    },
    "shots_on_target": {
     "home": 4.5,
@@ -21493,10 +21511,10 @@
     "p_over": 0.2337
    },
    "shots": {
-    "home": 13.94,
+    "home": 13.93,
     "away": 15.52,
     "line": 24.5,
-    "p_over": 0.7876
+    "p_over": 0.7873
    },
    "shots_on_target": {
     "home": 4.52,
@@ -21561,7 +21579,7 @@
     "home": 10.11,
     "away": 15.41,
     "line": 24.5,
-    "p_over": 0.5556
+    "p_over": 0.5557
    },
    "shots_on_target": {
     "home": 2.93,
@@ -21599,11 +21617,11 @@
     "home": 1.73,
     "away": 1.51,
     "line": 4.5,
-    "p_over": 0.2259
+    "p_over": 0.226
    },
    "shots": {
-    "home": 18.82,
-    "away": 10.85,
+    "home": 18.83,
+    "away": 10.84,
     "line": 24.5,
     "p_over": 0.7973
    },
@@ -21667,10 +21685,10 @@
     "p_over": 0.3791
    },
    "shots": {
-    "home": 15.94,
+    "home": 15.93,
     "away": 10.69,
     "line": 24.5,
-    "p_over": 0.6302
+    "p_over": 0.6301
    },
    "shots_on_target": {
     "home": 5.55,
@@ -21735,7 +21753,7 @@
     "home": 12.92,
     "away": 14.43,
     "line": 24.5,
-    "p_over": 0.6755
+    "p_over": 0.6752
    },
    "shots_on_target": {
     "home": 4.07,
@@ -21800,7 +21818,7 @@
     "home": 13.59,
     "away": 11.17,
     "line": 24.5,
-    "p_over": 0.5018
+    "p_over": 0.5017
    },
    "shots_on_target": {
     "home": 4.36,
@@ -21863,15 +21881,15 @@
    },
    "shots": {
     "home": 22.27,
-    "away": 14.2,
+    "away": 14.21,
     "line": 24.5,
-    "p_over": 0.9652
+    "p_over": 0.9653
    },
    "shots_on_target": {
     "home": 6.9,
     "away": 4.22,
     "line": 8.5,
-    "p_over": 0.7569
+    "p_over": 0.7568
    }
   }
  },
@@ -21930,7 +21948,7 @@
     "home": 16.97,
     "away": 11.53,
     "line": 24.5,
-    "p_over": 0.7404
+    "p_over": 0.7405
    },
    "shots_on_target": {
     "home": 6.0,
@@ -21992,10 +22010,10 @@
     "p_over": 0.2356
    },
    "shots": {
-    "home": 16.8,
-    "away": 8.21,
+    "home": 16.79,
+    "away": 8.22,
     "line": 24.5,
-    "p_over": 0.5193
+    "p_over": 0.5192
    },
    "shots_on_target": {
     "home": 5.99,
@@ -22125,7 +22143,7 @@
     "home": 19.57,
     "away": 9.95,
     "line": 24.5,
-    "p_over": 0.7908
+    "p_over": 0.7906
    },
    "shots_on_target": {
     "home": 6.82,
@@ -22188,15 +22206,15 @@
    },
    "shots": {
     "home": 9.05,
-    "away": 17.37,
+    "away": 17.38,
     "line": 24.5,
-    "p_over": 0.617
+    "p_over": 0.6172
    },
    "shots_on_target": {
     "home": 2.65,
     "away": 5.16,
     "line": 8.5,
-    "p_over": 0.3823
+    "p_over": 0.3824
    }
   }
  },
@@ -22255,7 +22273,7 @@
     "home": 14.6,
     "away": 11.88,
     "line": 24.5,
-    "p_over": 0.6204
+    "p_over": 0.6203
    },
    "shots_on_target": {
     "home": 5.14,
@@ -22314,13 +22332,13 @@
     "home": 1.25,
     "away": 1.64,
     "line": 4.5,
-    "p_over": 0.167
+    "p_over": 0.1671
    },
    "shots": {
-    "home": 16.55,
-    "away": 12.24,
+    "home": 16.54,
+    "away": 12.23,
     "line": 24.5,
-    "p_over": 0.7552
+    "p_over": 0.7549
    },
    "shots_on_target": {
     "home": 6.0,
@@ -22385,7 +22403,7 @@
     "home": 16.06,
     "away": 8.52,
     "line": 24.5,
-    "p_over": 0.4883
+    "p_over": 0.4884
    },
    "shots_on_target": {
     "home": 4.96,
@@ -22419,10 +22437,10 @@
     "p_over": 0.43
    },
    "shots": {
-    "home": 23.0,
-    "away": 13.44,
+    "home": 23.01,
+    "away": 13.45,
     "line": 24.5,
-    "p_over": 0.9649
+    "p_over": 0.965
    },
    "shots_on_target": {
     "home": 7.41,
@@ -22549,10 +22567,10 @@
     "p_over": 0.2056
    },
    "shots": {
-    "home": 12.53,
-    "away": 12.06,
+    "home": 12.52,
+    "away": 12.05,
     "line": 24.5,
-    "p_over": 0.4883
+    "p_over": 0.4881
    },
    "shots_on_target": {
     "home": 3.88,
@@ -22617,7 +22635,7 @@
     "home": 10.59,
     "away": 17.49,
     "line": 24.5,
-    "p_over": 0.7176
+    "p_over": 0.7177
    },
    "shots_on_target": {
     "home": 3.55,
@@ -22682,7 +22700,7 @@
     "home": 16.78,
     "away": 9.66,
     "line": 24.5,
-    "p_over": 0.6177
+    "p_over": 0.6178
    },
    "shots_on_target": {
     "home": 5.21,
@@ -22747,7 +22765,7 @@
     "home": 13.3,
     "away": 12.29,
     "line": 24.5,
-    "p_over": 0.5608
+    "p_over": 0.5605
    },
    "shots_on_target": {
     "home": 4.57,
@@ -22812,7 +22830,7 @@
     "home": 13.47,
     "away": 11.6,
     "line": 24.5,
-    "p_over": 0.5232
+    "p_over": 0.5231
    },
    "shots_on_target": {
     "home": 4.07,
@@ -23005,9 +23023,9 @@
    },
    "shots": {
     "home": 17.95,
-    "away": 19.8,
+    "away": 19.81,
     "line": 24.5,
-    "p_over": 0.9763
+    "p_over": 0.9764
    },
    "shots_on_target": {
     "home": 6.45,
@@ -23072,7 +23090,7 @@
     "home": 14.92,
     "away": 11.68,
     "line": 24.5,
-    "p_over": 0.6281
+    "p_over": 0.6279
    },
    "shots_on_target": {
     "home": 4.69,
@@ -23131,13 +23149,13 @@
     "home": 1.67,
     "away": 1.8,
     "line": 4.5,
-    "p_over": 0.2682
+    "p_over": 0.2683
    },
    "shots": {
     "home": 16.57,
     "away": 9.58,
     "line": 24.5,
-    "p_over": 0.5986
+    "p_over": 0.5987
    },
    "shots_on_target": {
     "home": 5.29,
@@ -23260,7 +23278,7 @@
     "home": 10.36,
     "away": 13.61,
     "line": 24.5,
-    "p_over": 0.4432
+    "p_over": 0.4433
    },
    "shots_on_target": {
     "home": 3.7,
@@ -23322,10 +23340,10 @@
     "p_over": 0.2924
    },
    "shots": {
-    "home": 10.85,
+    "home": 10.84,
     "away": 11.69,
     "line": 24.5,
-    "p_over": 0.3385
+    "p_over": 0.3384
    },
    "shots_on_target": {
     "home": 3.42,
@@ -23387,10 +23405,10 @@
     "p_over": 0.1986
    },
    "shots": {
-    "home": 17.44,
+    "home": 17.43,
     "away": 10.46,
     "line": 24.5,
-    "p_over": 0.7076
+    "p_over": 0.7072
    },
    "shots_on_target": {
     "home": 5.9,
@@ -23449,13 +23467,13 @@
     "home": 1.26,
     "away": 1.53,
     "line": 4.5,
-    "p_over": 0.1499
+    "p_over": 0.15
    },
    "shots": {
     "home": 12.49,
     "away": 15.99,
     "line": 24.5,
-    "p_over": 0.7397
+    "p_over": 0.7396
    },
    "shots_on_target": {
     "home": 3.66,
@@ -23513,7 +23531,7 @@
     "home": 17.0,
     "away": 11.66,
     "line": 24.5,
-    "p_over": 0.7488
+    "p_over": 0.7487
    },
    "shots_on_target": {
     "home": 4.32,
@@ -23578,7 +23596,7 @@
     "home": 12.41,
     "away": 14.7,
     "line": 24.5,
-    "p_over": 0.6611
+    "p_over": 0.661
    },
    "shots_on_target": {
     "home": 4.01,
@@ -23590,6 +23608,13 @@
  },
  "2027-05-02_Bologna_Fiorentina": {
   "h2h": [
+   {
+    "date": "2026-12-20",
+    "home_team": "Fiorentina",
+    "away_team": "Bologna",
+    "home_goals": 1,
+    "away_goals": 3
+   },
    {
     "date": "2026-01-18",
     "home_team": "Bologna",
@@ -23616,13 +23641,6 @@
     "home_team": "Bologna",
     "away_team": "Fiorentina",
     "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-02-14",
-    "home_team": "Bologna",
-    "away_team": "Fiorentina",
-    "home_goals": 2,
     "away_goals": 0
    }
   ],
@@ -23708,7 +23726,7 @@
     "home": 13.39,
     "away": 12.71,
     "line": 24.5,
-    "p_over": 0.5955
+    "p_over": 0.5956
    },
    "shots_on_target": {
     "home": 4.58,
@@ -23771,9 +23789,9 @@
    },
    "shots": {
     "home": 13.68,
-    "away": 10.31,
+    "away": 10.3,
     "line": 24.5,
-    "p_over": 0.4445
+    "p_over": 0.4443
    },
    "shots_on_target": {
     "home": 4.01,
@@ -23832,7 +23850,7 @@
     "home": 2.38,
     "away": 2.42,
     "line": 4.5,
-    "p_over": 0.5254
+    "p_over": 0.5253
    },
    "shots": {
     "home": 13.32,
@@ -23879,10 +23897,10 @@
     "p_over": 0.2903
    },
    "shots": {
-    "home": 14.72,
+    "home": 14.71,
     "away": 13.51,
     "line": 24.5,
-    "p_over": 0.7257
+    "p_over": 0.7256
    },
    "shots_on_target": {
     "home": 5.23,
@@ -23941,7 +23959,7 @@
     "home": 1.83,
     "away": 1.56,
     "line": 4.5,
-    "p_over": 0.2553
+    "p_over": 0.2554
    },
    "shots": {
     "home": 15.78,
@@ -24009,7 +24027,7 @@
     "p_over": 0.447
    },
    "shots": {
-    "home": 17.89,
+    "home": 17.9,
     "away": 20.91,
     "line": 24.5,
     "p_over": 0.9829
@@ -24071,7 +24089,7 @@
     "home": 1.49,
     "away": 1.47,
     "line": 4.5,
-    "p_over": 0.1789
+    "p_over": 0.179
    },
    "shots": {
     "home": 15.59,
@@ -24139,10 +24157,10 @@
     "p_over": 0.3163
    },
    "shots": {
-    "home": 14.69,
+    "home": 14.68,
     "away": 11.1,
     "line": 24.5,
-    "p_over": 0.5742
+    "p_over": 0.574
    },
    "shots_on_target": {
     "home": 4.25,
@@ -24207,7 +24225,7 @@
     "home": 13.23,
     "away": 14.08,
     "line": 24.5,
-    "p_over": 0.6726
+    "p_over": 0.6727
    },
    "shots_on_target": {
     "home": 4.42,
@@ -24270,7 +24288,7 @@
    },
    "shots": {
     "home": 22.21,
-    "away": 17.68,
+    "away": 17.69,
     "line": 24.5,
     "p_over": 0.9879
    },
@@ -24278,7 +24296,7 @@
     "home": 7.31,
     "away": 6.25,
     "line": 8.5,
-    "p_over": 0.9025
+    "p_over": 0.9024
    }
   }
  },
@@ -24337,7 +24355,7 @@
     "home": 13.87,
     "away": 10.82,
     "line": 24.5,
-    "p_over": 0.4965
+    "p_over": 0.4964
    },
    "shots_on_target": {
     "home": 4.07,
@@ -24402,7 +24420,7 @@
     "home": 20.04,
     "away": 8.16,
     "line": 24.5,
-    "p_over": 0.7245
+    "p_over": 0.7244
    },
    "shots_on_target": {
     "home": 6.87,
@@ -24467,13 +24485,13 @@
     "home": 16.11,
     "away": 10.59,
     "line": 24.5,
-    "p_over": 0.6348
+    "p_over": 0.6346
    },
    "shots_on_target": {
     "home": 5.99,
     "away": 3.45,
     "line": 8.5,
-    "p_over": 0.5886
+    "p_over": 0.5885
    }
   }
  },
@@ -24532,7 +24550,7 @@
     "home": 17.32,
     "away": 10.12,
     "line": 24.5,
-    "p_over": 0.6805
+    "p_over": 0.6804
    },
    "shots_on_target": {
     "home": 6.62,
@@ -24597,7 +24615,7 @@
     "home": 10.38,
     "away": 14.21,
     "line": 24.5,
-    "p_over": 0.4887
+    "p_over": 0.4888
    },
    "shots_on_target": {
     "home": 3.19,
@@ -24662,7 +24680,7 @@
     "home": 10.6,
     "away": 13.43,
     "line": 24.5,
-    "p_over": 0.4478
+    "p_over": 0.4479
    },
    "shots_on_target": {
     "home": 3.35,
@@ -24727,7 +24745,7 @@
     "home": 11.03,
     "away": 14.75,
     "line": 24.5,
-    "p_over": 0.5737
+    "p_over": 0.5736
    },
    "shots_on_target": {
     "home": 3.06,
@@ -24840,10 +24858,10 @@
     "p_over": 0.4686
    },
    "shots": {
-    "home": 19.69,
-    "away": 14.64,
+    "home": 19.7,
+    "away": 14.65,
     "line": 24.5,
-    "p_over": 0.9361
+    "p_over": 0.9363
    },
    "shots_on_target": {
     "home": 6.08,
@@ -24908,7 +24926,7 @@
     "home": 13.54,
     "away": 11.75,
     "line": 24.5,
-    "p_over": 0.5399
+    "p_over": 0.5397
    },
    "shots_on_target": {
     "home": 4.04,
@@ -24960,13 +24978,13 @@
     "home": 1.34,
     "away": 1.88,
     "line": 4.5,
-    "p_over": 0.2241
+    "p_over": 0.2242
    },
    "shots": {
     "home": 17.91,
     "away": 9.98,
     "line": 24.5,
-    "p_over": 0.7073
+    "p_over": 0.7072
    },
    "shots_on_target": {
     "home": 5.93,
@@ -25031,7 +25049,7 @@
     "home": 13.15,
     "away": 13.21,
     "line": 24.5,
-    "p_over": 0.613
+    "p_over": 0.6131
    },
    "shots_on_target": {
     "home": 4.59,
@@ -25096,7 +25114,7 @@
     "home": 14.35,
     "away": 11.12,
     "line": 24.5,
-    "p_over": 0.5525
+    "p_over": 0.5523
    },
    "shots_on_target": {
     "home": 5.18,
@@ -25161,7 +25179,7 @@
     "home": 11.92,
     "away": 13.05,
     "line": 24.5,
-    "p_over": 0.5166
+    "p_over": 0.5165
    },
    "shots_on_target": {
     "home": 3.85,
@@ -25226,7 +25244,7 @@
     "home": 11.84,
     "away": 12.81,
     "line": 24.5,
-    "p_over": 0.4932
+    "p_over": 0.4933
    },
    "shots_on_target": {
     "home": 4.76,
@@ -25275,7 +25293,7 @@
    },
    "shots": {
     "home": 16.44,
-    "away": 10.4,
+    "away": 10.41,
     "line": 24.5,
     "p_over": 0.6444
    },
@@ -25342,10 +25360,10 @@
     "home": 17.42,
     "away": 9.46,
     "line": 24.5,
-    "p_over": 0.6463
+    "p_over": 0.6461
    },
    "shots_on_target": {
-    "home": 5.48,
+    "home": 5.47,
     "away": 2.43,
     "line": 8.5,
     "p_over": 0.3943
@@ -25391,15 +25409,15 @@
    },
    "shots": {
     "home": 14.48,
-    "away": 15.26,
+    "away": 15.27,
     "line": 24.5,
-    "p_over": 0.8006
+    "p_over": 0.8004
    },
    "shots_on_target": {
     "home": 5.16,
     "away": 4.32,
     "line": 8.5,
-    "p_over": 0.5935
+    "p_over": 0.5934
    }
   }
  },
@@ -25455,10 +25473,10 @@
     "p_over": 0.1714
    },
    "shots": {
-    "home": 15.74,
+    "home": 15.73,
     "away": 10.91,
     "line": 24.5,
-    "p_over": 0.6316
+    "p_over": 0.6313
    },
    "shots_on_target": {
     "home": 5.96,
@@ -25594,7 +25612,7 @@
     "home": 7.46,
     "away": 4.3,
     "line": 8.5,
-    "p_over": 0.8059
+    "p_over": 0.8058
    }
   }
  },
@@ -25653,7 +25671,7 @@
     "home": 10.45,
     "away": 12.85,
     "line": 24.5,
-    "p_over": 0.3939
+    "p_over": 0.394
    },
    "shots_on_target": {
     "home": 3.1,
@@ -25781,9 +25799,9 @@
    },
    "shots": {
     "home": 9.41,
-    "away": 17.06,
+    "away": 17.07,
     "line": 24.5,
-    "p_over": 0.6201
+    "p_over": 0.6203
    },
    "shots_on_target": {
     "home": 2.48,
@@ -25848,7 +25866,7 @@
     "home": 13.37,
     "away": 12.1,
     "line": 24.5,
-    "p_over": 0.5516
+    "p_over": 0.5519
    },
    "shots_on_target": {
     "home": 4.2,
@@ -25907,13 +25925,13 @@
     "home": 1.61,
     "away": 1.13,
     "line": 4.5,
-    "p_over": 0.1436
+    "p_over": 0.1437
    },
    "shots": {
     "home": 11.48,
     "away": 15.21,
     "line": 24.5,
-    "p_over": 0.6347
+    "p_over": 0.6346
    },
    "shots_on_target": {
     "home": 3.1,
@@ -25978,7 +25996,7 @@
     "home": 16.5,
     "away": 11.69,
     "line": 24.5,
-    "p_over": 0.7237
+    "p_over": 0.7234
    },
    "shots_on_target": {
     "home": 5.3,
@@ -26043,7 +26061,7 @@
     "home": 13.47,
     "away": 12.72,
     "line": 24.5,
-    "p_over": 0.6014
+    "p_over": 0.6012
    },
    "shots_on_target": {
     "home": 3.78,
@@ -26108,7 +26126,7 @@
     "home": 17.8,
     "away": 8.24,
     "line": 24.5,
-    "p_over": 0.5913
+    "p_over": 0.5914
    },
    "shots_on_target": {
     "home": 5.0,
@@ -26173,7 +26191,7 @@
     "home": 10.44,
     "away": 16.15,
     "line": 24.5,
-    "p_over": 0.6281
+    "p_over": 0.6282
    },
    "shots_on_target": {
     "home": 3.59,
@@ -26236,9 +26254,9 @@
    },
    "shots": {
     "home": 17.96,
-    "away": 8.01,
+    "away": 8.02,
     "line": 24.5,
-    "p_over": 0.587
+    "p_over": 0.5871
    },
    "shots_on_target": {
     "home": 5.59,
@@ -26300,10 +26318,10 @@
     "p_over": 0.3143
    },
    "shots": {
-    "home": 22.59,
-    "away": 13.97,
+    "home": 22.6,
+    "away": 13.98,
     "line": 24.5,
-    "p_over": 0.9661
+    "p_over": 0.9662
    },
    "shots_on_target": {
     "home": 7.42,
@@ -26413,13 +26431,13 @@
     "home": 1.44,
     "away": 1.99,
     "line": 4.5,
-    "p_over": 0.2614
+    "p_over": 0.2615
    },
    "shots": {
-    "home": 13.57,
+    "home": 13.56,
     "away": 12.93,
     "line": 24.5,
-    "p_over": 0.6221
+    "p_over": 0.6219
    },
    "shots_on_target": {
     "home": 4.48,
@@ -26481,10 +26499,10 @@
     "p_over": 0.2985
    },
    "shots": {
-    "home": 14.71,
+    "home": 14.7,
     "away": 10.16,
     "line": 24.5,
-    "p_over": 0.5092
+    "p_over": 0.5089
    },
    "shots_on_target": {
     "home": 5.48,
@@ -26546,10 +26564,10 @@
     "p_over": 0.2316
    },
    "shots": {
-    "home": 14.85,
+    "home": 14.84,
     "away": 11.19,
     "line": 24.5,
-    "p_over": 0.5909
+    "p_over": 0.5908
    },
    "shots_on_target": {
     "home": 4.56,
@@ -26612,9 +26630,9 @@
    },
    "shots": {
     "home": 17.37,
-    "away": 11.78,
+    "away": 11.77,
     "line": 24.5,
-    "p_over": 0.7732
+    "p_over": 0.7729
    },
    "shots_on_target": {
     "home": 5.8,
@@ -26677,9 +26695,9 @@
    },
    "shots": {
     "home": 10.42,
-    "away": 19.76,
+    "away": 19.77,
     "line": 24.5,
-    "p_over": 0.8192
+    "p_over": 0.8191
    },
    "shots_on_target": {
     "home": 3.5,

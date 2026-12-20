@@ -85,6 +85,18 @@
  },
  {
   "position": 8,
+  "team": "Bologna",
+  "played": 16,
+  "won": 7,
+  "drawn": 4,
+  "lost": 5,
+  "goals_for": 22,
+  "goals_against": 18,
+  "goal_diff": 4,
+  "points": 25
+ },
+ {
+  "position": 9,
   "team": "Atalanta",
   "played": 15,
   "won": 6,
@@ -93,18 +105,6 @@
   "goals_for": 28,
   "goals_against": 27,
   "goal_diff": 1,
-  "points": 22
- },
- {
-  "position": 9,
-  "team": "Bologna",
-  "played": 15,
-  "won": 6,
-  "drawn": 4,
-  "lost": 5,
-  "goals_for": 19,
-  "goals_against": 17,
-  "goal_diff": 2,
   "points": 22
  },
  {
@@ -194,13 +194,13 @@
  {
   "position": 17,
   "team": "Fiorentina",
-  "played": 15,
+  "played": 16,
   "won": 3,
   "drawn": 3,
-  "lost": 9,
-  "goals_for": 20,
-  "goals_against": 31,
-  "goal_diff": -11,
+  "lost": 10,
+  "goals_for": 21,
+  "goals_against": 34,
+  "goal_diff": -13,
   "points": 12
  },
  {

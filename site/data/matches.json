@@ -8525,84 +8525,29 @@
   "dc_rho": 0.0267
  },
  {
-  "match_id": "2026-12-20_Atalanta_Napoli",
-  "matchday": 16,
-  "status": "upcoming",
-  "date": "2026-12-20",
-  "time": null,
-  "home_team": "Atalanta",
-  "away_team": "Napoli",
-  "home_goals": null,
-  "away_goals": null,
-  "result": null,
-  "p_home": 0.3802,
-  "p_draw": 0.2471,
-  "p_away": 0.3727,
-  "odds_source": "Market average",
-  "elo_home": 0.3908,
-  "elo_draw": 0.3074,
-  "elo_away": 0.3018,
-  "dc_home": 0.3767,
-  "dc_draw": 0.2626,
-  "dc_away": 0.3607,
-  "dc_xg_home": 1.2838,
-  "dc_xg_away": 1.25,
-  "dc_over_2_5": 0.4648,
-  "dc_btts": 0.5132,
-  "dc_score": "1-1",
-  "dc_top_scores": [
-   [
-    1,
-    1,
-    0.1247
-   ],
-   [
-    1,
-    0,
-    0.1045
-   ],
-   [
-    0,
-    1,
-    0.1019
-   ],
-   [
-    2,
-    1,
-    0.0817
-   ],
-   [
-    1,
-    2,
-    0.0796
-   ]
-  ],
-  "dc_rho": 0.0208
- },
- {
   "match_id": "2026-12-20_Fiorentina_Bologna",
   "matchday": 16,
-  "status": "upcoming",
+  "status": "played",
   "date": "2026-12-20",
-  "time": null,
+  "time": "12:30",
   "home_team": "Fiorentina",
   "away_team": "Bologna",
-  "home_goals": null,
-  "away_goals": null,
-  "result": null,
-  "p_home": 0.4219,
-  "p_draw": 0.2851,
-  "p_away": 0.2931,
-  "odds_source": "Market average",
+  "home_goals": 1,
+  "away_goals": 3,
+  "result": "A",
+  "p_home": null,
+  "p_draw": null,
+  "p_away": null,
+  "odds_source": null,
   "elo_home": 0.3211,
   "elo_draw": 0.3094,
   "elo_away": 0.3695,
-  "dc_home": 0.337,
+  "dc_home": 0.3369,
   "dc_draw": 0.2599,
   "dc_away": 0.4031,
   "dc_xg_home": 1.2126,
-  "dc_xg_away": 1.3531,
-  "dc_over_2_5": 0.4729,
+  "dc_xg_away": 1.3532,
+  "dc_over_2_5": 0.473,
   "dc_btts": 0.5184,
   "dc_score": "1-1",
   "dc_top_scores": [
@@ -8635,6 +8580,61 @@
   "dc_rho": 0.0208
  },
  {
+  "match_id": "2026-12-20_Atalanta_Napoli",
+  "matchday": 16,
+  "status": "upcoming",
+  "date": "2026-12-20",
+  "time": null,
+  "home_team": "Atalanta",
+  "away_team": "Napoli",
+  "home_goals": null,
+  "away_goals": null,
+  "result": null,
+  "p_home": 0.3802,
+  "p_draw": 0.2471,
+  "p_away": 0.3727,
+  "odds_source": "Market average",
+  "elo_home": 0.3908,
+  "elo_draw": 0.3074,
+  "elo_away": 0.3018,
+  "dc_home": 0.3754,
+  "dc_draw": 0.2628,
+  "dc_away": 0.3617,
+  "dc_xg_home": 1.2796,
+  "dc_xg_away": 1.2507,
+  "dc_over_2_5": 0.464,
+  "dc_btts": 0.5126,
+  "dc_score": "1-1",
+  "dc_top_scores": [
+   [
+    1,
+    1,
+    0.1248
+   ],
+   [
+    1,
+    0,
+    0.1045
+   ],
+   [
+    0,
+    1,
+    0.1022
+   ],
+   [
+    2,
+    1,
+    0.0815
+   ],
+   [
+    1,
+    2,
+    0.0797
+   ]
+  ],
+  "dc_rho": 0.0207
+ },
+ {
   "match_id": "2026-12-20_Genoa_Udinese",
   "matchday": 16,
   "status": "upcoming",
@@ -8652,19 +8652,19 @@
   "elo_home": 0.479,
   "elo_draw": 0.2893,
   "elo_away": 0.2317,
-  "dc_home": 0.4302,
-  "dc_draw": 0.2675,
-  "dc_away": 0.3022,
-  "dc_xg_home": 1.3376,
-  "dc_xg_away": 1.0725,
-  "dc_over_2_5": 0.4329,
-  "dc_btts": 0.4825,
+  "dc_home": 0.4287,
+  "dc_draw": 0.2679,
+  "dc_away": 0.3034,
+  "dc_xg_home": 1.333,
+  "dc_xg_away": 1.0735,
+  "dc_over_2_5": 0.432,
+  "dc_btts": 0.482,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1262
+    0.1263
    ],
    [
     1,
@@ -8674,20 +8674,20 @@
    [
     0,
     1,
-    0.099
+    0.0994
    ],
    [
     0,
     0,
-    0.0871
+    0.0875
    ],
    [
     2,
     1,
-    0.0862
+    0.086
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2026-12-20_Torino_Cagliari",
@@ -8707,42 +8707,42 @@
   "elo_home": 0.4894,
   "elo_draw": 0.2862,
   "elo_away": 0.2243,
-  "dc_home": 0.4501,
-  "dc_draw": 0.2677,
-  "dc_away": 0.2821,
-  "dc_xg_home": 1.361,
-  "dc_xg_away": 1.0144,
-  "dc_over_2_5": 0.4239,
-  "dc_btts": 0.4713,
+  "dc_home": 0.4489,
+  "dc_draw": 0.2681,
+  "dc_away": 0.283,
+  "dc_xg_home": 1.3569,
+  "dc_xg_away": 1.015,
+  "dc_over_2_5": 0.4229,
+  "dc_btts": 0.4708,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1292
+    0.1293
    ],
    [
     1,
     1,
-    0.1257
+    0.1258
    ],
    [
     0,
     1,
-    0.097
+    0.0974
    ],
    [
     0,
     0,
-    0.0903
+    0.0906
    ],
    [
     2,
     1,
-    0.0874
+    0.0872
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2026-12-20_Venezia_Monza",
@@ -8762,29 +8762,29 @@
   "elo_home": 0.3666,
   "elo_draw": 0.3095,
   "elo_away": 0.3239,
-  "dc_home": 0.3029,
-  "dc_draw": 0.2624,
-  "dc_away": 0.4347,
-  "dc_xg_home": 1.105,
-  "dc_xg_away": 1.382,
-  "dc_over_2_5": 0.4529,
-  "dc_btts": 0.4982,
+  "dc_home": 0.302,
+  "dc_draw": 0.2626,
+  "dc_away": 0.4355,
+  "dc_xg_home": 1.1017,
+  "dc_xg_away": 1.3819,
+  "dc_over_2_5": 0.452,
+  "dc_btts": 0.4974,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1243
+    0.1244
    ],
    [
     0,
     1,
-    0.1176
+    0.1179
    ],
    [
     1,
     0,
-    0.0945
+    0.0946
    ],
    [
     1,
@@ -8794,10 +8794,10 @@
    [
     0,
     0,
-    0.0805
+    0.0808
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Bologna_Juventus",
@@ -8814,27 +8814,27 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3315,
-  "elo_draw": 0.3099,
-  "elo_away": 0.3585,
-  "dc_home": 0.3103,
-  "dc_draw": 0.2719,
-  "dc_away": 0.4178,
-  "dc_xg_home": 1.0693,
-  "dc_xg_away": 1.2898,
-  "dc_over_2_5": 0.4196,
-  "dc_btts": 0.4732,
+  "elo_home": 0.344,
+  "elo_draw": 0.3102,
+  "elo_away": 0.3458,
+  "dc_home": 0.3187,
+  "dc_draw": 0.2707,
+  "dc_away": 0.4105,
+  "dc_xg_home": 1.0977,
+  "dc_xg_away": 1.2867,
+  "dc_over_2_5": 0.4262,
+  "dc_btts": 0.4796,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1276
+    0.1275
    ],
    [
     0,
     1,
-    0.1246
+    0.1213
    ],
    [
     1,
@@ -8844,15 +8844,15 @@
    [
     0,
     0,
-    0.0918
+    0.0894
    ],
    [
     1,
     2,
-    0.0841
+    0.0837
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Cagliari_Genoa",
@@ -8872,13 +8872,13 @@
   "elo_home": 0.3903,
   "elo_draw": 0.3075,
   "elo_away": 0.3022,
-  "dc_home": 0.3575,
-  "dc_draw": 0.2926,
-  "dc_away": 0.3498,
-  "dc_xg_home": 1.0651,
-  "dc_xg_away": 1.05,
-  "dc_over_2_5": 0.3545,
-  "dc_btts": 0.4232,
+  "dc_home": 0.3566,
+  "dc_draw": 0.2929,
+  "dc_away": 0.3505,
+  "dc_xg_home": 1.0625,
+  "dc_xg_away": 1.0505,
+  "dc_over_2_5": 0.3539,
+  "dc_btts": 0.4227,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -8889,25 +8889,25 @@
    [
     1,
     0,
-    0.1313
+    0.1312
    ],
    [
     0,
     1,
-    0.1295
+    0.1298
    ],
    [
     0,
     0,
-    0.1178
+    0.1181
    ],
    [
     2,
     1,
-    0.0718
+    0.0717
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Como_Lecce",
@@ -8927,34 +8927,34 @@
   "elo_home": 0.7613,
   "elo_draw": 0.1587,
   "elo_away": 0.08,
-  "dc_home": 0.7025,
-  "dc_draw": 0.1966,
-  "dc_away": 0.1009,
-  "dc_xg_home": 1.9264,
-  "dc_xg_away": 0.5613,
-  "dc_over_2_5": 0.453,
+  "dc_home": 0.7011,
+  "dc_draw": 0.1974,
+  "dc_away": 0.1015,
+  "dc_xg_home": 1.9203,
+  "dc_xg_away": 0.5621,
+  "dc_over_2_5": 0.4517,
   "dc_btts": 0.3651,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.162
+    0.1623
    ],
    [
     2,
     0,
-    0.1542
+    0.154
    ],
    [
     3,
     0,
-    0.099
+    0.0986
    ],
    [
     1,
     1,
-    0.088
+    0.0883
    ],
    [
     2,
@@ -8962,7 +8962,7 @@
     0.0866
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Fiorentina_Lazio",
@@ -8979,45 +8979,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.211,
-  "elo_draw": 0.28,
-  "elo_away": 0.509,
-  "dc_home": 0.2609,
-  "dc_draw": 0.2375,
-  "dc_away": 0.5015,
-  "dc_xg_home": 1.1345,
-  "dc_xg_away": 1.6718,
-  "dc_over_2_5": 0.532,
-  "dc_btts": 0.5485,
+  "elo_home": 0.2018,
+  "elo_draw": 0.2752,
+  "elo_away": 0.523,
+  "dc_home": 0.2522,
+  "dc_draw": 0.2338,
+  "dc_away": 0.514,
+  "dc_xg_home": 1.1282,
+  "dc_xg_away": 1.7178,
+  "dc_over_2_5": 0.5414,
+  "dc_btts": 0.5527,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1122
+    0.1102
    ],
    [
     0,
     1,
-    0.1034
+    0.1021
    ],
    [
     1,
     2,
-    0.0958
+    0.0967
    ],
    [
     0,
     2,
-    0.0844
+    0.0857
    ],
    [
     1,
     0,
-    0.0709
+    0.0679
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Inter_Sassuolo",
@@ -9037,42 +9037,42 @@
   "elo_home": 0.8242,
   "elo_draw": 0.1199,
   "elo_away": 0.0558,
-  "dc_home": 0.7929,
-  "dc_draw": 0.1178,
-  "dc_away": 0.0893,
-  "dc_xg_home": 3.2495,
-  "dc_xg_away": 1.0771,
-  "dc_over_2_5": 0.8059,
-  "dc_btts": 0.6329,
+  "dc_home": 0.7916,
+  "dc_draw": 0.1184,
+  "dc_away": 0.0899,
+  "dc_xg_home": 3.2384,
+  "dc_xg_away": 1.0772,
+  "dc_over_2_5": 0.8045,
+  "dc_btts": 0.6326,
   "dc_score": "3-1",
   "dc_top_scores": [
    [
     3,
     1,
-    0.0814
+    0.0815
    ],
    [
     3,
     0,
-    0.0756
+    0.0757
    ],
    [
     2,
     1,
-    0.0752
+    0.0755
    ],
    [
     2,
     0,
-    0.0698
+    0.0701
    ],
    [
     4,
     1,
-    0.0662
+    0.066
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Monza_Milan",
@@ -9092,42 +9092,42 @@
   "elo_home": 0.1848,
   "elo_draw": 0.265,
   "elo_away": 0.5502,
-  "dc_home": 0.1983,
-  "dc_draw": 0.2069,
-  "dc_away": 0.5948,
-  "dc_xg_home": 1.0824,
-  "dc_xg_away": 2.0307,
-  "dc_over_2_5": 0.6017,
-  "dc_btts": 0.5724,
+  "dc_home": 0.1972,
+  "dc_draw": 0.2067,
+  "dc_away": 0.5962,
+  "dc_xg_home": 1.0785,
+  "dc_xg_away": 2.0329,
+  "dc_over_2_5": 0.6013,
+  "dc_btts": 0.5715,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0992
+    0.0993
    ],
    [
     1,
     1,
-    0.0957
+    0.0956
    ],
    [
     0,
     1,
-    0.0923
+    0.0926
    ],
    [
     0,
     2,
-    0.0917
+    0.092
    ],
    [
     1,
     3,
-    0.0672
+    0.0673
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Parma_Napoli",
@@ -9147,42 +9147,42 @@
   "elo_home": 0.1821,
   "elo_draw": 0.2633,
   "elo_away": 0.5546,
-  "dc_home": 0.1809,
-  "dc_draw": 0.2685,
-  "dc_away": 0.5506,
-  "dc_xg_home": 0.6758,
-  "dc_xg_away": 1.4137,
-  "dc_over_2_5": 0.3475,
-  "dc_btts": 0.3693,
+  "dc_home": 0.1801,
+  "dc_draw": 0.2683,
+  "dc_away": 0.5515,
+  "dc_xg_home": 0.6737,
+  "dc_xg_away": 1.4149,
+  "dc_over_2_5": 0.3473,
+  "dc_btts": 0.3686,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1774
+    0.1777
    ],
    [
     0,
     2,
-    0.1237
+    0.124
    ],
    [
     0,
     0,
-    0.1213
+    0.1214
    ],
    [
     1,
     1,
-    0.1158
+    0.1156
    ],
    [
     1,
     0,
-    0.0861
+    0.0859
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Roma_Frosinone",
@@ -9202,13 +9202,13 @@
   "elo_home": 0.6798,
   "elo_draw": 0.2047,
   "elo_away": 0.1155,
-  "dc_home": 0.7021,
-  "dc_draw": 0.1475,
-  "dc_away": 0.1504,
-  "dc_xg_home": 3.0334,
-  "dc_xg_away": 1.4115,
-  "dc_over_2_5": 0.8201,
-  "dc_btts": 0.7187,
+  "dc_home": 0.7009,
+  "dc_draw": 0.148,
+  "dc_away": 0.1511,
+  "dc_xg_home": 3.0266,
+  "dc_xg_away": 1.4121,
+  "dc_over_2_5": 0.8194,
+  "dc_btts": 0.7186,
   "dc_score": "3-1",
   "dc_top_scores": [
    [
@@ -9219,12 +9219,12 @@
    [
     2,
     1,
-    0.0763
+    0.0764
    ],
    [
     4,
     1,
-    0.0585
+    0.0583
    ],
    [
     3,
@@ -9237,7 +9237,7 @@
     0.0544
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Torino_Venezia",
@@ -9257,42 +9257,42 @@
   "elo_home": 0.5313,
   "elo_draw": 0.2722,
   "elo_away": 0.1965,
-  "dc_home": 0.5436,
-  "dc_draw": 0.2552,
-  "dc_away": 0.2012,
-  "dc_xg_home": 1.5133,
-  "dc_xg_away": 0.8021,
-  "dc_over_2_5": 0.408,
-  "dc_btts": 0.4276,
+  "dc_home": 0.5422,
+  "dc_draw": 0.2558,
+  "dc_away": 0.2019,
+  "dc_xg_home": 1.5085,
+  "dc_xg_away": 0.8025,
+  "dc_over_2_5": 0.4069,
+  "dc_btts": 0.4272,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1519
+    0.1521
    ],
    [
     1,
     1,
-    0.1173
+    0.1176
    ],
    [
     2,
     0,
-    0.113
+    0.1128
    ],
    [
     0,
     0,
-    0.0962
+    0.0967
    ],
    [
     2,
     1,
-    0.0907
+    0.0905
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-03_Udinese_Atalanta",
@@ -9312,13 +9312,13 @@
   "elo_home": 0.2327,
   "elo_draw": 0.2897,
   "elo_away": 0.4776,
-  "dc_home": 0.2419,
+  "dc_home": 0.2409,
   "dc_draw": 0.2277,
-  "dc_away": 0.5305,
-  "dc_xg_home": 1.1312,
-  "dc_xg_away": 1.791,
-  "dc_over_2_5": 0.5591,
-  "dc_btts": 0.5621,
+  "dc_away": 0.5314,
+  "dc_xg_home": 1.1274,
+  "dc_xg_away": 1.7913,
+  "dc_over_2_5": 0.5584,
+  "dc_btts": 0.5611,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -9329,17 +9329,17 @@
    [
     0,
     1,
-    0.0987
+    0.099
    ],
    [
     1,
     2,
-    0.0976
+    0.0977
    ],
    [
     0,
     2,
-    0.0863
+    0.0866
    ],
    [
     1,
@@ -9347,7 +9347,7 @@
     0.0631
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Atalanta_Como",
@@ -9367,13 +9367,13 @@
   "elo_home": 0.3673,
   "elo_draw": 0.3095,
   "elo_away": 0.3232,
-  "dc_home": 0.3319,
-  "dc_draw": 0.2569,
-  "dc_away": 0.4112,
-  "dc_xg_home": 1.2209,
-  "dc_xg_away": 1.3908,
-  "dc_over_2_5": 0.4845,
-  "dc_btts": 0.527,
+  "dc_home": 0.3308,
+  "dc_draw": 0.257,
+  "dc_away": 0.4121,
+  "dc_xg_home": 1.2174,
+  "dc_xg_away": 1.3914,
+  "dc_over_2_5": 0.4838,
+  "dc_btts": 0.5263,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -9384,7 +9384,7 @@
    [
     0,
     1,
-    0.1047
+    0.105
    ],
    [
     1,
@@ -9394,15 +9394,15 @@
    [
     1,
     2,
-    0.0867
+    0.0868
    ],
    [
     2,
     1,
-    0.0761
+    0.0759
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Frosinone_Bologna",
@@ -9419,45 +9419,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3539,
-  "elo_draw": 0.31,
-  "elo_away": 0.3361,
-  "dc_home": 0.3943,
-  "dc_draw": 0.2112,
-  "dc_away": 0.3945,
-  "dc_xg_home": 1.8724,
-  "dc_xg_away": 1.8729,
-  "dc_over_2_5": 0.7222,
-  "dc_btts": 0.7145,
+  "elo_home": 0.3412,
+  "elo_draw": 0.3101,
+  "elo_away": 0.3486,
+  "dc_home": 0.3815,
+  "dc_draw": 0.2097,
+  "dc_away": 0.4088,
+  "dc_xg_home": 1.8616,
+  "dc_xg_away": 1.9306,
+  "dc_over_2_5": 0.7298,
+  "dc_btts": 0.7204,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.0811
+    0.0794
    ],
    [
     1,
     2,
-    0.0776
+    0.0782
    ],
    [
     2,
     1,
-    0.0776
+    0.0754
    ],
    [
     2,
     2,
-    0.0726
+    0.0728
    ],
    [
     1,
     3,
-    0.0484
+    0.0503
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Genoa_Monza",
@@ -9477,42 +9477,42 @@
   "elo_home": 0.4504,
   "elo_draw": 0.2968,
   "elo_away": 0.2528,
-  "dc_home": 0.4493,
-  "dc_draw": 0.2467,
-  "dc_away": 0.304,
-  "dc_xg_home": 1.5349,
-  "dc_xg_away": 1.2158,
-  "dc_over_2_5": 0.5187,
-  "dc_btts": 0.5495,
+  "dc_home": 0.4478,
+  "dc_draw": 0.2471,
+  "dc_away": 0.3051,
+  "dc_xg_home": 1.53,
+  "dc_xg_away": 1.2166,
+  "dc_over_2_5": 0.5177,
+  "dc_btts": 0.5489,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1167
+    0.1169
    ],
    [
     1,
     0,
-    0.1005
+    0.1006
    ],
    [
     2,
     1,
-    0.0915
+    0.0913
    ],
    [
     0,
     1,
-    0.0801
+    0.0805
    ],
    [
     2,
     0,
-    0.0753
+    0.0751
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Juventus_Torino",
@@ -9532,29 +9532,29 @@
   "elo_home": 0.6648,
   "elo_draw": 0.2126,
   "elo_away": 0.1226,
-  "dc_home": 0.6048,
-  "dc_draw": 0.2198,
-  "dc_away": 0.1753,
-  "dc_xg_home": 1.8375,
-  "dc_xg_away": 0.8678,
-  "dc_over_2_5": 0.5077,
-  "dc_btts": 0.4856,
+  "dc_home": 0.6032,
+  "dc_draw": 0.2205,
+  "dc_away": 0.1763,
+  "dc_xg_home": 1.8316,
+  "dc_xg_away": 0.8688,
+  "dc_over_2_5": 0.5065,
+  "dc_btts": 0.4854,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1251
+    0.1253
    ],
    [
     2,
     0,
-    0.1129
+    0.1127
    ],
    [
     1,
     1,
-    0.1044
+    0.1047
    ],
    [
     2,
@@ -9564,10 +9564,10 @@
    [
     3,
     0,
-    0.0691
+    0.0688
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Lazio_Inter",
@@ -9587,42 +9587,42 @@
   "elo_home": 0.2989,
   "elo_draw": 0.307,
   "elo_away": 0.3941,
-  "dc_home": 0.3259,
-  "dc_draw": 0.218,
-  "dc_away": 0.4561,
-  "dc_xg_home": 1.5664,
-  "dc_xg_away": 1.8829,
-  "dc_over_2_5": 0.6697,
-  "dc_btts": 0.6689,
+  "dc_home": 0.3248,
+  "dc_draw": 0.2181,
+  "dc_away": 0.4571,
+  "dc_xg_home": 1.562,
+  "dc_xg_away": 1.8835,
+  "dc_over_2_5": 0.669,
+  "dc_btts": 0.6682,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.0917
+    0.0919
    ],
    [
     1,
     2,
-    0.0882
+    0.0884
    ],
    [
     2,
     1,
-    0.0734
+    0.0733
    ],
    [
     2,
     2,
-    0.0691
+    0.069
    ],
    [
     0,
     1,
-    0.0618
+    0.062
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Lecce_Parma",
@@ -9642,13 +9642,13 @@
   "elo_home": 0.412,
   "elo_draw": 0.3045,
   "elo_away": 0.2835,
-  "dc_home": 0.3574,
-  "dc_draw": 0.3118,
-  "dc_away": 0.3308,
-  "dc_xg_home": 0.9783,
-  "dc_xg_away": 0.9285,
-  "dc_over_2_5": 0.2981,
-  "dc_btts": 0.3747,
+  "dc_home": 0.3566,
+  "dc_draw": 0.312,
+  "dc_away": 0.3314,
+  "dc_xg_home": 0.976,
+  "dc_xg_away": 0.9289,
+  "dc_over_2_5": 0.2976,
+  "dc_btts": 0.3743,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
@@ -9659,12 +9659,12 @@
    [
     0,
     0,
-    0.1457
+    0.146
    ],
    [
     0,
     1,
-    0.1407
+    0.141
    ],
    [
     1,
@@ -9674,10 +9674,10 @@
    [
     2,
     0,
-    0.0711
+    0.0709
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Milan_Fiorentina",
@@ -9694,45 +9694,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.692,
-  "elo_draw": 0.1982,
-  "elo_away": 0.1098,
-  "dc_home": 0.593,
-  "dc_draw": 0.2171,
-  "dc_away": 0.1898,
-  "dc_xg_home": 1.8864,
-  "dc_xg_away": 0.9596,
-  "dc_over_2_5": 0.5414,
-  "dc_btts": 0.5212,
+  "elo_home": 0.7038,
+  "elo_draw": 0.1917,
+  "elo_away": 0.1045,
+  "dc_home": 0.6033,
+  "dc_draw": 0.2128,
+  "dc_away": 0.1838,
+  "dc_xg_home": 1.9315,
+  "dc_xg_away": 0.9577,
+  "dc_over_2_5": 0.5515,
+  "dc_btts": 0.5248,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1117
+    0.1096
    ],
    [
     2,
     0,
-    0.1033
+    0.1038
    ],
    [
     1,
     1,
-    0.1029
+    0.1008
    ],
    [
     2,
     1,
-    0.0992
+    0.0994
    ],
    [
     3,
     0,
-    0.065
+    0.0668
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Napoli_Cagliari",
@@ -9752,42 +9752,42 @@
   "elo_home": 0.6979,
   "elo_draw": 0.1949,
   "elo_away": 0.1071,
-  "dc_home": 0.5928,
-  "dc_draw": 0.2467,
-  "dc_away": 0.1605,
-  "dc_xg_home": 1.5719,
-  "dc_xg_away": 0.673,
-  "dc_over_2_5": 0.3893,
-  "dc_btts": 0.3858,
+  "dc_home": 0.5915,
+  "dc_draw": 0.2474,
+  "dc_away": 0.1611,
+  "dc_xg_home": 1.5672,
+  "dc_xg_away": 0.6733,
+  "dc_over_2_5": 0.3881,
+  "dc_btts": 0.3854,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1689
+    0.1691
    ],
    [
     2,
     0,
-    0.1309
+    0.1307
    ],
    [
     1,
     1,
-    0.1097
+    0.11
    ],
    [
     0,
     0,
-    0.1036
+    0.1041
    ],
    [
     2,
     1,
-    0.0881
+    0.088
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Sassuolo_Udinese",
@@ -9807,42 +9807,42 @@
   "elo_home": 0.4553,
   "elo_draw": 0.2956,
   "elo_away": 0.249,
-  "dc_home": 0.4412,
-  "dc_draw": 0.2399,
-  "dc_away": 0.319,
-  "dc_xg_home": 1.5934,
-  "dc_xg_away": 1.3185,
-  "dc_over_2_5": 0.5568,
-  "dc_btts": 0.5812,
+  "dc_home": 0.4397,
+  "dc_draw": 0.2402,
+  "dc_away": 0.3201,
+  "dc_xg_home": 1.5876,
+  "dc_xg_away": 1.3188,
+  "dc_over_2_5": 0.5555,
+  "dc_btts": 0.5804,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1119
+    0.1121
    ],
    [
     2,
     1,
-    0.091
+    0.0909
    ],
    [
     1,
     0,
-    0.089
+    0.0892
    ],
    [
     1,
     2,
-    0.0753
+    0.0755
    ],
    [
     0,
     1,
-    0.0741
+    0.0745
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-06_Venezia_Roma",
@@ -9862,42 +9862,42 @@
   "elo_home": 0.1352,
   "elo_draw": 0.2254,
   "elo_away": 0.6394,
-  "dc_home": 0.1046,
-  "dc_draw": 0.187,
-  "dc_away": 0.7084,
-  "dc_xg_home": 0.6271,
-  "dc_xg_away": 2.0438,
-  "dc_over_2_5": 0.4992,
-  "dc_btts": 0.4037,
+  "dc_home": 0.1042,
+  "dc_draw": 0.1868,
+  "dc_away": 0.709,
+  "dc_xg_home": 0.6251,
+  "dc_xg_away": 2.0443,
+  "dc_over_2_5": 0.4988,
+  "dc_btts": 0.4028,
   "dc_score": "0-2",
   "dc_top_scores": [
    [
     0,
     2,
-    0.1445
+    0.1448
    ],
    [
     0,
     1,
-    0.1433
+    0.1435
    ],
    [
     0,
     3,
-    0.0985
+    0.0987
    ],
    [
     1,
     2,
-    0.0906
+    0.0905
    ],
    [
     1,
     1,
-    0.0868
+    0.0867
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Bologna_Genoa",
@@ -9914,45 +9914,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5728,
-  "elo_draw": 0.2559,
-  "elo_away": 0.1714,
-  "dc_home": 0.5017,
-  "dc_draw": 0.2629,
-  "dc_away": 0.2354,
-  "dc_xg_home": 1.4401,
-  "dc_xg_away": 0.8907,
-  "dc_over_2_5": 0.4121,
-  "dc_btts": 0.4473,
+  "elo_home": 0.5864,
+  "elo_draw": 0.25,
+  "elo_away": 0.1636,
+  "dc_home": 0.5124,
+  "dc_draw": 0.2587,
+  "dc_away": 0.2289,
+  "dc_xg_home": 1.4785,
+  "dc_xg_away": 0.8886,
+  "dc_over_2_5": 0.4217,
+  "dc_btts": 0.452,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1426
+    0.1412
    ],
    [
     1,
     1,
-    0.1221
+    0.1206
    ],
    [
     2,
     0,
-    0.1008
+    0.1025
    ],
    [
     0,
     0,
-    0.0946
+    0.0912
    ],
    [
     2,
     1,
-    0.0898
+    0.0911
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Cagliari_Sassuolo",
@@ -9972,42 +9972,42 @@
   "elo_home": 0.4132,
   "elo_draw": 0.3043,
   "elo_away": 0.2825,
-  "dc_home": 0.3834,
-  "dc_draw": 0.2609,
-  "dc_away": 0.3557,
-  "dc_xg_home": 1.3094,
-  "dc_xg_away": 1.2508,
-  "dc_over_2_5": 0.4715,
-  "dc_btts": 0.5184,
+  "dc_home": 0.3822,
+  "dc_draw": 0.2612,
+  "dc_away": 0.3566,
+  "dc_xg_home": 1.3052,
+  "dc_xg_away": 1.2511,
+  "dc_over_2_5": 0.4706,
+  "dc_btts": 0.5177,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1239
+    0.1241
    ],
    [
     1,
     0,
-    0.1038
+    0.1039
    ],
    [
     0,
     1,
-    0.0993
+    0.0997
    ],
    [
     2,
     1,
-    0.0829
+    0.0827
    ],
    [
     1,
     2,
-    0.0792
+    0.0793
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Como_Lazio",
@@ -10027,42 +10027,42 @@
   "elo_home": 0.408,
   "elo_draw": 0.3051,
   "elo_away": 0.2869,
-  "dc_home": 0.4446,
-  "dc_draw": 0.2633,
-  "dc_away": 0.2922,
-  "dc_xg_home": 1.3879,
-  "dc_xg_away": 1.0691,
-  "dc_over_2_5": 0.4451,
-  "dc_btts": 0.4901,
+  "dc_home": 0.4431,
+  "dc_draw": 0.2636,
+  "dc_away": 0.2933,
+  "dc_xg_home": 1.3836,
+  "dc_xg_away": 1.0705,
+  "dc_over_2_5": 0.4444,
+  "dc_btts": 0.4898,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1245
+    0.1247
    ],
    [
     1,
     0,
-    0.1216
+    0.1215
    ],
    [
     0,
     1,
-    0.0943
+    0.0946
    ],
    [
     2,
     1,
-    0.0882
+    0.0881
    ],
    [
     0,
     0,
-    0.083
+    0.0833
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Fiorentina_Lecce",
@@ -10079,32 +10079,32 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5531,
-  "elo_draw": 0.2639,
-  "elo_away": 0.183,
-  "dc_home": 0.5399,
-  "dc_draw": 0.2481,
-  "dc_away": 0.212,
-  "dc_xg_home": 1.5747,
-  "dc_xg_away": 0.8777,
-  "dc_over_2_5": 0.4439,
-  "dc_btts": 0.4608,
+  "elo_home": 0.5392,
+  "elo_draw": 0.2692,
+  "elo_away": 0.1915,
+  "dc_home": 0.5315,
+  "dc_draw": 0.2491,
+  "dc_away": 0.2194,
+  "dc_xg_home": 1.5658,
+  "dc_xg_away": 0.9019,
+  "dc_over_2_5": 0.4479,
+  "dc_btts": 0.4676,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.138
+    0.1352
    ],
    [
     1,
     1,
-    0.1165
+    0.1172
    ],
    [
     2,
     0,
-    0.1067
+    0.1039
    ],
    [
     2,
@@ -10114,10 +10114,10 @@
    [
     0,
     0,
-    0.0836
+    0.0823
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Inter_Juventus",
@@ -10137,42 +10137,42 @@
   "elo_home": 0.612,
   "elo_draw": 0.2385,
   "elo_away": 0.1495,
-  "dc_home": 0.5285,
-  "dc_draw": 0.215,
-  "dc_away": 0.2565,
-  "dc_xg_home": 1.9627,
-  "dc_xg_away": 1.3094,
-  "dc_over_2_5": 0.6349,
-  "dc_btts": 0.6254,
-  "dc_score": "2-1",
+  "dc_home": 0.5272,
+  "dc_draw": 0.2154,
+  "dc_away": 0.2573,
+  "dc_xg_home": 1.9573,
+  "dc_xg_away": 1.3096,
+  "dc_over_2_5": 0.6339,
+  "dc_btts": 0.6249,
+  "dc_score": "1-1",
   "dc_top_scores": [
    [
-    2,
+    1,
     1,
     0.0957
    ],
    [
+    2,
     1,
-    1,
-    0.0954
+    0.0956
    ],
    [
     1,
     0,
-    0.0765
+    0.0766
    ],
    [
     2,
     0,
-    0.0731
+    0.073
    ],
    [
     1,
     2,
-    0.0638
+    0.064
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Monza_Frosinone",
@@ -10192,13 +10192,13 @@
   "elo_home": 0.3646,
   "elo_draw": 0.3096,
   "elo_away": 0.3258,
-  "dc_home": 0.3274,
+  "dc_home": 0.3262,
   "dc_draw": 0.1875,
-  "dc_away": 0.4851,
-  "dc_xg_home": 2.0512,
-  "dc_xg_away": 2.4874,
-  "dc_over_2_5": 0.8307,
-  "dc_btts": 0.7978,
+  "dc_away": 0.4863,
+  "dc_xg_home": 2.046,
+  "dc_xg_away": 2.4888,
+  "dc_over_2_5": 0.8303,
+  "dc_btts": 0.7973,
   "dc_score": "2-2",
   "dc_top_scores": [
    [
@@ -10209,7 +10209,7 @@
    [
     1,
     2,
-    0.0678
+    0.068
    ],
    [
     2,
@@ -10219,7 +10219,7 @@
    [
     1,
     3,
-    0.0562
+    0.0564
    ],
    [
     2,
@@ -10227,7 +10227,7 @@
     0.0559
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Parma_Venezia",
@@ -10247,42 +10247,42 @@
   "elo_home": 0.4425,
   "elo_draw": 0.2986,
   "elo_away": 0.2589,
-  "dc_home": 0.4222,
-  "dc_draw": 0.3138,
-  "dc_away": 0.264,
-  "dc_xg_home": 1.0676,
-  "dc_xg_away": 0.7743,
-  "dc_over_2_5": 0.2806,
-  "dc_btts": 0.3509,
+  "dc_home": 0.4209,
+  "dc_draw": 0.3143,
+  "dc_away": 0.2649,
+  "dc_xg_home": 1.0641,
+  "dc_xg_away": 0.775,
+  "dc_over_2_5": 0.2799,
+  "dc_btts": 0.3505,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.172
+    0.1719
    ],
    [
     0,
     0,
-    0.1558
+    0.1563
    ],
    [
     1,
     1,
-    0.1283
+    0.1284
    ],
    [
     0,
     1,
-    0.1255
+    0.1259
    ],
    [
     2,
     0,
-    0.0903
+    0.09
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Roma_Milan",
@@ -10302,19 +10302,19 @@
   "elo_home": 0.4562,
   "elo_draw": 0.2954,
   "elo_away": 0.2484,
-  "dc_home": 0.48,
-  "dc_draw": 0.2431,
-  "dc_away": 0.2769,
-  "dc_xg_home": 1.6006,
-  "dc_xg_away": 1.1523,
-  "dc_over_2_5": 0.5193,
-  "dc_btts": 0.5436,
+  "dc_home": 0.4785,
+  "dc_draw": 0.2435,
+  "dc_away": 0.278,
+  "dc_xg_home": 1.5954,
+  "dc_xg_away": 1.1535,
+  "dc_over_2_5": 0.5183,
+  "dc_btts": 0.5432,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1151
+    0.1153
    ],
    [
     1,
@@ -10324,20 +10324,20 @@
    [
     2,
     1,
-    0.0941
+    0.094
    ],
    [
     2,
     0,
-    0.0817
+    0.0815
    ],
    [
     0,
     1,
-    0.0759
+    0.0763
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Torino_Atalanta",
@@ -10357,42 +10357,42 @@
   "elo_home": 0.2754,
   "elo_draw": 0.3028,
   "elo_away": 0.4218,
-  "dc_home": 0.2801,
+  "dc_home": 0.2791,
   "dc_draw": 0.2343,
-  "dc_away": 0.4856,
-  "dc_xg_home": 1.2327,
-  "dc_xg_away": 1.699,
-  "dc_over_2_5": 0.5613,
-  "dc_btts": 0.5766,
+  "dc_away": 0.4866,
+  "dc_xg_home": 1.2289,
+  "dc_xg_away": 1.6998,
+  "dc_over_2_5": 0.5606,
+  "dc_btts": 0.5758,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1093
+    0.1094
    ],
    [
     1,
     2,
-    0.0948
+    0.0949
    ],
    [
     0,
     1,
-    0.0929
+    0.0932
    ],
    [
     0,
     2,
-    0.0769
+    0.0772
    ],
    [
     2,
     1,
-    0.0688
+    0.0686
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-10_Udinese_Napoli",
@@ -10412,19 +10412,19 @@
   "elo_home": 0.2024,
   "elo_draw": 0.2755,
   "elo_away": 0.5221,
-  "dc_home": 0.2168,
-  "dc_draw": 0.2516,
-  "dc_away": 0.5316,
-  "dc_xg_home": 0.8791,
-  "dc_xg_away": 1.5435,
-  "dc_over_2_5": 0.4362,
-  "dc_btts": 0.4574,
+  "dc_home": 0.216,
+  "dc_draw": 0.2515,
+  "dc_away": 0.5325,
+  "dc_xg_home": 0.8762,
+  "dc_xg_away": 1.5441,
+  "dc_over_2_5": 0.4356,
+  "dc_btts": 0.4565,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1394
+    0.1398
    ],
    [
     1,
@@ -10434,7 +10434,7 @@
    [
     0,
     2,
-    0.1057
+    0.106
    ],
    [
     1,
@@ -10444,10 +10444,10 @@
    [
     0,
     0,
-    0.0862
+    0.0864
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Atalanta_Roma",
@@ -10467,42 +10467,42 @@
   "elo_home": 0.3181,
   "elo_draw": 0.3091,
   "elo_away": 0.3728,
-  "dc_home": 0.3087,
-  "dc_draw": 0.235,
-  "dc_away": 0.4563,
-  "dc_xg_home": 1.3283,
-  "dc_xg_away": 1.6649,
-  "dc_over_2_5": 0.5753,
-  "dc_btts": 0.5937,
+  "dc_home": 0.3076,
+  "dc_draw": 0.2351,
+  "dc_away": 0.4573,
+  "dc_xg_home": 1.3239,
+  "dc_xg_away": 1.6654,
+  "dc_over_2_5": 0.5744,
+  "dc_btts": 0.5928,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1085
+    0.1087
    ],
    [
     1,
     2,
-    0.0923
+    0.0924
    ],
    [
     0,
     1,
-    0.0858
+    0.0861
    ],
    [
     2,
     1,
-    0.0736
+    0.0734
    ],
    [
     0,
     2,
-    0.0695
+    0.0698
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Cagliari_Como",
@@ -10522,42 +10522,42 @@
   "elo_home": 0.1871,
   "elo_draw": 0.2665,
   "elo_away": 0.5464,
-  "dc_home": 0.1792,
-  "dc_draw": 0.2522,
-  "dc_away": 0.5685,
-  "dc_xg_home": 0.729,
-  "dc_xg_away": 1.5355,
-  "dc_over_2_5": 0.3945,
-  "dc_btts": 0.4037,
+  "dc_home": 0.1786,
+  "dc_draw": 0.2521,
+  "dc_away": 0.5693,
+  "dc_xg_home": 0.7269,
+  "dc_xg_away": 1.5363,
+  "dc_over_2_5": 0.3942,
+  "dc_btts": 0.403,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1619
+    0.1622
    ],
    [
     0,
     2,
-    0.1225
+    0.1228
    ],
    [
     1,
     1,
-    0.1139
+    0.1138
    ],
    [
     0,
     0,
-    0.1015
+    0.1016
    ],
    [
     1,
     2,
-    0.0893
+    0.0892
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Juventus_Genoa",
@@ -10577,42 +10577,42 @@
   "elo_home": 0.6745,
   "elo_draw": 0.2075,
   "elo_away": 0.118,
-  "dc_home": 0.5987,
-  "dc_draw": 0.2332,
-  "dc_away": 0.1681,
-  "dc_xg_home": 1.694,
-  "dc_xg_away": 0.7626,
-  "dc_over_2_5": 0.445,
-  "dc_btts": 0.4332,
+  "dc_home": 0.5975,
+  "dc_draw": 0.2338,
+  "dc_away": 0.1688,
+  "dc_xg_home": 1.6895,
+  "dc_xg_away": 0.7633,
+  "dc_over_2_5": 0.444,
+  "dc_btts": 0.433,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1475
+    0.1477
    ],
    [
     2,
     0,
-    0.123
+    0.1228
    ],
    [
     1,
     1,
-    0.1084
+    0.1087
    ],
    [
     2,
     1,
-    0.0938
+    0.0937
    ],
    [
     0,
     0,
-    0.0834
+    0.0837
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Lazio_Bologna",
@@ -10629,45 +10629,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5755,
-  "elo_draw": 0.2547,
-  "elo_away": 0.1698,
-  "dc_home": 0.4953,
-  "dc_draw": 0.2502,
-  "dc_away": 0.2545,
-  "dc_xg_home": 1.543,
-  "dc_xg_away": 1.0258,
-  "dc_over_2_5": 0.4737,
-  "dc_btts": 0.5019,
-  "dc_score": "1-0",
+  "elo_home": 0.5618,
+  "elo_draw": 0.2604,
+  "elo_away": 0.1778,
+  "dc_home": 0.4859,
+  "dc_draw": 0.2505,
+  "dc_away": 0.2636,
+  "dc_xg_home": 1.5347,
+  "dc_xg_away": 1.0563,
+  "dc_over_2_5": 0.4793,
+  "dc_btts": 0.5092,
+  "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
-    0,
-    0.1208
+    1,
+    0.119
    ],
    [
     1,
-    1,
-    0.1188
+    0,
+    0.1175
    ],
    [
     2,
     1,
-    0.0936
+    0.0932
    ],
    [
     2,
     0,
-    0.0912
+    0.0883
    ],
    [
     0,
     1,
-    0.0811
+    0.0817
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Lecce_Udinese",
@@ -10687,34 +10687,34 @@
   "elo_home": 0.3807,
   "elo_draw": 0.3085,
   "elo_away": 0.3108,
-  "dc_home": 0.3259,
-  "dc_draw": 0.2791,
-  "dc_away": 0.3951,
-  "dc_xg_home": 1.0682,
-  "dc_xg_away": 1.2078,
-  "dc_over_2_5": 0.3976,
-  "dc_btts": 0.4574,
+  "dc_home": 0.3249,
+  "dc_draw": 0.2792,
+  "dc_away": 0.3958,
+  "dc_xg_home": 1.0652,
+  "dc_xg_away": 1.2081,
+  "dc_over_2_5": 0.3969,
+  "dc_btts": 0.4568,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1297
+    0.1298
    ],
    [
     0,
     1,
-    0.1268
+    0.1271
    ],
    [
     1,
     0,
-    0.1125
+    0.1124
    ],
    [
     0,
     0,
-    0.0999
+    0.1002
    ],
    [
     1,
@@ -10722,7 +10722,7 @@
     0.08
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Milan_Torino",
@@ -10742,19 +10742,19 @@
   "elo_home": 0.6989,
   "elo_draw": 0.1944,
   "elo_away": 0.1067,
-  "dc_home": 0.6099,
-  "dc_draw": 0.2135,
-  "dc_away": 0.1766,
-  "dc_xg_home": 1.9121,
-  "dc_xg_away": 0.9136,
-  "dc_over_2_5": 0.5366,
-  "dc_btts": 0.5083,
+  "dc_home": 0.6087,
+  "dc_draw": 0.214,
+  "dc_away": 0.1772,
+  "dc_xg_home": 1.9073,
+  "dc_xg_away": 0.9141,
+  "dc_over_2_5": 0.5356,
+  "dc_btts": 0.508,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1155
+    0.1157
    ],
    [
     2,
@@ -10764,7 +10764,7 @@
    [
     1,
     1,
-    0.1014
+    0.1016
    ],
    [
     2,
@@ -10774,10 +10774,10 @@
    [
     3,
     0,
-    0.0691
+    0.0688
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Napoli_Fiorentina",
@@ -10794,45 +10794,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6413,
-  "elo_draw": 0.2244,
-  "elo_away": 0.1342,
-  "dc_home": 0.556,
-  "dc_draw": 0.2404,
-  "dc_away": 0.2036,
-  "dc_xg_home": 1.6454,
-  "dc_xg_away": 0.8835,
-  "dc_over_2_5": 0.4636,
-  "dc_btts": 0.4711,
+  "elo_home": 0.6541,
+  "elo_draw": 0.2181,
+  "elo_away": 0.1279,
+  "dc_home": 0.5657,
+  "dc_draw": 0.2363,
+  "dc_away": 0.1979,
+  "dc_xg_home": 1.6839,
+  "dc_xg_away": 0.8817,
+  "dc_over_2_5": 0.4729,
+  "dc_btts": 0.4748,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1336
+    0.1318
    ],
    [
     1,
     1,
-    0.1135
+    0.1118
    ],
    [
     2,
     0,
-    0.108
+    0.109
    ],
    [
     2,
     1,
-    0.0954
+    0.0961
    ],
    [
     0,
     0,
-    0.0773
+    0.0745
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Parma_Inter",
@@ -10852,42 +10852,42 @@
   "elo_home": 0.0915,
   "elo_draw": 0.175,
   "elo_away": 0.7334,
-  "dc_home": 0.1098,
-  "dc_draw": 0.1614,
-  "dc_away": 0.7289,
-  "dc_xg_home": 0.8268,
-  "dc_xg_away": 2.4305,
-  "dc_over_2_5": 0.6319,
-  "dc_btts": 0.5115,
+  "dc_home": 0.1092,
+  "dc_draw": 0.1611,
+  "dc_away": 0.7297,
+  "dc_xg_home": 0.824,
+  "dc_xg_away": 2.4317,
+  "dc_over_2_5": 0.6316,
+  "dc_btts": 0.5104,
   "dc_score": "0-2",
   "dc_top_scores": [
    [
     0,
     2,
-    0.1137
+    0.114
    ],
    [
     0,
     1,
-    0.0952
+    0.0953
    ],
    [
     1,
     2,
-    0.094
+    0.0939
    ],
    [
     0,
     3,
-    0.0921
+    0.0924
    ],
    [
     1,
     3,
-    0.0762
+    0.0761
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Sassuolo_Monza",
@@ -10907,34 +10907,34 @@
   "elo_home": 0.4269,
   "elo_draw": 0.3019,
   "elo_away": 0.2712,
-  "dc_home": 0.4588,
-  "dc_draw": 0.2221,
-  "dc_away": 0.3191,
-  "dc_xg_home": 1.8284,
-  "dc_xg_away": 1.4946,
-  "dc_over_2_5": 0.6452,
-  "dc_btts": 0.649,
+  "dc_home": 0.4574,
+  "dc_draw": 0.2224,
+  "dc_away": 0.3202,
+  "dc_xg_home": 1.8223,
+  "dc_xg_away": 1.4945,
+  "dc_over_2_5": 0.6439,
+  "dc_btts": 0.6482,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.0964
+    0.0967
    ],
    [
     2,
     1,
-    0.0901
+    0.09
    ],
    [
     1,
     2,
-    0.0736
+    0.0738
    ],
    [
     1,
     0,
-    0.068
+    0.0681
    ],
    [
     2,
@@ -10942,7 +10942,7 @@
     0.0673
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-17_Venezia_Frosinone",
@@ -10962,19 +10962,19 @@
   "elo_home": 0.3022,
   "elo_draw": 0.3075,
   "elo_away": 0.3903,
-  "dc_home": 0.2167,
-  "dc_draw": 0.2006,
-  "dc_away": 0.5828,
-  "dc_xg_home": 1.2475,
-  "dc_xg_away": 2.1549,
-  "dc_over_2_5": 0.6607,
-  "dc_btts": 0.6283,
+  "dc_home": 0.216,
+  "dc_draw": 0.2005,
+  "dc_away": 0.5835,
+  "dc_xg_home": 1.245,
+  "dc_xg_away": 2.1559,
+  "dc_over_2_5": 0.6604,
+  "dc_btts": 0.6277,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0964
+    0.0965
    ],
    [
     1,
@@ -10984,12 +10984,12 @@
    [
     0,
     2,
-    0.0773
+    0.0775
    ],
    [
     0,
     1,
-    0.0736
+    0.0737
    ],
    [
     1,
@@ -10997,7 +10997,7 @@
     0.0693
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Bologna_Atalanta",
@@ -11014,45 +11014,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3889,
-  "elo_draw": 0.3077,
-  "elo_away": 0.3035,
-  "dc_home": 0.3675,
-  "dc_draw": 0.2535,
-  "dc_away": 0.379,
-  "dc_xg_home": 1.3335,
-  "dc_xg_away": 1.3583,
-  "dc_over_2_5": 0.5044,
-  "dc_btts": 0.5446,
+  "elo_home": 0.4022,
+  "elo_draw": 0.306,
+  "elo_away": 0.2918,
+  "dc_home": 0.3771,
+  "dc_draw": 0.2519,
+  "dc_away": 0.3711,
+  "dc_xg_home": 1.3682,
+  "dc_xg_away": 1.3551,
+  "dc_over_2_5": 0.5121,
+  "dc_btts": 0.5507,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1202
-   ],
-   [
-    0,
-    1,
-    0.0946
+    0.1192
    ],
    [
     1,
     0,
-    0.0929
+    0.0924
+   ],
+   [
+    0,
+    1,
+    0.0915
+   ],
+   [
+    2,
+    1,
+    0.0833
    ],
    [
     1,
     2,
-    0.0834
-   ],
-   [
-    2,
-    1,
-    0.0818
+    0.0825
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Como_Napoli",
@@ -11072,13 +11072,13 @@
   "elo_home": 0.4585,
   "elo_draw": 0.2948,
   "elo_away": 0.2466,
-  "dc_home": 0.4352,
-  "dc_draw": 0.2848,
-  "dc_away": 0.2799,
-  "dc_xg_home": 1.231,
-  "dc_xg_away": 0.9238,
-  "dc_over_2_5": 0.3652,
-  "dc_btts": 0.4242,
+  "dc_home": 0.4339,
+  "dc_draw": 0.2852,
+  "dc_away": 0.2809,
+  "dc_xg_home": 1.2272,
+  "dc_xg_away": 0.9247,
+  "dc_over_2_5": 0.3643,
+  "dc_btts": 0.4238,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
@@ -11089,25 +11089,25 @@
    [
     1,
     1,
-    0.1291
+    0.1292
    ],
    [
     0,
     0,
-    0.1132
+    0.1135
    ],
    [
     0,
     1,
-    0.1098
+    0.1102
    ],
    [
     2,
     0,
-    0.0878
+    0.0875
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Fiorentina_Sassuolo",
@@ -11124,45 +11124,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.4764,
-  "elo_draw": 0.2901,
-  "elo_away": 0.2335,
-  "dc_home": 0.4732,
+  "elo_home": 0.4625,
+  "elo_draw": 0.2938,
+  "elo_away": 0.2437,
+  "dc_home": 0.4633,
   "dc_draw": 0.2318,
-  "dc_away": 0.295,
-  "dc_xg_home": 1.719,
-  "dc_xg_away": 1.3093,
-  "dc_over_2_5": 0.5831,
-  "dc_btts": 0.5969,
+  "dc_away": 0.3049,
+  "dc_xg_home": 1.7093,
+  "dc_xg_away": 1.3443,
+  "dc_over_2_5": 0.5887,
+  "dc_btts": 0.6032,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1067
+    0.1062
    ],
    [
     2,
     1,
-    0.0936
+    0.0927
    ],
    [
     1,
     0,
-    0.0855
-   ],
-   [
-    2,
-    0,
-    0.0715
+    0.0829
    ],
    [
     1,
     2,
-    0.0713
+    0.0729
+   ],
+   [
+    2,
+    0,
+    0.0689
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Frosinone_Milan",
@@ -11182,42 +11182,42 @@
   "elo_home": 0.2324,
   "elo_draw": 0.2896,
   "elo_away": 0.478,
-  "dc_home": 0.2862,
-  "dc_draw": 0.1965,
-  "dc_away": 0.5173,
-  "dc_xg_home": 1.6876,
-  "dc_xg_away": 2.2925,
-  "dc_over_2_5": 0.759,
-  "dc_btts": 0.7312,
+  "dc_home": 0.2845,
+  "dc_draw": 0.1962,
+  "dc_away": 0.5193,
+  "dc_xg_home": 1.6825,
+  "dc_xg_away": 2.2974,
+  "dc_over_2_5": 0.7589,
+  "dc_btts": 0.7308,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0829
+    0.083
    ],
    [
     1,
     1,
-    0.0708
+    0.0707
    ],
    [
     2,
     2,
-    0.0699
+    0.0698
    ],
    [
     1,
     3,
-    0.0633
+    0.0635
    ],
    [
     2,
     1,
-    0.061
+    0.0608
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Genoa_Parma",
@@ -11237,42 +11237,42 @@
   "elo_home": 0.5117,
   "elo_draw": 0.2791,
   "elo_away": 0.2092,
-  "dc_home": 0.4579,
-  "dc_draw": 0.2902,
-  "dc_away": 0.2519,
-  "dc_xg_home": 1.2251,
-  "dc_xg_away": 0.8246,
-  "dc_over_2_5": 0.3368,
-  "dc_btts": 0.3939,
+  "dc_home": 0.4566,
+  "dc_draw": 0.2907,
+  "dc_away": 0.2527,
+  "dc_xg_home": 1.2214,
+  "dc_xg_away": 0.8254,
+  "dc_over_2_5": 0.336,
+  "dc_btts": 0.3936,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1605
+    0.1604
    ],
    [
     1,
     1,
-    0.1274
+    0.1275
    ],
    [
     0,
     0,
-    0.1261
+    0.1264
    ],
    [
     0,
     1,
-    0.1089
+    0.1093
    ],
    [
     2,
     0,
-    0.0966
+    0.0963
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Inter_Venezia",
@@ -11292,42 +11292,42 @@
   "elo_home": 0.8579,
   "elo_draw": 0.0982,
   "elo_away": 0.0439,
-  "dc_home": 0.842,
-  "dc_draw": 0.1051,
-  "dc_away": 0.0529,
-  "dc_xg_home": 3.0049,
-  "dc_xg_away": 0.651,
-  "dc_over_2_5": 0.7069,
-  "dc_btts": 0.4537,
-  "dc_score": "3-0",
+  "dc_home": 0.8408,
+  "dc_draw": 0.1058,
+  "dc_away": 0.0534,
+  "dc_xg_home": 2.9945,
+  "dc_xg_away": 0.6512,
+  "dc_over_2_5": 0.7052,
+  "dc_btts": 0.4536,
+  "dc_score": "2-0",
   "dc_top_scores": [
+   [
+    2,
+    0,
+    0.1171
+   ],
    [
     3,
     0,
     0.1169
    ],
    [
-    2,
-    0,
-    0.1167
-   ],
-   [
     4,
     0,
-    0.0878
+    0.0875
    ],
    [
     1,
     0,
-    0.0787
+    0.0792
    ],
    [
-    3,
+    2,
     1,
-    0.0761
+    0.0762
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Juventus_Cagliari",
@@ -11347,29 +11347,29 @@
   "elo_home": 0.7127,
   "elo_draw": 0.1868,
   "elo_away": 0.1005,
-  "dc_home": 0.6255,
-  "dc_draw": 0.2268,
-  "dc_away": 0.1477,
-  "dc_xg_home": 1.7319,
-  "dc_xg_away": 0.6944,
-  "dc_over_2_5": 0.4371,
-  "dc_btts": 0.4098,
+  "dc_home": 0.624,
+  "dc_draw": 0.2275,
+  "dc_away": 0.1485,
+  "dc_xg_home": 1.7263,
+  "dc_xg_away": 0.6951,
+  "dc_over_2_5": 0.4359,
+  "dc_btts": 0.4096,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1553
+    0.1555
    ],
    [
     2,
     0,
-    0.1325
+    0.1323
    ],
    [
     1,
     1,
-    0.1041
+    0.1043
    ],
    [
     2,
@@ -11379,10 +11379,10 @@
    [
     0,
     0,
-    0.0862
+    0.0866
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Lecce_Torino",
@@ -11402,19 +11402,19 @@
   "elo_home": 0.3291,
   "elo_draw": 0.3098,
   "elo_away": 0.3611,
-  "dc_home": 0.2899,
-  "dc_draw": 0.272,
-  "dc_away": 0.4381,
-  "dc_xg_home": 1.0133,
-  "dc_xg_away": 1.3162,
-  "dc_over_2_5": 0.4118,
-  "dc_btts": 0.4635,
+  "dc_home": 0.289,
+  "dc_draw": 0.2721,
+  "dc_away": 0.4389,
+  "dc_xg_home": 1.0108,
+  "dc_xg_away": 1.3169,
+  "dc_over_2_5": 0.4113,
+  "dc_btts": 0.4629,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1308
+    0.1311
    ],
    [
     1,
@@ -11429,15 +11429,15 @@
    [
     0,
     0,
-    0.0946
+    0.0948
    ],
    [
     1,
     2,
-    0.0854
+    0.0855
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Monza_Lazio",
@@ -11457,19 +11457,19 @@
   "elo_home": 0.1882,
   "elo_draw": 0.2672,
   "elo_away": 0.5447,
-  "dc_home": 0.2045,
-  "dc_draw": 0.2062,
-  "dc_away": 0.5892,
-  "dc_xg_home": 1.1235,
-  "dc_xg_away": 2.0497,
-  "dc_over_2_5": 0.6145,
-  "dc_btts": 0.5859,
+  "dc_home": 0.2034,
+  "dc_draw": 0.206,
+  "dc_away": 0.5906,
+  "dc_xg_home": 1.1195,
+  "dc_xg_away": 2.0518,
+  "dc_over_2_5": 0.6141,
+  "dc_btts": 0.585,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0988
+    0.0989
    ],
    [
     1,
@@ -11479,20 +11479,20 @@
    [
     0,
     2,
-    0.088
+    0.0883
    ],
    [
     0,
     1,
-    0.0878
+    0.0881
    ],
    [
     1,
     3,
-    0.0675
+    0.0676
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-24_Roma_Udinese",
@@ -11512,42 +11512,42 @@
   "elo_home": 0.761,
   "elo_draw": 0.1589,
   "elo_away": 0.0801,
-  "dc_home": 0.7205,
-  "dc_draw": 0.1675,
-  "dc_away": 0.112,
-  "dc_xg_home": 2.3416,
-  "dc_xg_away": 0.7986,
-  "dc_over_2_5": 0.6075,
-  "dc_btts": 0.4954,
+  "dc_home": 0.719,
+  "dc_draw": 0.1683,
+  "dc_away": 0.1127,
+  "dc_xg_home": 2.3334,
+  "dc_xg_away": 0.7987,
+  "dc_over_2_5": 0.6057,
+  "dc_btts": 0.4951,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
     2,
     0,
-    0.1186
+    0.1188
    ],
    [
     1,
     0,
-    0.103
+    0.1035
    ],
    [
     2,
     1,
-    0.0947
+    0.0949
    ],
    [
     3,
     0,
-    0.0926
+    0.0924
    ],
    [
     1,
     1,
-    0.0792
+    0.0796
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Atalanta_Fiorentina",
@@ -11564,45 +11564,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5994,
-  "elo_draw": 0.2443,
-  "elo_away": 0.1563,
-  "dc_home": 0.5559,
-  "dc_draw": 0.218,
-  "dc_away": 0.2262,
-  "dc_xg_home": 1.9092,
-  "dc_xg_away": 1.1368,
-  "dc_over_2_5": 0.587,
-  "dc_btts": 0.5764,
+  "elo_home": 0.6127,
+  "elo_draw": 0.2382,
+  "elo_away": 0.1491,
+  "dc_home": 0.5661,
+  "dc_draw": 0.2143,
+  "dc_away": 0.2196,
+  "dc_xg_home": 1.9535,
+  "dc_xg_away": 1.1346,
+  "dc_over_2_5": 0.5962,
+  "dc_btts": 0.5802,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1011
+    0.099
    ],
    [
     2,
     1,
-    0.0985
+    0.0987
    ],
    [
     1,
     0,
-    0.0929
+    0.0912
    ],
    [
     2,
     0,
-    0.0867
+    0.087
    ],
    [
     3,
     1,
-    0.0627
+    0.0643
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Cagliari_Parma",
@@ -11622,13 +11622,13 @@
   "elo_home": 0.4668,
   "elo_draw": 0.2927,
   "elo_away": 0.2405,
-  "dc_home": 0.4203,
-  "dc_draw": 0.3029,
-  "dc_away": 0.2769,
-  "dc_xg_home": 1.1155,
-  "dc_xg_away": 0.843,
-  "dc_over_2_5": 0.3121,
-  "dc_btts": 0.3801,
+  "dc_home": 0.4192,
+  "dc_draw": 0.3033,
+  "dc_away": 0.2776,
+  "dc_xg_home": 1.1123,
+  "dc_xg_away": 0.8434,
+  "dc_over_2_5": 0.3113,
+  "dc_btts": 0.3797,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
@@ -11639,25 +11639,25 @@
    [
     0,
     0,
-    0.1383
+    0.1387
    ],
    [
     1,
     1,
-    0.1299
+    0.13
    ],
    [
     0,
     1,
-    0.1217
+    0.1221
    ],
    [
     2,
     0,
-    0.0878
+    0.0875
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Genoa_Lecce",
@@ -11677,13 +11677,13 @@
   "elo_home": 0.5341,
   "elo_draw": 0.2711,
   "elo_away": 0.1947,
-  "dc_home": 0.4857,
-  "dc_draw": 0.2789,
-  "dc_away": 0.2354,
-  "dc_xg_home": 1.3173,
-  "dc_xg_away": 0.8202,
-  "dc_over_2_5": 0.3605,
-  "dc_btts": 0.4071,
+  "dc_home": 0.4841,
+  "dc_draw": 0.2794,
+  "dc_away": 0.2364,
+  "dc_xg_home": 1.313,
+  "dc_xg_away": 0.8216,
+  "dc_over_2_5": 0.3597,
+  "dc_btts": 0.4069,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
@@ -11694,25 +11694,25 @@
    [
     1,
     1,
-    0.1248
+    0.125
    ],
    [
     0,
     0,
-    0.1153
+    0.1157
    ],
    [
     2,
     0,
-    0.1023
+    0.102
    ],
    [
     0,
     1,
-    0.0994
+    0.0998
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Lazio_Venezia",
@@ -11732,19 +11732,19 @@
   "elo_home": 0.7705,
   "elo_draw": 0.1532,
   "elo_away": 0.0763,
-  "dc_home": 0.7113,
-  "dc_draw": 0.1877,
-  "dc_away": 0.101,
-  "dc_xg_home": 2.0226,
-  "dc_xg_away": 0.5999,
-  "dc_over_2_5": 0.4872,
-  "dc_btts": 0.3896,
+  "dc_home": 0.7101,
+  "dc_draw": 0.1884,
+  "dc_away": 0.1015,
+  "dc_xg_home": 2.0171,
+  "dc_xg_away": 0.6002,
+  "dc_over_2_5": 0.4859,
+  "dc_btts": 0.3894,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1487
+    0.1491
    ],
    [
     2,
@@ -11754,7 +11754,7 @@
    [
     3,
     0,
-    0.1001
+    0.0998
    ],
    [
     2,
@@ -11764,10 +11764,10 @@
    [
     1,
     1,
-    0.0863
+    0.0866
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Milan_Juventus",
@@ -11787,13 +11787,13 @@
   "elo_home": 0.4729,
   "elo_draw": 0.291,
   "elo_away": 0.2361,
-  "dc_home": 0.4022,
-  "dc_draw": 0.2656,
-  "dc_away": 0.3322,
-  "dc_xg_home": 1.3088,
-  "dc_xg_away": 1.1625,
-  "dc_over_2_5": 0.4488,
-  "dc_btts": 0.499,
+  "dc_home": 0.4014,
+  "dc_draw": 0.2658,
+  "dc_away": 0.3328,
+  "dc_xg_home": 1.3063,
+  "dc_xg_away": 1.1629,
+  "dc_over_2_5": 0.4483,
+  "dc_btts": 0.4986,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -11809,20 +11809,20 @@
    [
     0,
     1,
-    0.1009
+    0.1011
    ],
    [
     2,
     1,
-    0.0841
+    0.084
    ],
    [
     0,
     0,
-    0.0818
+    0.082
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Monza_Roma",
@@ -11842,13 +11842,13 @@
   "elo_home": 0.1716,
   "elo_draw": 0.256,
   "elo_away": 0.5724,
-  "dc_home": 0.1515,
-  "dc_draw": 0.1779,
-  "dc_away": 0.6706,
-  "dc_xg_home": 1.0311,
-  "dc_xg_away": 2.3591,
-  "dc_over_2_5": 0.6584,
-  "dc_btts": 0.5809,
+  "dc_home": 0.1507,
+  "dc_draw": 0.1776,
+  "dc_away": 0.6716,
+  "dc_xg_home": 1.0272,
+  "dc_xg_away": 2.36,
+  "dc_over_2_5": 0.6578,
+  "dc_btts": 0.5797,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
@@ -11859,12 +11859,12 @@
    [
     0,
     2,
-    0.0938
+    0.0941
    ],
    [
     0,
     1,
-    0.0812
+    0.0815
    ],
    [
     1,
@@ -11874,10 +11874,10 @@
    [
     1,
     3,
-    0.076
+    0.0761
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Napoli_Inter",
@@ -11897,34 +11897,34 @@
   "elo_home": 0.2576,
   "elo_draw": 0.2982,
   "elo_away": 0.4442,
-  "dc_home": 0.3139,
-  "dc_draw": 0.2341,
-  "dc_away": 0.452,
-  "dc_xg_home": 1.3536,
-  "dc_xg_away": 1.6701,
-  "dc_over_2_5": 0.5821,
-  "dc_btts": 0.5998,
+  "dc_home": 0.3127,
+  "dc_draw": 0.2342,
+  "dc_away": 0.4531,
+  "dc_xg_home": 1.3493,
+  "dc_xg_away": 1.6705,
+  "dc_over_2_5": 0.5812,
+  "dc_btts": 0.599,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1076
+    0.1077
    ],
    [
     1,
     2,
-    0.0918
+    0.0919
    ],
    [
     0,
     1,
-    0.0835
+    0.0838
    ],
    [
     2,
     1,
-    0.0744
+    0.0742
    ],
    [
     1,
@@ -11932,7 +11932,7 @@
     0.0681
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Sassuolo_Como",
@@ -11952,19 +11952,19 @@
   "elo_home": 0.2003,
   "elo_draw": 0.2744,
   "elo_away": 0.5253,
-  "dc_home": 0.1936,
-  "dc_draw": 0.2209,
-  "dc_away": 0.5856,
-  "dc_xg_home": 0.9537,
-  "dc_xg_away": 1.8463,
-  "dc_over_2_5": 0.5305,
-  "dc_btts": 0.5154,
+  "dc_home": 0.1928,
+  "dc_draw": 0.2208,
+  "dc_away": 0.5864,
+  "dc_xg_home": 0.9507,
+  "dc_xg_away": 1.8471,
+  "dc_over_2_5": 0.53,
+  "dc_btts": 0.5146,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1145
+    0.1148
    ],
    [
     1,
@@ -11974,7 +11974,7 @@
    [
     0,
     2,
-    0.1036
+    0.104
    ],
    [
     1,
@@ -11984,10 +11984,10 @@
    [
     0,
     3,
-    0.0638
+    0.064
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Torino_Frosinone",
@@ -12007,19 +12007,19 @@
   "elo_home": 0.3905,
   "elo_draw": 0.3075,
   "elo_away": 0.302,
-  "dc_home": 0.3823,
-  "dc_draw": 0.203,
-  "dc_away": 0.4147,
-  "dc_xg_home": 1.9719,
-  "dc_xg_away": 2.0563,
-  "dc_over_2_5": 0.766,
-  "dc_btts": 0.7492,
+  "dc_home": 0.3812,
+  "dc_draw": 0.2031,
+  "dc_away": 0.4157,
+  "dc_xg_home": 1.9679,
+  "dc_xg_away": 2.0575,
+  "dc_over_2_5": 0.7656,
+  "dc_btts": 0.7488,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0742
+    0.0744
    ],
    [
     2,
@@ -12029,20 +12029,20 @@
    [
     2,
     1,
-    0.0712
+    0.0711
    ],
    [
     1,
     1,
-    0.0707
+    0.0708
    ],
    [
     1,
     3,
-    0.0509
+    0.051
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-01-31_Udinese_Bologna",
@@ -12059,45 +12059,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.2676,
-  "elo_draw": 0.301,
-  "elo_away": 0.4315,
-  "dc_home": 0.2794,
-  "dc_draw": 0.2584,
-  "dc_away": 0.4622,
-  "dc_xg_home": 1.0594,
-  "dc_xg_away": 1.4458,
-  "dc_over_2_5": 0.4575,
-  "dc_btts": 0.4968,
+  "elo_home": 0.2568,
+  "elo_draw": 0.298,
+  "elo_away": 0.4452,
+  "dc_home": 0.2704,
+  "dc_draw": 0.2547,
+  "dc_away": 0.4748,
+  "dc_xg_home": 1.053,
+  "dc_xg_away": 1.4884,
+  "dc_over_2_5": 0.4668,
+  "dc_btts": 0.5016,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1225
+    0.1209
    ],
    [
     0,
     1,
-    0.1207
+    0.1198
    ],
    [
     1,
     2,
-    0.0904
-   ],
-   [
-    1,
-    0,
-    0.0891
+    0.0919
    ],
    [
     0,
     2,
-    0.0854
+    0.0872
+   ],
+   [
+    1,
+    0,
+    0.0855
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Atalanta_Lazio",
@@ -12117,42 +12117,42 @@
   "elo_home": 0.343,
   "elo_draw": 0.3101,
   "elo_away": 0.3469,
-  "dc_home": 0.3786,
-  "dc_draw": 0.2432,
-  "dc_away": 0.3782,
-  "dc_xg_home": 1.4474,
-  "dc_xg_away": 1.4465,
-  "dc_over_2_5": 0.5526,
-  "dc_btts": 0.5824,
+  "dc_home": 0.3771,
+  "dc_draw": 0.2434,
+  "dc_away": 0.3794,
+  "dc_xg_home": 1.4428,
+  "dc_xg_away": 1.4479,
+  "dc_over_2_5": 0.5519,
+  "dc_btts": 0.5818,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1135
-   ],
-   [
-    2,
-    1,
-    0.0839
+    0.1136
    ],
    [
     1,
     2,
-    0.0838
+    0.084
+   ],
+   [
+    2,
+    1,
+    0.0837
+   ],
+   [
+    0,
+    1,
+    0.0828
    ],
    [
     1,
     0,
-    0.0825
-   ],
-   [
-    0,
-    1,
     0.0825
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Bologna_Milan",
@@ -12169,45 +12169,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.2976,
-  "elo_draw": 0.3069,
-  "elo_away": 0.3955,
-  "dc_home": 0.3158,
-  "dc_draw": 0.2648,
-  "dc_away": 0.4194,
-  "dc_xg_home": 1.1256,
-  "dc_xg_away": 1.3421,
-  "dc_over_2_5": 0.4479,
-  "dc_btts": 0.4964,
+  "elo_home": 0.3094,
+  "elo_draw": 0.3083,
+  "elo_away": 0.3822,
+  "dc_home": 0.3241,
+  "dc_draw": 0.2637,
+  "dc_away": 0.4122,
+  "dc_xg_home": 1.1549,
+  "dc_xg_away": 1.3399,
+  "dc_over_2_5": 0.4548,
+  "dc_btts": 0.5029,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1254
+    0.125
    ],
    [
     0,
     1,
-    0.1164
+    0.1132
    ],
    [
     1,
     0,
-    0.0981
+    0.0979
    ],
    [
     1,
     2,
-    0.0859
+    0.0855
    ],
    [
     0,
     0,
-    0.0821
+    0.0799
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Como_Monza",
@@ -12227,13 +12227,13 @@
   "elo_home": 0.6951,
   "elo_draw": 0.1965,
   "elo_away": 0.1084,
-  "dc_home": 0.6957,
-  "dc_draw": 0.1783,
-  "dc_away": 0.1261,
-  "dc_xg_home": 2.2446,
-  "dc_xg_away": 0.8321,
-  "dc_over_2_5": 0.5938,
-  "dc_btts": 0.5032,
+  "dc_home": 0.6943,
+  "dc_draw": 0.1789,
+  "dc_away": 0.1267,
+  "dc_xg_home": 2.2376,
+  "dc_xg_away": 0.8323,
+  "dc_over_2_5": 0.5923,
+  "dc_btts": 0.5029,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -12244,7 +12244,7 @@
    [
     1,
     0,
-    0.1053
+    0.1057
    ],
    [
     2,
@@ -12254,15 +12254,15 @@
    [
     3,
     0,
-    0.0869
+    0.0867
    ],
    [
     1,
     1,
-    0.0843
+    0.0847
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Fiorentina_Udinese",
@@ -12279,45 +12279,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.4981,
-  "elo_draw": 0.2835,
-  "elo_away": 0.2184,
-  "dc_home": 0.4807,
-  "dc_draw": 0.2433,
-  "dc_away": 0.276,
-  "dc_xg_home": 1.599,
-  "dc_xg_away": 1.1478,
-  "dc_over_2_5": 0.5178,
-  "dc_btts": 0.5422,
+  "elo_home": 0.4841,
+  "elo_draw": 0.2878,
+  "elo_away": 0.228,
+  "dc_home": 0.4713,
+  "dc_draw": 0.2435,
+  "dc_away": 0.2852,
+  "dc_xg_home": 1.5896,
+  "dc_xg_away": 1.1786,
+  "dc_over_2_5": 0.5229,
+  "dc_btts": 0.5486,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1153
+    0.1152
    ],
    [
     1,
     0,
-    0.105
+    0.1022
    ],
    [
     2,
     1,
-    0.0941
+    0.0935
    ],
    [
     2,
     0,
-    0.082
+    0.0793
    ],
    [
     0,
     1,
-    0.0761
+    0.0764
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Inter_Cagliari",
@@ -12337,42 +12337,42 @@
   "elo_home": 0.8362,
   "elo_draw": 0.1123,
   "elo_away": 0.0515,
-  "dc_home": 0.771,
-  "dc_draw": 0.139,
-  "dc_away": 0.09,
-  "dc_xg_home": 2.7026,
-  "dc_xg_away": 0.8233,
-  "dc_over_2_5": 0.6839,
-  "dc_btts": 0.522,
+  "dc_home": 0.7696,
+  "dc_draw": 0.1397,
+  "dc_away": 0.0907,
+  "dc_xg_home": 2.6936,
+  "dc_xg_away": 0.8236,
+  "dc_over_2_5": 0.6823,
+  "dc_btts": 0.5218,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
     2,
     0,
-    0.1075
+    0.1077
    ],
    [
     3,
     0,
-    0.0968
+    0.0967
    ],
    [
     2,
     1,
-    0.0885
+    0.0887
    ],
    [
     1,
     0,
-    0.0809
+    0.0813
    ],
    [
     3,
     1,
-    0.0797
+    0.0796
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Juventus_Sassuolo",
@@ -12392,13 +12392,13 @@
   "elo_home": 0.695,
   "elo_draw": 0.1965,
   "elo_away": 0.1085,
-  "dc_home": 0.6466,
-  "dc_draw": 0.1969,
-  "dc_away": 0.1564,
-  "dc_xg_home": 2.0824,
-  "dc_xg_away": 0.9084,
-  "dc_over_2_5": 0.5747,
-  "dc_btts": 0.5205,
+  "dc_home": 0.6451,
+  "dc_draw": 0.1976,
+  "dc_away": 0.1573,
+  "dc_xg_home": 2.0755,
+  "dc_xg_away": 0.9092,
+  "dc_over_2_5": 0.5734,
+  "dc_btts": 0.5202,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -12409,7 +12409,7 @@
    [
     1,
     0,
-    0.1066
+    0.1069
    ],
    [
     2,
@@ -12419,15 +12419,15 @@
    [
     1,
     1,
-    0.0931
+    0.0934
    ],
    [
     3,
     0,
-    0.0756
+    0.0753
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Lecce_Napoli",
@@ -12447,34 +12447,34 @@
   "elo_home": 0.1691,
   "elo_draw": 0.2542,
   "elo_away": 0.5767,
-  "dc_home": 0.1665,
-  "dc_draw": 0.2537,
-  "dc_away": 0.5798,
-  "dc_xg_home": 0.6722,
-  "dc_xg_away": 1.5201,
-  "dc_over_2_5": 0.3752,
-  "dc_btts": 0.38,
+  "dc_home": 0.1659,
+  "dc_draw": 0.2536,
+  "dc_away": 0.5805,
+  "dc_xg_home": 0.6705,
+  "dc_xg_away": 1.521,
+  "dc_over_2_5": 0.375,
+  "dc_btts": 0.3794,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1721
+    0.1723
    ],
    [
     0,
     2,
-    0.129
+    0.1293
    ],
    [
     1,
     1,
-    0.1117
+    0.1116
    ],
    [
     0,
     0,
-    0.1093
+    0.1094
    ],
    [
     1,
@@ -12482,7 +12482,7 @@
     0.0867
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Parma_Frosinone",
@@ -12502,19 +12502,19 @@
   "elo_home": 0.3096,
   "elo_draw": 0.3084,
   "elo_away": 0.382,
-  "dc_home": 0.2709,
+  "dc_home": 0.27,
   "dc_draw": 0.2136,
-  "dc_away": 0.5155,
-  "dc_xg_home": 1.3912,
-  "dc_xg_away": 1.9853,
-  "dc_over_2_5": 0.6557,
-  "dc_btts": 0.6461,
+  "dc_away": 0.5165,
+  "dc_xg_home": 1.3882,
+  "dc_xg_away": 1.9869,
+  "dc_over_2_5": 0.6554,
+  "dc_btts": 0.6456,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0937
+    0.0938
    ],
    [
     1,
@@ -12524,20 +12524,20 @@
    [
     0,
     1,
-    0.0698
+    0.0699
    ],
    [
     0,
     2,
-    0.0673
+    0.0675
    ],
    [
     2,
     1,
-    0.0656
+    0.0655
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Roma_Torino",
@@ -12557,13 +12557,13 @@
   "elo_home": 0.7176,
   "elo_draw": 0.1841,
   "elo_away": 0.0984,
-  "dc_home": 0.6824,
-  "dc_draw": 0.1823,
-  "dc_away": 0.1352,
-  "dc_xg_home": 2.2214,
-  "dc_xg_away": 0.8703,
-  "dc_over_2_5": 0.597,
-  "dc_btts": 0.5163,
+  "dc_home": 0.681,
+  "dc_draw": 0.183,
+  "dc_away": 0.136,
+  "dc_xg_home": 2.2142,
+  "dc_xg_away": 0.8706,
+  "dc_over_2_5": 0.5955,
+  "dc_btts": 0.516,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -12574,25 +12574,25 @@
    [
     1,
     0,
-    0.1027
+    0.1031
    ],
    [
     2,
     1,
-    0.0975
+    0.0976
    ],
    [
     1,
     1,
-    0.086
+    0.0863
    ],
    [
     3,
     0,
-    0.083
+    0.0828
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-07_Venezia_Genoa",
@@ -12612,24 +12612,24 @@
   "elo_home": 0.3512,
   "elo_draw": 0.3101,
   "elo_away": 0.3387,
-  "dc_home": 0.2672,
-  "dc_draw": 0.2965,
-  "dc_away": 0.4363,
-  "dc_xg_home": 0.8422,
-  "dc_xg_away": 1.1675,
-  "dc_over_2_5": 0.3259,
-  "dc_btts": 0.3894,
+  "dc_home": 0.2665,
+  "dc_draw": 0.2966,
+  "dc_away": 0.4369,
+  "dc_xg_home": 0.8401,
+  "dc_xg_away": 1.1679,
+  "dc_over_2_5": 0.3255,
+  "dc_btts": 0.3888,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1592
+    0.1595
    ],
    [
     0,
     0,
-    0.1313
+    0.1315
    ],
    [
     1,
@@ -12639,15 +12639,15 @@
    [
     1,
     0,
-    0.1156
+    0.1155
    ],
    [
     0,
     2,
-    0.0913
+    0.0916
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Bologna_Como",
@@ -12664,45 +12664,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3252,
-  "elo_draw": 0.3096,
-  "elo_away": 0.3652,
-  "dc_home": 0.2846,
-  "dc_draw": 0.2746,
-  "dc_away": 0.4408,
-  "dc_xg_home": 0.9856,
-  "dc_xg_away": 1.3025,
-  "dc_over_2_5": 0.4008,
-  "dc_btts": 0.4537,
+  "elo_home": 0.3376,
+  "elo_draw": 0.3101,
+  "elo_away": 0.3523,
+  "dc_home": 0.2924,
+  "dc_draw": 0.2737,
+  "dc_away": 0.4339,
+  "dc_xg_home": 1.0115,
+  "dc_xg_away": 1.2995,
+  "dc_over_2_5": 0.4069,
+  "dc_btts": 0.4601,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1349
+    0.1316
    ],
    [
     1,
     1,
-    0.1275
+    0.1276
    ],
    [
     1,
     0,
-    0.1027
+    0.103
    ],
    [
     0,
     0,
-    0.0988
+    0.0965
    ],
    [
-    0,
+    1,
     2,
-    0.0861
+    0.0847
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Cagliari_Lazio",
@@ -12722,29 +12722,29 @@
   "elo_home": 0.1714,
   "elo_draw": 0.2559,
   "elo_away": 0.5726,
-  "dc_home": 0.2054,
-  "dc_draw": 0.2456,
-  "dc_away": 0.549,
-  "dc_xg_home": 0.8642,
-  "dc_xg_away": 1.5971,
-  "dc_over_2_5": 0.4462,
-  "dc_btts": 0.459,
+  "dc_home": 0.2045,
+  "dc_draw": 0.2455,
+  "dc_away": 0.55,
+  "dc_xg_home": 0.8615,
+  "dc_xg_away": 1.5987,
+  "dc_over_2_5": 0.4459,
+  "dc_btts": 0.4583,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1387
+    0.139
    ],
    [
     1,
     1,
-    0.1153
+    0.1152
    ],
    [
     0,
     2,
-    0.1088
+    0.1092
    ],
    [
     1,
@@ -12754,10 +12754,10 @@
    [
     0,
     0,
-    0.0829
+    0.083
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Frosinone_Fiorentina",
@@ -12774,45 +12774,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.4702,
-  "elo_draw": 0.2918,
-  "elo_away": 0.238,
-  "dc_home": 0.4951,
-  "dc_draw": 0.1955,
-  "dc_away": 0.3094,
-  "dc_xg_home": 2.3107,
-  "dc_xg_away": 1.8186,
-  "dc_over_2_5": 0.7802,
-  "dc_btts": 0.7532,
+  "elo_home": 0.4842,
+  "elo_draw": 0.2878,
+  "elo_away": 0.228,
+  "dc_home": 0.506,
+  "dc_draw": 0.1931,
+  "dc_away": 0.3009,
+  "dc_xg_home": 2.3646,
+  "dc_xg_away": 1.8168,
+  "dc_over_2_5": 0.7873,
+  "dc_btts": 0.7574,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0781
+    0.0776
    ],
    [
     2,
     2,
-    0.0711
+    0.0705
    ],
    [
     1,
     1,
-    0.0662
-   ],
-   [
-    1,
-    2,
-    0.0615
+    0.0643
    ],
    [
     3,
     1,
-    0.0602
+    0.0612
+   ],
+   [
+    1,
+    2,
+    0.0596
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Genoa_Atalanta",
@@ -12832,13 +12832,13 @@
   "elo_home": 0.2668,
   "elo_draw": 0.3008,
   "elo_away": 0.4325,
-  "dc_home": 0.2653,
-  "dc_draw": 0.2472,
-  "dc_away": 0.4876,
-  "dc_xg_home": 1.0832,
-  "dc_xg_away": 1.5663,
-  "dc_over_2_5": 0.4939,
-  "dc_btts": 0.5209,
+  "dc_home": 0.2641,
+  "dc_draw": 0.2471,
+  "dc_away": 0.4888,
+  "dc_xg_home": 1.0797,
+  "dc_xg_away": 1.5679,
+  "dc_over_2_5": 0.4935,
+  "dc_btts": 0.5202,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -12849,25 +12849,25 @@
    [
     0,
     1,
-    0.1132
+    0.1135
    ],
    [
     1,
     2,
-    0.0939
+    0.094
    ],
    [
     0,
     2,
-    0.0867
+    0.087
    ],
    [
     1,
     0,
-    0.0791
+    0.0789
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Inter_Milan",
@@ -12887,13 +12887,13 @@
   "elo_home": 0.5741,
   "elo_draw": 0.2553,
   "elo_away": 0.1706,
-  "dc_home": 0.539,
-  "dc_draw": 0.2082,
-  "dc_away": 0.2527,
-  "dc_xg_home": 2.0662,
-  "dc_xg_away": 1.3625,
-  "dc_over_2_5": 0.6658,
-  "dc_btts": 0.6478,
+  "dc_home": 0.5373,
+  "dc_draw": 0.2087,
+  "dc_away": 0.254,
+  "dc_xg_home": 2.0592,
+  "dc_xg_away": 1.3638,
+  "dc_over_2_5": 0.6647,
+  "dc_btts": 0.6475,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
@@ -12904,7 +12904,7 @@
    [
     1,
     1,
-    0.0894
+    0.0897
    ],
    [
     2,
@@ -12914,15 +12914,15 @@
    [
     1,
     0,
-    0.0689
+    0.0691
    ],
    [
     3,
     1,
-    0.065
+    0.0647
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Monza_Lecce",
@@ -12942,42 +12942,42 @@
   "elo_home": 0.5175,
   "elo_draw": 0.2771,
   "elo_away": 0.2054,
-  "dc_home": 0.4875,
-  "dc_draw": 0.2479,
-  "dc_away": 0.2646,
-  "dc_xg_home": 1.5594,
-  "dc_xg_away": 1.0762,
-  "dc_over_2_5": 0.4905,
-  "dc_btts": 0.518,
+  "dc_home": 0.4858,
+  "dc_draw": 0.2484,
+  "dc_away": 0.2658,
+  "dc_xg_home": 1.5537,
+  "dc_xg_away": 1.0773,
+  "dc_over_2_5": 0.4893,
+  "dc_btts": 0.5175,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1178
+    0.118
    ],
    [
     1,
     0,
-    0.1143
+    0.1144
    ],
    [
     2,
     1,
-    0.0938
+    0.0936
    ],
    [
     2,
     0,
-    0.0872
+    0.0869
    ],
    [
     0,
     1,
-    0.0796
+    0.0801
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Napoli_Juventus",
@@ -12997,19 +12997,19 @@
   "elo_home": 0.4166,
   "elo_draw": 0.3037,
   "elo_away": 0.2797,
-  "dc_home": 0.3756,
-  "dc_draw": 0.2846,
-  "dc_away": 0.3398,
-  "dc_xg_home": 1.1416,
-  "dc_xg_away": 1.0703,
-  "dc_over_2_5": 0.3805,
-  "dc_btts": 0.4445,
+  "dc_home": 0.3747,
+  "dc_draw": 0.2848,
+  "dc_away": 0.3405,
+  "dc_xg_home": 1.1388,
+  "dc_xg_away": 1.0706,
+  "dc_over_2_5": 0.3798,
+  "dc_btts": 0.444,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.131
+    0.1311
    ],
    [
     1,
@@ -13019,20 +13019,20 @@
    [
     0,
     1,
-    0.12
+    0.1203
    ],
    [
     0,
     0,
-    0.1067
+    0.107
    ],
    [
     2,
     1,
-    0.0764
+    0.0762
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Roma_Parma",
@@ -13052,13 +13052,13 @@
   "elo_home": 0.7839,
   "elo_draw": 0.1451,
   "elo_away": 0.071,
-  "dc_home": 0.7302,
-  "dc_draw": 0.1752,
-  "dc_away": 0.0946,
-  "dc_xg_home": 2.1446,
-  "dc_xg_away": 0.614,
-  "dc_over_2_5": 0.5206,
-  "dc_btts": 0.4033,
+  "dc_home": 0.729,
+  "dc_draw": 0.1759,
+  "dc_away": 0.0951,
+  "dc_xg_home": 2.1381,
+  "dc_xg_away": 0.6141,
+  "dc_over_2_5": 0.5191,
+  "dc_btts": 0.4031,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -13069,12 +13069,12 @@
    [
     1,
     0,
-    0.1377
+    0.1381
    ],
    [
     3,
     0,
-    0.1042
+    0.1039
    ],
    [
     2,
@@ -13084,10 +13084,10 @@
    [
     1,
     1,
-    0.0817
+    0.082
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Torino_Sassuolo",
@@ -13107,42 +13107,42 @@
   "elo_home": 0.4682,
   "elo_draw": 0.2923,
   "elo_away": 0.2395,
-  "dc_home": 0.4497,
-  "dc_draw": 0.2369,
-  "dc_away": 0.3134,
-  "dc_xg_home": 1.6365,
-  "dc_xg_away": 1.3271,
-  "dc_over_2_5": 0.5686,
-  "dc_btts": 0.5894,
+  "dc_home": 0.4484,
+  "dc_draw": 0.2372,
+  "dc_away": 0.3144,
+  "dc_xg_home": 1.6314,
+  "dc_xg_away": 1.3275,
+  "dc_over_2_5": 0.5675,
+  "dc_btts": 0.5888,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1098
+    0.11
    ],
    [
     2,
     1,
-    0.0918
+    0.0916
    ],
    [
     1,
     0,
-    0.0868
+    0.087
    ],
    [
     1,
     2,
-    0.0744
+    0.0746
    ],
    [
     0,
     1,
-    0.0709
+    0.0712
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-14_Udinese_Venezia",
@@ -13162,42 +13162,42 @@
   "elo_home": 0.475,
   "elo_draw": 0.2905,
   "elo_away": 0.2346,
-  "dc_home": 0.4991,
-  "dc_draw": 0.2697,
-  "dc_away": 0.2312,
-  "dc_xg_home": 1.3886,
-  "dc_xg_away": 0.8455,
-  "dc_over_2_5": 0.3864,
-  "dc_btts": 0.4257,
+  "dc_home": 0.4978,
+  "dc_draw": 0.2702,
+  "dc_away": 0.232,
+  "dc_xg_home": 1.3839,
+  "dc_xg_away": 0.8457,
+  "dc_over_2_5": 0.3852,
+  "dc_btts": 0.4251,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1513
+    0.1515
    ],
    [
     1,
     1,
-    0.1231
+    0.1233
    ],
    [
     0,
     0,
-    0.1045
+    0.105
    ],
    [
     2,
     0,
-    0.1032
+    0.103
    ],
    [
     0,
     1,
-    0.0932
+    0.0936
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Atalanta_Monza",
@@ -13217,42 +13217,42 @@
   "elo_home": 0.6332,
   "elo_draw": 0.2284,
   "elo_away": 0.1384,
-  "dc_home": 0.6461,
-  "dc_draw": 0.1831,
-  "dc_away": 0.1708,
-  "dc_xg_home": 2.3408,
+  "dc_home": 0.6447,
+  "dc_draw": 0.1837,
+  "dc_away": 0.1716,
+  "dc_xg_home": 2.3333,
   "dc_xg_away": 1.1258,
-  "dc_over_2_5": 0.6729,
-  "dc_btts": 0.6089,
+  "dc_over_2_5": 0.6715,
+  "dc_btts": 0.6084,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0963
+    0.0964
    ],
    [
     2,
     0,
-    0.0855
+    0.0856
    ],
    [
     1,
     1,
-    0.0806
-   ],
-   [
-    3,
-    1,
-    0.0751
+    0.0809
    ],
    [
     1,
     0,
-    0.0748
+    0.0751
+   ],
+   [
+    3,
+    1,
+    0.075
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Como_Torino",
@@ -13272,42 +13272,42 @@
   "elo_home": 0.6712,
   "elo_draw": 0.2092,
   "elo_away": 0.1196,
-  "dc_home": 0.626,
-  "dc_draw": 0.2159,
-  "dc_away": 0.1581,
-  "dc_xg_home": 1.8556,
-  "dc_xg_away": 0.7999,
-  "dc_over_2_5": 0.4954,
-  "dc_btts": 0.4624,
+  "dc_home": 0.6245,
+  "dc_draw": 0.2166,
+  "dc_away": 0.1589,
+  "dc_xg_home": 1.8499,
+  "dc_xg_away": 0.8006,
+  "dc_over_2_5": 0.4942,
+  "dc_btts": 0.4621,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1325
+    0.1328
    ],
    [
     2,
     0,
-    0.121
+    0.1208
    ],
    [
     1,
     1,
-    0.1021
+    0.1024
    ],
    [
     2,
     1,
-    0.0968
+    0.0967
    ],
    [
     3,
     0,
-    0.0748
+    0.0745
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Fiorentina_Inter",
@@ -13324,45 +13324,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.1295,
-  "elo_draw": 0.2197,
-  "elo_away": 0.6509,
-  "dc_home": 0.1747,
-  "dc_draw": 0.1762,
-  "dc_away": 0.6491,
-  "dc_xg_home": 1.2311,
-  "dc_xg_away": 2.4837,
-  "dc_over_2_5": 0.717,
-  "dc_btts": 0.6474,
+  "elo_home": 0.1233,
+  "elo_draw": 0.2132,
+  "elo_away": 0.6635,
+  "dc_home": 0.1664,
+  "dc_draw": 0.1713,
+  "dc_away": 0.6623,
+  "dc_xg_home": 1.224,
+  "dc_xg_away": 2.5502,
+  "dc_over_2_5": 0.7269,
+  "dc_btts": 0.6493,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0925
+    0.0914
    ],
    [
     1,
     3,
-    0.0766
+    0.0777
    ],
    [
     0,
     2,
-    0.0751
+    0.0747
    ],
    [
     1,
     1,
-    0.0729
+    0.0702
    ],
    [
     0,
     3,
-    0.0622
+    0.0635
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Juventus_Bologna",
@@ -13379,45 +13379,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5422,
-  "elo_draw": 0.2681,
-  "elo_away": 0.1897,
-  "dc_home": 0.4974,
-  "dc_draw": 0.2589,
-  "dc_away": 0.2437,
-  "dc_xg_home": 1.469,
-  "dc_xg_away": 0.9388,
-  "dc_over_2_5": 0.4323,
-  "dc_btts": 0.4662,
+  "elo_home": 0.5283,
+  "elo_draw": 0.2733,
+  "elo_away": 0.1984,
+  "dc_home": 0.488,
+  "dc_draw": 0.2593,
+  "dc_away": 0.2526,
+  "dc_xg_home": 1.4602,
+  "dc_xg_away": 0.9673,
+  "dc_over_2_5": 0.4375,
+  "dc_btts": 0.4734,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1348
+    0.1315
    ],
    [
     1,
     1,
-    0.1216
+    0.1221
    ],
    [
     2,
     0,
-    0.0971
+    0.0941
    ],
    [
     2,
     1,
-    0.0912
+    0.091
    ],
    [
     0,
-    0,
-    0.0874
+    1,
+    0.0879
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Lazio_Napoli",
@@ -13437,19 +13437,19 @@
   "elo_home": 0.485,
   "elo_draw": 0.2876,
   "elo_away": 0.2274,
-  "dc_home": 0.4094,
-  "dc_draw": 0.2714,
-  "dc_away": 0.3193,
-  "dc_xg_home": 1.2804,
-  "dc_xg_away": 1.0952,
-  "dc_over_2_5": 0.4239,
-  "dc_btts": 0.4778,
+  "dc_home": 0.4083,
+  "dc_draw": 0.2716,
+  "dc_away": 0.3201,
+  "dc_xg_home": 1.277,
+  "dc_xg_away": 1.0959,
+  "dc_over_2_5": 0.4232,
+  "dc_btts": 0.4774,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1276
+    0.1277
    ],
    [
     1,
@@ -13459,20 +13459,20 @@
    [
     0,
     1,
-    0.1045
+    0.1048
    ],
    [
     0,
     0,
-    0.0902
+    0.0905
    ],
    [
     2,
     1,
-    0.0835
+    0.0833
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Lecce_Frosinone",
@@ -13492,13 +13492,13 @@
   "elo_home": 0.2908,
   "elo_draw": 0.3058,
   "elo_away": 0.4034,
-  "dc_home": 0.2474,
-  "dc_draw": 0.2039,
-  "dc_away": 0.5487,
-  "dc_xg_home": 1.3837,
-  "dc_xg_away": 2.1347,
-  "dc_over_2_5": 0.6825,
-  "dc_btts": 0.6589,
+  "dc_home": 0.2468,
+  "dc_draw": 0.2038,
+  "dc_away": 0.5494,
+  "dc_xg_home": 1.3816,
+  "dc_xg_away": 2.1358,
+  "dc_over_2_5": 0.6824,
+  "dc_btts": 0.6585,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
@@ -13509,25 +13509,25 @@
    [
     1,
     1,
-    0.0857
+    0.0858
    ],
    [
     0,
     2,
-    0.0675
+    0.0677
    ],
    [
     1,
     3,
-    0.0665
+    0.0666
    ],
    [
     0,
     1,
-    0.0651
+    0.0652
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Milan_Genoa",
@@ -13547,42 +13547,42 @@
   "elo_home": 0.708,
   "elo_draw": 0.1894,
   "elo_away": 0.1026,
-  "dc_home": 0.6044,
-  "dc_draw": 0.2262,
-  "dc_away": 0.1694,
-  "dc_xg_home": 1.7628,
-  "dc_xg_away": 0.8028,
-  "dc_over_2_5": 0.4729,
-  "dc_btts": 0.455,
+  "dc_home": 0.6035,
+  "dc_draw": 0.2267,
+  "dc_away": 0.1698,
+  "dc_xg_home": 1.7594,
+  "dc_xg_away": 0.8031,
+  "dc_over_2_5": 0.4721,
+  "dc_btts": 0.4548,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1378
+    0.1379
    ],
    [
     2,
     0,
-    0.1194
+    0.1193
    ],
    [
     1,
     1,
-    0.1065
+    0.1067
    ],
    [
     2,
     1,
-    0.0959
+    0.0958
    ],
    [
     0,
     0,
-    0.0746
+    0.0749
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Sassuolo_Roma",
@@ -13602,13 +13602,13 @@
   "elo_home": 0.1676,
   "elo_draw": 0.2531,
   "elo_away": 0.5793,
-  "dc_home": 0.1682,
-  "dc_draw": 0.1904,
-  "dc_away": 0.6414,
-  "dc_xg_home": 1.0376,
-  "dc_xg_away": 2.2102,
-  "dc_over_2_5": 0.63,
-  "dc_btts": 0.573,
+  "dc_home": 0.1674,
+  "dc_draw": 0.1903,
+  "dc_away": 0.6423,
+  "dc_xg_home": 1.0339,
+  "dc_xg_away": 2.2109,
+  "dc_over_2_5": 0.6294,
+  "dc_btts": 0.5719,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
@@ -13619,12 +13619,12 @@
    [
     0,
     2,
-    0.0949
+    0.0953
    ],
    [
     0,
     1,
-    0.0877
+    0.088
    ],
    [
     1,
@@ -13637,7 +13637,7 @@
     0.0726
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Udinese_Parma",
@@ -13657,13 +13657,13 @@
   "elo_home": 0.4663,
   "elo_draw": 0.2928,
   "elo_away": 0.2409,
-  "dc_home": 0.4445,
-  "dc_draw": 0.2788,
-  "dc_away": 0.2767,
-  "dc_xg_home": 1.2793,
-  "dc_xg_away": 0.9429,
-  "dc_over_2_5": 0.3832,
-  "dc_btts": 0.4379,
+  "dc_home": 0.4433,
+  "dc_draw": 0.2792,
+  "dc_away": 0.2775,
+  "dc_xg_home": 1.2754,
+  "dc_xg_away": 0.943,
+  "dc_over_2_5": 0.3822,
+  "dc_btts": 0.4373,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
@@ -13674,25 +13674,25 @@
    [
     1,
     1,
-    0.128
+    0.1281
    ],
    [
     0,
     0,
-    0.1057
+    0.1061
    ],
    [
     0,
     1,
-    0.1049
+    0.1053
    ],
    [
     2,
     0,
-    0.0887
+    0.0885
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-21_Venezia_Cagliari",
@@ -13712,42 +13712,42 @@
   "elo_home": 0.3933,
   "elo_draw": 0.3071,
   "elo_away": 0.2996,
-  "dc_home": 0.2924,
-  "dc_draw": 0.308,
-  "dc_away": 0.3997,
-  "dc_xg_home": 0.861,
-  "dc_xg_away": 1.063,
-  "dc_over_2_5": 0.3028,
-  "dc_btts": 0.3751,
+  "dc_home": 0.2915,
+  "dc_draw": 0.3081,
+  "dc_away": 0.4004,
+  "dc_xg_home": 0.8584,
+  "dc_xg_away": 1.0635,
+  "dc_over_2_5": 0.3022,
+  "dc_btts": 0.3745,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.158
+    0.1584
    ],
    [
     0,
     0,
-    0.1432
+    0.1436
    ],
    [
     1,
     1,
-    0.1309
+    0.1308
    ],
    [
     1,
     0,
-    0.1285
+    0.1284
    ],
    [
     0,
     2,
-    0.0825
+    0.0827
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Bologna_Lecce",
@@ -13764,45 +13764,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6673,
-  "elo_draw": 0.2113,
-  "elo_away": 0.1215,
-  "dc_home": 0.5949,
-  "dc_draw": 0.241,
-  "dc_away": 0.1642,
-  "dc_xg_home": 1.6217,
-  "dc_xg_away": 0.7112,
-  "dc_over_2_5": 0.4127,
-  "dc_btts": 0.4061,
+  "elo_home": 0.6796,
+  "elo_draw": 0.2048,
+  "elo_away": 0.1156,
+  "dc_home": 0.6054,
+  "dc_draw": 0.2357,
+  "dc_away": 0.159,
+  "dc_xg_home": 1.6638,
+  "dc_xg_away": 0.71,
+  "dc_over_2_5": 0.4234,
+  "dc_btts": 0.4098,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1596
+    0.1572
    ],
    [
     2,
     0,
-    0.1276
+    0.1289
    ],
    [
     1,
     1,
-    0.1096
-   ],
-   [
-    0,
-    0,
-    0.0947
+    0.1077
    ],
    [
     2,
     1,
-    0.0907
+    0.0915
+   ],
+   [
+    0,
+    0,
+    0.0908
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Cagliari_Udinese",
@@ -13822,19 +13822,19 @@
   "elo_home": 0.4344,
   "elo_draw": 0.3004,
   "elo_away": 0.2653,
-  "dc_home": 0.3917,
-  "dc_draw": 0.2765,
-  "dc_away": 0.3319,
-  "dc_xg_home": 1.2179,
-  "dc_xg_away": 1.0965,
-  "dc_over_2_5": 0.4078,
-  "dc_btts": 0.4662,
+  "dc_home": 0.3904,
+  "dc_draw": 0.2768,
+  "dc_away": 0.3328,
+  "dc_xg_home": 1.2139,
+  "dc_xg_away": 1.0969,
+  "dc_over_2_5": 0.4068,
+  "dc_btts": 0.4655,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1292
+    0.1293
    ],
    [
     1,
@@ -13844,20 +13844,20 @@
    [
     0,
     1,
-    0.1111
+    0.1115
    ],
    [
     0,
     0,
-    0.0961
+    0.0965
    ],
    [
     2,
     1,
-    0.0804
+    0.0802
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Como_Milan",
@@ -13877,19 +13877,19 @@
   "elo_home": 0.4026,
   "elo_draw": 0.3059,
   "elo_away": 0.2915,
-  "dc_home": 0.4331,
-  "dc_draw": 0.2682,
-  "dc_away": 0.2987,
-  "dc_xg_home": 1.3371,
-  "dc_xg_away": 1.0592,
-  "dc_over_2_5": 0.4293,
-  "dc_btts": 0.479,
+  "dc_home": 0.4316,
+  "dc_draw": 0.2685,
+  "dc_away": 0.2999,
+  "dc_xg_home": 1.3329,
+  "dc_xg_away": 1.0607,
+  "dc_over_2_5": 0.4286,
+  "dc_btts": 0.4787,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1263
+    0.1264
    ],
    [
     1,
@@ -13899,20 +13899,20 @@
    [
     0,
     1,
-    0.0991
+    0.0995
    ],
    [
     0,
     0,
-    0.0884
+    0.0886
    ],
    [
     2,
     1,
-    0.0862
+    0.086
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Frosinone_Napoli",
@@ -13932,19 +13932,19 @@
   "elo_home": 0.2756,
   "elo_draw": 0.3029,
   "elo_away": 0.4215,
-  "dc_home": 0.3038,
-  "dc_draw": 0.2121,
-  "dc_away": 0.4841,
-  "dc_xg_home": 1.5537,
-  "dc_xg_away": 1.9995,
-  "dc_over_2_5": 0.6889,
-  "dc_btts": 0.6799,
+  "dc_home": 0.3022,
+  "dc_draw": 0.212,
+  "dc_away": 0.4858,
+  "dc_xg_home": 1.549,
+  "dc_xg_away": 2.0028,
+  "dc_over_2_5": 0.6886,
+  "dc_btts": 0.6794,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0889
+    0.0891
    ],
    [
     1,
@@ -13953,21 +13953,21 @@
    ],
    [
     2,
-    1,
-    0.0691
+    2,
+    0.069
    ],
    [
     2,
-    2,
-    0.0691
+    1,
+    0.0689
    ],
    [
     1,
     3,
-    0.0593
+    0.0595
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Genoa_Lazio",
@@ -13987,29 +13987,29 @@
   "elo_home": 0.1986,
   "elo_draw": 0.2734,
   "elo_away": 0.5281,
-  "dc_home": 0.2319,
-  "dc_draw": 0.2492,
-  "dc_away": 0.5189,
-  "dc_xg_home": 0.9491,
-  "dc_xg_away": 1.5622,
-  "dc_over_2_5": 0.4591,
-  "dc_btts": 0.4819,
+  "dc_home": 0.2308,
+  "dc_draw": 0.249,
+  "dc_away": 0.5202,
+  "dc_xg_home": 0.9461,
+  "dc_xg_away": 1.5647,
+  "dc_over_2_5": 0.4589,
+  "dc_btts": 0.4813,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1293
+    0.1296
    ],
    [
     1,
     1,
-    0.1178
+    0.1177
    ],
    [
     0,
     2,
-    0.099
+    0.0994
    ],
    [
     1,
@@ -14019,10 +14019,10 @@
    [
     1,
     0,
-    0.0795
+    0.0793
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Inter_Atalanta",
@@ -14042,29 +14042,29 @@
   "elo_home": 0.6693,
   "elo_draw": 0.2102,
   "elo_away": 0.1205,
-  "dc_home": 0.6111,
-  "dc_draw": 0.1832,
-  "dc_away": 0.2057,
-  "dc_xg_home": 2.4478,
-  "dc_xg_away": 1.3789,
-  "dc_over_2_5": 0.7354,
-  "dc_btts": 0.6819,
+  "dc_home": 0.6095,
+  "dc_draw": 0.1838,
+  "dc_away": 0.2068,
+  "dc_xg_home": 2.4395,
+  "dc_xg_away": 1.3793,
+  "dc_over_2_5": 0.7341,
+  "dc_btts": 0.6815,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.09
+    0.0901
    ],
    [
     3,
     1,
-    0.0734
+    0.0733
    ],
    [
     1,
     1,
-    0.072
+    0.0723
    ],
    [
     2,
@@ -14074,10 +14074,10 @@
    [
     2,
     2,
-    0.062
+    0.0621
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Monza_Juventus",
@@ -14097,19 +14097,19 @@
   "elo_home": 0.2097,
   "elo_draw": 0.2793,
   "elo_away": 0.511,
-  "dc_home": 0.1967,
-  "dc_draw": 0.2126,
-  "dc_away": 0.5907,
-  "dc_xg_home": 1.0282,
-  "dc_xg_away": 1.9515,
-  "dc_over_2_5": 0.5722,
-  "dc_btts": 0.549,
+  "dc_home": 0.1959,
+  "dc_draw": 0.2125,
+  "dc_away": 0.5916,
+  "dc_xg_home": 1.0251,
+  "dc_xg_away": 1.9522,
+  "dc_over_2_5": 0.5717,
+  "dc_btts": 0.5481,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1013
+    0.1015
    ],
    [
     1,
@@ -14124,7 +14124,7 @@
    [
     0,
     2,
-    0.0967
+    0.0971
    ],
    [
     1,
@@ -14132,7 +14132,7 @@
     0.0647
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Parma_Sassuolo",
@@ -14152,13 +14152,13 @@
   "elo_home": 0.3814,
   "elo_draw": 0.3084,
   "elo_away": 0.3102,
-  "dc_home": 0.3354,
-  "dc_draw": 0.2681,
-  "dc_away": 0.3965,
-  "dc_xg_home": 1.1545,
-  "dc_xg_away": 1.2813,
-  "dc_over_2_5": 0.4396,
-  "dc_btts": 0.4919,
+  "dc_home": 0.3342,
+  "dc_draw": 0.2683,
+  "dc_away": 0.3974,
+  "dc_xg_home": 1.1508,
+  "dc_xg_away": 1.2819,
+  "dc_over_2_5": 0.4388,
+  "dc_btts": 0.4912,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -14169,7 +14169,7 @@
    [
     0,
     1,
-    0.1148
+    0.1152
    ],
    [
     1,
@@ -14179,15 +14179,15 @@
    [
     0,
     0,
-    0.0848
+    0.0851
    ],
    [
     1,
     2,
-    0.0829
+    0.083
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Roma_Venezia",
@@ -14207,42 +14207,42 @@
   "elo_home": 0.7898,
   "elo_draw": 0.1415,
   "elo_away": 0.0687,
-  "dc_home": 0.7758,
-  "dc_draw": 0.1519,
-  "dc_away": 0.0723,
-  "dc_xg_home": 2.3278,
-  "dc_xg_away": 0.5505,
-  "dc_over_2_5": 0.549,
-  "dc_btts": 0.3806,
+  "dc_home": 0.7745,
+  "dc_draw": 0.1527,
+  "dc_away": 0.0727,
+  "dc_xg_home": 2.3201,
+  "dc_xg_away": 0.5508,
+  "dc_over_2_5": 0.5472,
+  "dc_btts": 0.3804,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
     2,
     0,
-    0.1523
+    0.1525
    ],
    [
     1,
     0,
-    0.1324
+    0.1329
    ],
    [
     3,
     0,
-    0.1182
+    0.1179
    ],
    [
     2,
     1,
-    0.0839
+    0.084
    ],
    [
     1,
     1,
-    0.0706
+    0.0709
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-02-28_Torino_Fiorentina",
@@ -14259,45 +14259,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.4259,
-  "elo_draw": 0.3021,
-  "elo_away": 0.2721,
-  "dc_home": 0.3963,
-  "dc_draw": 0.2498,
-  "dc_away": 0.3539,
-  "dc_xg_home": 1.4247,
-  "dc_xg_away": 1.3317,
-  "dc_over_2_5": 0.5201,
-  "dc_btts": 0.5564,
+  "elo_home": 0.4396,
+  "elo_draw": 0.2993,
+  "elo_away": 0.2611,
+  "dc_home": 0.4053,
+  "dc_draw": 0.2479,
+  "dc_away": 0.3468,
+  "dc_xg_home": 1.4579,
+  "dc_xg_away": 1.3291,
+  "dc_over_2_5": 0.5275,
+  "dc_btts": 0.5617,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.118
+    0.1169
    ],
    [
     1,
     0,
-    0.093
+    0.0923
+   ],
+   [
+    2,
+    1,
+    0.087
    ],
    [
     0,
     1,
-    0.0871
-   ],
-   [
-    2,
-    1,
-    0.0858
+    0.0843
    ],
    [
     1,
     2,
-    0.0802
+    0.0793
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Atalanta_Torino",
@@ -14317,19 +14317,19 @@
   "elo_home": 0.6072,
   "elo_draw": 0.2407,
   "elo_away": 0.1521,
-  "dc_home": 0.5743,
-  "dc_draw": 0.2151,
-  "dc_away": 0.2106,
-  "dc_xg_home": 1.9351,
-  "dc_xg_away": 1.0823,
-  "dc_over_2_5": 0.5807,
-  "dc_btts": 0.5636,
+  "dc_home": 0.5729,
+  "dc_draw": 0.2156,
+  "dc_away": 0.2115,
+  "dc_xg_home": 1.929,
+  "dc_xg_away": 1.0829,
+  "dc_over_2_5": 0.5795,
+  "dc_btts": 0.5632,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1003
+    0.1006
    ],
    [
     2,
@@ -14339,20 +14339,20 @@
    [
     1,
     0,
-    0.0968
+    0.097
    ],
    [
     2,
     0,
-    0.0916
+    0.0915
    ],
    [
     3,
     1,
-    0.064
+    0.0637
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Fiorentina_Venezia",
@@ -14369,45 +14369,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5395,
-  "elo_draw": 0.2692,
-  "elo_away": 0.1914,
-  "dc_home": 0.5658,
-  "dc_draw": 0.2461,
-  "dc_away": 0.1881,
-  "dc_xg_home": 1.5895,
-  "dc_xg_away": 0.7913,
-  "dc_over_2_5": 0.4253,
-  "dc_btts": 0.4328,
+  "elo_home": 0.5256,
+  "elo_draw": 0.2743,
+  "elo_away": 0.2002,
+  "dc_home": 0.558,
+  "dc_draw": 0.2473,
+  "dc_away": 0.1947,
+  "dc_xg_home": 1.5805,
+  "dc_xg_away": 0.8127,
+  "dc_over_2_5": 0.4285,
+  "dc_btts": 0.4394,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1494
+    0.1468
+   ],
+   [
+    1,
+    1,
+    0.1149
    ],
    [
     2,
     0,
-    0.1168
-   ],
-   [
-    1,
-    1,
-    0.1139
+    0.1141
    ],
    [
     2,
     1,
-    0.0924
+    0.0927
    ],
    [
     0,
     0,
-    0.0901
+    0.0889
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Juventus_Roma",
@@ -14427,24 +14427,24 @@
   "elo_home": 0.3744,
   "elo_draw": 0.309,
   "elo_away": 0.3166,
-  "dc_home": 0.3534,
-  "dc_draw": 0.2587,
-  "dc_away": 0.3879,
-  "dc_xg_home": 1.2613,
-  "dc_xg_away": 1.335,
-  "dc_over_2_5": 0.4806,
-  "dc_btts": 0.5255,
+  "dc_home": 0.352,
+  "dc_draw": 0.2589,
+  "dc_away": 0.3891,
+  "dc_xg_home": 1.257,
+  "dc_xg_away": 1.3362,
+  "dc_over_2_5": 0.4799,
+  "dc_btts": 0.5248,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1229
+    0.123
    ],
    [
     0,
     1,
-    0.1021
+    0.1025
    ],
    [
     1,
@@ -14454,15 +14454,15 @@
    [
     1,
     2,
-    0.0838
+    0.0839
    ],
    [
     2,
     1,
-    0.0792
+    0.0789
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Lazio_Frosinone",
@@ -14482,12 +14482,12 @@
   "elo_home": 0.6549,
   "elo_draw": 0.2177,
   "elo_away": 0.1275,
-  "dc_home": 0.6122,
-  "dc_draw": 0.1755,
-  "dc_away": 0.2123,
-  "dc_xg_home": 2.6356,
-  "dc_xg_away": 1.538,
-  "dc_over_2_5": 0.7862,
+  "dc_home": 0.6113,
+  "dc_draw": 0.1758,
+  "dc_away": 0.2129,
+  "dc_xg_home": 2.6314,
+  "dc_xg_away": 1.5389,
+  "dc_over_2_5": 0.7858,
   "dc_btts": 0.7276,
   "dc_score": "2-1",
   "dc_top_scores": [
@@ -14499,7 +14499,7 @@
    [
     3,
     1,
-    0.0723
+    0.0722
    ],
    [
     2,
@@ -14509,7 +14509,7 @@
    [
     1,
     1,
-    0.0611
+    0.0613
    ],
    [
     3,
@@ -14517,7 +14517,7 @@
     0.0556
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Lecce_Como",
@@ -14537,34 +14537,34 @@
   "elo_home": 0.1555,
   "elo_draw": 0.2436,
   "elo_away": 0.6008,
-  "dc_home": 0.1391,
-  "dc_draw": 0.2301,
-  "dc_away": 0.6308,
-  "dc_xg_home": 0.6393,
-  "dc_xg_away": 1.6913,
-  "dc_over_2_5": 0.4121,
-  "dc_btts": 0.3831,
+  "dc_home": 0.1387,
+  "dc_draw": 0.2299,
+  "dc_away": 0.6314,
+  "dc_xg_home": 0.6379,
+  "dc_xg_away": 1.6921,
+  "dc_over_2_5": 0.4119,
+  "dc_btts": 0.3826,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1666
+    0.1668
    ],
    [
     0,
     2,
-    0.1391
+    0.1393
    ],
    [
     1,
     1,
-    0.103
+    0.1028
    ],
    [
     0,
     0,
-    0.095
+    0.0951
    ],
    [
     1,
@@ -14572,7 +14572,7 @@
     0.0889
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Milan_Cagliari",
@@ -14592,42 +14592,42 @@
   "elo_home": 0.7438,
   "elo_draw": 0.169,
   "elo_away": 0.0872,
-  "dc_home": 0.6318,
-  "dc_draw": 0.2196,
-  "dc_away": 0.1486,
-  "dc_xg_home": 1.8022,
-  "dc_xg_away": 0.7309,
-  "dc_over_2_5": 0.4647,
-  "dc_btts": 0.4308,
+  "dc_home": 0.6307,
+  "dc_draw": 0.2202,
+  "dc_away": 0.1491,
+  "dc_xg_home": 1.7977,
+  "dc_xg_away": 0.7313,
+  "dc_over_2_5": 0.4636,
+  "dc_btts": 0.4306,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1453
+    0.1455
    ],
    [
     2,
     0,
-    0.129
+    0.1288
    ],
    [
     1,
     1,
-    0.1024
+    0.1027
    ],
    [
     2,
     1,
-    0.0943
+    0.0942
    ],
    [
-    3,
     0,
-    0.0775
+    0,
+    0.0776
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Monza_Genoa",
@@ -14647,42 +14647,42 @@
   "elo_home": 0.4176,
   "elo_draw": 0.3036,
   "elo_away": 0.2788,
-  "dc_home": 0.3829,
-  "dc_draw": 0.2513,
-  "dc_away": 0.3658,
-  "dc_xg_home": 1.3848,
-  "dc_xg_away": 1.3476,
-  "dc_over_2_5": 0.5143,
-  "dc_btts": 0.5523,
+  "dc_home": 0.3817,
+  "dc_draw": 0.2515,
+  "dc_away": 0.3668,
+  "dc_xg_home": 1.3807,
+  "dc_xg_away": 1.3482,
+  "dc_over_2_5": 0.5134,
+  "dc_btts": 0.5517,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1189
+    0.119
    ],
    [
     1,
     0,
-    0.0926
+    0.0927
    ],
    [
     0,
     1,
-    0.0902
+    0.0905
    ],
    [
     2,
     1,
-    0.0841
+    0.0839
    ],
    [
     1,
     2,
-    0.0818
+    0.0819
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Napoli_Parma",
@@ -14702,34 +14702,34 @@
   "elo_home": 0.7252,
   "elo_draw": 0.1797,
   "elo_away": 0.0951,
-  "dc_home": 0.624,
-  "dc_draw": 0.2396,
-  "dc_away": 0.1365,
-  "dc_xg_home": 1.6101,
-  "dc_xg_away": 0.5934,
-  "dc_over_2_5": 0.3782,
-  "dc_btts": 0.3559,
+  "dc_home": 0.6228,
+  "dc_draw": 0.2402,
+  "dc_away": 0.137,
+  "dc_xg_home": 1.6057,
+  "dc_xg_away": 0.5936,
+  "dc_over_2_5": 0.3771,
+  "dc_btts": 0.3556,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.18
+    0.1802
    ],
    [
     2,
     0,
-    0.1431
+    0.1429
    ],
    [
     0,
     0,
-    0.1082
+    0.1087
    ],
    [
     1,
     1,
-    0.1033
+    0.1035
    ],
    [
     2,
@@ -14737,7 +14737,7 @@
     0.0849
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Sassuolo_Bologna",
@@ -14754,45 +14754,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.2849,
-  "elo_draw": 0.3048,
-  "elo_away": 0.4103,
-  "dc_home": 0.2987,
-  "dc_draw": 0.2455,
-  "dc_away": 0.4558,
-  "dc_xg_home": 1.2084,
-  "dc_xg_away": 1.5543,
-  "dc_over_2_5": 0.5216,
-  "dc_btts": 0.5507,
+  "elo_home": 0.2737,
+  "elo_draw": 0.3024,
+  "elo_away": 0.4239,
+  "dc_home": 0.2889,
+  "dc_draw": 0.2422,
+  "dc_away": 0.4688,
+  "dc_xg_home": 1.201,
+  "dc_xg_away": 1.6004,
+  "dc_over_2_5": 0.5309,
+  "dc_btts": 0.5556,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1161
+    0.1143
    ],
    [
     0,
     1,
-    0.1006
+    0.0996
    ],
    [
     1,
     2,
-    0.0921
-   ],
-   [
-    1,
-    0,
-    0.0787
+    0.0934
    ],
    [
     0,
     2,
-    0.0762
+    0.0778
+   ],
+   [
+    1,
+    0,
+    0.0753
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-07_Udinese_Inter",
@@ -14812,34 +14812,34 @@
   "elo_home": 0.103,
   "elo_draw": 0.1899,
   "elo_away": 0.7071,
-  "dc_home": 0.1319,
-  "dc_draw": 0.1572,
-  "dc_away": 0.7109,
-  "dc_xg_home": 1.0755,
+  "dc_home": 0.1313,
+  "dc_draw": 0.157,
+  "dc_away": 0.7117,
+  "dc_xg_home": 1.0717,
   "dc_xg_away": 2.6538,
-  "dc_over_2_5": 0.7195,
-  "dc_btts": 0.6111,
+  "dc_over_2_5": 0.7188,
+  "dc_btts": 0.6099,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0909
+    0.091
    ],
    [
     0,
     2,
-    0.0846
+    0.0849
    ],
    [
     1,
     3,
-    0.0804
+    0.0805
    ],
    [
     0,
     3,
-    0.0748
+    0.0751
    ],
    [
     1,
@@ -14847,7 +14847,7 @@
     0.0671
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Bologna_Napoli",
@@ -14864,45 +14864,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3475,
-  "elo_draw": 0.3101,
-  "elo_away": 0.3424,
-  "dc_home": 0.3241,
-  "dc_draw": 0.2843,
-  "dc_away": 0.3915,
-  "dc_xg_home": 1.0363,
-  "dc_xg_away": 1.1706,
-  "dc_over_2_5": 0.3791,
-  "dc_btts": 0.4423,
-  "dc_score": "0-1",
+  "elo_home": 0.3602,
+  "elo_draw": 0.3098,
+  "elo_away": 0.3299,
+  "dc_home": 0.3324,
+  "dc_draw": 0.2828,
+  "dc_away": 0.3848,
+  "dc_xg_home": 1.0633,
+  "dc_xg_away": 1.1681,
+  "dc_over_2_5": 0.3857,
+  "dc_btts": 0.4483,
+  "dc_score": "1-1",
   "dc_top_scores": [
    [
-    0,
-    1,
-    0.1316
-   ],
-   [
     1,
     1,
-    0.1307
-   ],
-   [
-    1,
-    0,
-    0.1168
+    0.1306
    ],
    [
     0,
+    1,
+    0.1282
+   ],
+   [
+    1,
     0,
-    0.1073
+    0.1169
+   ],
+   [
+    0,
+    0,
+    0.1046
    ],
    [
     1,
     2,
-    0.0781
+    0.0779
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Cagliari_Fiorentina",
@@ -14919,45 +14919,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3723,
-  "elo_draw": 0.3092,
-  "elo_away": 0.3185,
-  "dc_home": 0.3366,
-  "dc_draw": 0.271,
-  "dc_away": 0.3925,
-  "dc_xg_home": 1.1399,
-  "dc_xg_away": 1.2552,
-  "dc_over_2_5": 0.429,
-  "dc_btts": 0.4836,
+  "elo_home": 0.3854,
+  "elo_draw": 0.308,
+  "elo_away": 0.3065,
+  "dc_home": 0.3443,
+  "dc_draw": 0.2696,
+  "dc_away": 0.386,
+  "dc_xg_home": 1.1664,
+  "dc_xg_away": 1.2527,
+  "dc_over_2_5": 0.4353,
+  "dc_btts": 0.4891,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1277
+    0.1274
    ],
    [
     0,
     1,
-    0.1171
+    0.1142
    ],
    [
     1,
     0,
-    0.1066
+    0.1065
    ],
    [
     0,
     0,
-    0.0885
+    0.0863
    ],
    [
     1,
     2,
-    0.0819
+    0.0815
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Como_Udinese",
@@ -14977,29 +14977,29 @@
   "elo_home": 0.7189,
   "elo_draw": 0.1833,
   "elo_away": 0.0978,
-  "dc_home": 0.664,
-  "dc_draw": 0.2024,
-  "dc_away": 0.1336,
-  "dc_xg_home": 1.9561,
-  "dc_xg_away": 0.734,
-  "dc_over_2_5": 0.5039,
-  "dc_btts": 0.4445,
+  "dc_home": 0.6625,
+  "dc_draw": 0.2031,
+  "dc_away": 0.1343,
+  "dc_xg_home": 1.9495,
+  "dc_xg_away": 0.7345,
+  "dc_over_2_5": 0.5024,
+  "dc_btts": 0.4442,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1348
+    0.1352
    ],
    [
     2,
     0,
-    0.1299
+    0.1298
    ],
    [
     1,
     1,
-    0.0954
+    0.0958
    ],
    [
     2,
@@ -15009,10 +15009,10 @@
    [
     3,
     0,
-    0.0847
+    0.0843
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Frosinone_Monza",
@@ -15032,29 +15032,29 @@
   "elo_home": 0.5059,
   "elo_draw": 0.281,
   "elo_away": 0.213,
-  "dc_home": 0.595,
-  "dc_draw": 0.1705,
-  "dc_away": 0.2345,
-  "dc_xg_home": 2.8331,
-  "dc_xg_away": 1.8009,
-  "dc_over_2_5": 0.8409,
-  "dc_btts": 0.7847,
+  "dc_home": 0.5932,
+  "dc_draw": 0.1709,
+  "dc_away": 0.2359,
+  "dc_xg_home": 2.8244,
+  "dc_xg_away": 1.8028,
+  "dc_over_2_5": 0.8402,
+  "dc_btts": 0.7846,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0702
+    0.0704
    ],
    [
     3,
     1,
-    0.0663
+    0.0662
    ],
    [
     2,
     2,
-    0.0632
+    0.0634
    ],
    [
     3,
@@ -15064,10 +15064,10 @@
    [
     1,
     1,
-    0.0485
+    0.0488
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Genoa_Roma",
@@ -15087,29 +15087,29 @@
   "elo_home": 0.1813,
   "elo_draw": 0.2627,
   "elo_away": 0.556,
-  "dc_home": 0.1808,
-  "dc_draw": 0.224,
-  "dc_away": 0.5951,
-  "dc_xg_home": 0.871,
-  "dc_xg_away": 1.798,
-  "dc_over_2_5": 0.4987,
-  "dc_btts": 0.4829,
+  "dc_home": 0.1799,
+  "dc_draw": 0.2238,
+  "dc_away": 0.5962,
+  "dc_xg_home": 0.8681,
+  "dc_xg_away": 1.7997,
+  "dc_over_2_5": 0.4985,
+  "dc_btts": 0.4821,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1269
+    0.1272
    ],
    [
     0,
     2,
-    0.1121
+    0.1124
    ],
    [
     1,
     1,
-    0.1063
+    0.1062
    ],
    [
     1,
@@ -15119,10 +15119,10 @@
    [
     0,
     3,
-    0.0672
+    0.0674
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Lazio_Juventus",
@@ -15142,19 +15142,19 @@
   "elo_home": 0.4673,
   "elo_draw": 0.2925,
   "elo_away": 0.2401,
-  "dc_home": 0.3959,
-  "dc_draw": 0.2625,
-  "dc_away": 0.3416,
-  "dc_xg_home": 1.3211,
-  "dc_xg_away": 1.2066,
-  "dc_over_2_5": 0.4633,
-  "dc_btts": 0.5112,
+  "dc_home": 0.3951,
+  "dc_draw": 0.2627,
+  "dc_away": 0.3423,
+  "dc_xg_home": 1.3184,
+  "dc_xg_away": 1.2071,
+  "dc_over_2_5": 0.4627,
+  "dc_btts": 0.5108,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1246
+    0.1247
    ],
    [
     1,
@@ -15164,20 +15164,20 @@
    [
     0,
     1,
-    0.099
+    0.0992
    ],
    [
     2,
     1,
-    0.0841
+    0.0839
    ],
    [
     0,
     0,
-    0.0772
+    0.0774
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Milan_Sassuolo",
@@ -15197,42 +15197,42 @@
   "elo_home": 0.7273,
   "elo_draw": 0.1785,
   "elo_away": 0.0942,
-  "dc_home": 0.6519,
-  "dc_draw": 0.1911,
-  "dc_away": 0.157,
-  "dc_xg_home": 2.1669,
-  "dc_xg_away": 0.9563,
-  "dc_over_2_5": 0.6038,
-  "dc_btts": 0.5433,
+  "dc_home": 0.6508,
+  "dc_draw": 0.1916,
+  "dc_away": 0.1576,
+  "dc_xg_home": 2.1613,
+  "dc_xg_away": 0.9565,
+  "dc_over_2_5": 0.6027,
+  "dc_btts": 0.5429,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
     2,
     0,
-    0.1033
+    0.1034
    ],
    [
     2,
     1,
-    0.0988
+    0.0989
    ],
    [
     1,
     0,
-    0.0973
+    0.0975
    ],
    [
     1,
     1,
-    0.0893
+    0.0896
    ],
    [
     3,
     0,
-    0.0746
+    0.0745
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Parma_Lecce",
@@ -15252,24 +15252,24 @@
   "elo_home": 0.4561,
   "elo_draw": 0.2954,
   "elo_away": 0.2485,
-  "dc_home": 0.3984,
-  "dc_draw": 0.3088,
-  "dc_away": 0.2928,
-  "dc_xg_home": 1.0576,
-  "dc_xg_away": 0.8589,
-  "dc_over_2_5": 0.3007,
-  "dc_btts": 0.3734,
+  "dc_home": 0.3971,
+  "dc_draw": 0.3091,
+  "dc_away": 0.2938,
+  "dc_xg_home": 1.0542,
+  "dc_xg_away": 0.86,
+  "dc_over_2_5": 0.3001,
+  "dc_btts": 0.3731,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1584
+    0.1582
    ],
    [
     0,
     0,
-    0.1443
+    0.1447
    ],
    [
     1,
@@ -15279,15 +15279,15 @@
    [
     0,
     1,
-    0.1291
+    0.1296
    ],
    [
     2,
     0,
-    0.0823
+    0.0819
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Torino_Inter",
@@ -15307,13 +15307,13 @@
   "elo_home": 0.1258,
   "elo_draw": 0.2159,
   "elo_away": 0.6583,
-  "dc_home": 0.1607,
-  "dc_draw": 0.1716,
-  "dc_away": 0.6677,
-  "dc_xg_home": 1.172,
-  "dc_xg_away": 2.5175,
-  "dc_over_2_5": 0.7128,
-  "dc_btts": 0.633,
+  "dc_home": 0.16,
+  "dc_draw": 0.1714,
+  "dc_away": 0.6687,
+  "dc_xg_home": 1.1682,
+  "dc_xg_away": 2.5182,
+  "dc_over_2_5": 0.7122,
+  "dc_btts": 0.632,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
@@ -15324,7 +15324,7 @@
    [
     0,
     2,
-    0.0792
+    0.0795
    ],
    [
     1,
@@ -15339,10 +15339,10 @@
    [
     0,
     3,
-    0.0664
+    0.0667
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-14_Venezia_Atalanta",
@@ -15362,29 +15362,29 @@
   "elo_home": 0.2044,
   "elo_draw": 0.2766,
   "elo_away": 0.519,
-  "dc_home": 0.1621,
-  "dc_draw": 0.2236,
-  "dc_away": 0.6143,
-  "dc_xg_home": 0.7798,
-  "dc_xg_away": 1.7804,
-  "dc_over_2_5": 0.4716,
-  "dc_btts": 0.448,
+  "dc_home": 0.1614,
+  "dc_draw": 0.2235,
+  "dc_away": 0.615,
+  "dc_xg_home": 0.7774,
+  "dc_xg_away": 1.781,
+  "dc_over_2_5": 0.4711,
+  "dc_btts": 0.4472,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1398
+    0.1401
    ],
    [
     0,
     2,
-    0.1225
+    0.1228
    ],
    [
     1,
     1,
-    0.1051
+    0.105
    ],
    [
     1,
@@ -15394,10 +15394,10 @@
    [
     0,
     0,
-    0.075
+    0.0752
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Atalanta_Milan",
@@ -15417,42 +15417,42 @@
   "elo_home": 0.3379,
   "elo_draw": 0.3101,
   "elo_away": 0.352,
-  "dc_home": 0.3681,
-  "dc_draw": 0.2464,
-  "dc_away": 0.3855,
-  "dc_xg_home": 1.3944,
-  "dc_xg_away": 1.4331,
-  "dc_over_2_5": 0.5371,
-  "dc_btts": 0.5701,
+  "dc_home": 0.3666,
+  "dc_draw": 0.2466,
+  "dc_away": 0.3868,
+  "dc_xg_home": 1.3899,
+  "dc_xg_away": 1.4346,
+  "dc_over_2_5": 0.5364,
+  "dc_btts": 0.5696,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1158
+    0.1159
    ],
    [
     0,
     1,
-    0.0872
+    0.0876
    ],
    [
     1,
     0,
-    0.085
+    0.0849
    ],
    [
     1,
     2,
-    0.0847
+    0.0849
    ],
    [
     2,
     1,
-    0.0824
+    0.0822
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Fiorentina_Genoa",
@@ -15469,45 +15469,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.4528,
-  "elo_draw": 0.2963,
-  "elo_away": 0.251,
-  "dc_home": 0.4404,
-  "dc_draw": 0.2613,
-  "dc_away": 0.2983,
-  "dc_xg_home": 1.3984,
-  "dc_xg_away": 1.0991,
-  "dc_over_2_5": 0.4555,
-  "dc_btts": 0.4995,
+  "elo_home": 0.4389,
+  "elo_draw": 0.2994,
+  "elo_away": 0.2616,
+  "dc_home": 0.4318,
+  "dc_draw": 0.2607,
+  "dc_away": 0.3074,
+  "dc_xg_home": 1.3914,
+  "dc_xg_away": 1.1287,
+  "dc_over_2_5": 0.4613,
+  "dc_btts": 0.5057,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1238
+    0.1237
    ],
    [
     1,
     0,
-    0.1177
+    0.1146
    ],
    [
     0,
     1,
-    0.0931
+    0.0934
    ],
    [
     2,
     1,
-    0.0884
+    0.0879
    ],
    [
     2,
     0,
-    0.0805
+    0.0779
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Inter_Frosinone",
@@ -15527,19 +15527,19 @@
   "elo_home": 0.7733,
   "elo_draw": 0.1515,
   "elo_away": 0.0752,
-  "dc_home": 0.7716,
-  "dc_draw": 0.1124,
-  "dc_away": 0.116,
-  "dc_xg_home": 3.9156,
-  "dc_xg_away": 1.6689,
-  "dc_over_2_5": 0.9165,
+  "dc_home": 0.7705,
+  "dc_draw": 0.1129,
+  "dc_away": 0.1166,
+  "dc_xg_home": 3.9065,
+  "dc_xg_away": 1.6696,
+  "dc_over_2_5": 0.916,
   "dc_btts": 0.7948,
   "dc_score": "3-1",
   "dc_top_scores": [
    [
     3,
     1,
-    0.0629
+    0.063
    ],
    [
     4,
@@ -15549,20 +15549,20 @@
    [
     3,
     2,
-    0.0525
+    0.0526
    ],
    [
     4,
     2,
-    0.0514
+    0.0513
    ],
    [
-    5,
+    2,
     1,
-    0.0482
+    0.0484
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Juventus_Como",
@@ -15582,42 +15582,42 @@
   "elo_home": 0.4269,
   "elo_draw": 0.3019,
   "elo_away": 0.2713,
-  "dc_home": 0.371,
-  "dc_draw": 0.28,
-  "dc_away": 0.3491,
-  "dc_xg_home": 1.1593,
-  "dc_xg_away": 1.1152,
-  "dc_over_2_5": 0.3972,
-  "dc_btts": 0.4585,
+  "dc_home": 0.3697,
+  "dc_draw": 0.2802,
+  "dc_away": 0.3501,
+  "dc_xg_home": 1.1559,
+  "dc_xg_away": 1.1164,
+  "dc_over_2_5": 0.3966,
+  "dc_btts": 0.4581,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1302
+    0.1303
    ],
    [
     1,
     0,
-    0.122
+    0.1219
    ],
    [
     0,
     1,
-    0.1175
+    0.1178
    ],
    [
     0,
     0,
-    0.1001
+    0.1003
    ],
    [
     2,
     1,
-    0.0771
+    0.0769
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Monza_Bologna",
@@ -15634,45 +15634,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.2908,
-  "elo_draw": 0.3058,
-  "elo_away": 0.4034,
-  "dc_home": 0.2791,
-  "dc_draw": 0.2377,
-  "dc_away": 0.4832,
-  "dc_xg_home": 1.2009,
-  "dc_xg_away": 1.659,
-  "dc_over_2_5": 0.5447,
-  "dc_btts": 0.5636,
+  "elo_home": 0.2794,
+  "elo_draw": 0.3037,
+  "elo_away": 0.417,
+  "dc_home": 0.2692,
+  "dc_draw": 0.2341,
+  "dc_away": 0.4967,
+  "dc_xg_home": 1.1933,
+  "dc_xg_away": 1.7084,
+  "dc_over_2_5": 0.5544,
+  "dc_btts": 0.5682,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1117
+    0.1097
    ],
    [
     0,
     1,
-    0.0974
+    0.0962
    ],
    [
     1,
     2,
-    0.0947
+    0.0957
    ],
    [
     0,
     2,
-    0.0788
+    0.0802
    ],
    [
     1,
     0,
-    0.0712
+    0.0679
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Napoli_Venezia",
@@ -15692,42 +15692,42 @@
   "elo_home": 0.7321,
   "elo_draw": 0.1758,
   "elo_away": 0.0921,
-  "dc_home": 0.6728,
-  "dc_draw": 0.218,
-  "dc_away": 0.1092,
-  "dc_xg_home": 1.7477,
-  "dc_xg_away": 0.5321,
-  "dc_over_2_5": 0.3986,
-  "dc_btts": 0.3388,
+  "dc_home": 0.6715,
+  "dc_draw": 0.2188,
+  "dc_away": 0.1097,
+  "dc_xg_home": 1.7423,
+  "dc_xg_away": 0.5324,
+  "dc_over_2_5": 0.3972,
+  "dc_btts": 0.3385,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1808
+    0.1811
    ],
    [
     2,
     0,
-    0.1562
+    0.1561
    ],
    [
     0,
     0,
-    0.1003
+    0.1009
    ],
    [
     1,
     1,
-    0.0932
+    0.0934
    ],
    [
     3,
     0,
-    0.091
+    0.0906
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Parma_Lazio",
@@ -15747,29 +15747,29 @@
   "elo_home": 0.1534,
   "elo_draw": 0.2419,
   "elo_away": 0.6047,
-  "dc_home": 0.1749,
-  "dc_draw": 0.2401,
-  "dc_away": 0.5849,
-  "dc_xg_home": 0.762,
-  "dc_xg_away": 1.636,
-  "dc_over_2_5": 0.4298,
-  "dc_btts": 0.427,
+  "dc_home": 0.1741,
+  "dc_draw": 0.2399,
+  "dc_away": 0.586,
+  "dc_xg_home": 0.7596,
+  "dc_xg_away": 1.638,
+  "dc_over_2_5": 0.4296,
+  "dc_btts": 0.4264,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1511
+    0.1513
    ],
    [
     0,
     2,
-    0.1216
+    0.122
    ],
    [
     1,
     1,
-    0.111
+    0.1108
    ],
    [
     1,
@@ -15779,10 +15779,10 @@
    [
     0,
     0,
-    0.0885
+    0.0886
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Roma_Lecce",
@@ -15802,13 +15802,13 @@
   "elo_home": 0.7988,
   "elo_draw": 0.1359,
   "elo_away": 0.0653,
-  "dc_home": 0.7583,
-  "dc_draw": 0.1586,
-  "dc_away": 0.0831,
-  "dc_xg_home": 2.3061,
-  "dc_xg_away": 0.6107,
-  "dc_over_2_5": 0.5579,
-  "dc_btts": 0.4099,
+  "dc_home": 0.7569,
+  "dc_draw": 0.1594,
+  "dc_away": 0.0837,
+  "dc_xg_home": 2.2985,
+  "dc_xg_away": 0.6112,
+  "dc_over_2_5": 0.5563,
+  "dc_btts": 0.4098,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -15819,25 +15819,25 @@
    [
     1,
     0,
-    0.1264
+    0.1268
    ],
    [
     3,
     0,
-    0.1106
+    0.1103
    ],
    [
     2,
     1,
-    0.0879
+    0.088
    ],
    [
     1,
     1,
-    0.0746
+    0.075
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Sassuolo_Cagliari",
@@ -15857,42 +15857,42 @@
   "elo_home": 0.4549,
   "elo_draw": 0.2957,
   "elo_away": 0.2494,
-  "dc_home": 0.4359,
-  "dc_draw": 0.2573,
-  "dc_away": 0.3069,
-  "dc_xg_home": 1.4247,
-  "dc_xg_away": 1.1496,
-  "dc_over_2_5": 0.4751,
-  "dc_btts": 0.5163,
+  "dc_home": 0.4345,
+  "dc_draw": 0.2576,
+  "dc_away": 0.3079,
+  "dc_xg_home": 1.4199,
+  "dc_xg_away": 1.1501,
+  "dc_over_2_5": 0.474,
+  "dc_btts": 0.5156,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1222
+    0.1224
    ],
    [
     1,
     0,
-    0.1112
+    0.1113
    ],
    [
     0,
     1,
-    0.0902
+    0.0906
    ],
    [
     2,
     1,
-    0.0889
+    0.0887
    ],
    [
     2,
     0,
-    0.0773
+    0.0772
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-03-21_Udinese_Torino",
@@ -15912,42 +15912,42 @@
   "elo_home": 0.3795,
   "elo_draw": 0.3086,
   "elo_away": 0.3119,
-  "dc_home": 0.3698,
-  "dc_draw": 0.2552,
-  "dc_away": 0.375,
-  "dc_xg_home": 1.3251,
-  "dc_xg_away": 1.3365,
-  "dc_over_2_5": 0.4969,
-  "dc_btts": 0.5387,
+  "dc_home": 0.3685,
+  "dc_draw": 0.2554,
+  "dc_away": 0.376,
+  "dc_xg_home": 1.3208,
+  "dc_xg_away": 1.3369,
+  "dc_over_2_5": 0.496,
+  "dc_btts": 0.538,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1211
+    0.1212
    ],
    [
     0,
     1,
-    0.0959
+    0.0963
    ],
    [
     1,
     0,
-    0.0951
+    0.0952
    ],
    [
     1,
     2,
-    0.0826
+    0.0828
    ],
    [
     2,
     1,
-    0.0819
+    0.0818
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Cagliari_Napoli",
@@ -15967,42 +15967,42 @@
   "elo_home": 0.2027,
   "elo_draw": 0.2757,
   "elo_away": 0.5216,
-  "dc_home": 0.2106,
-  "dc_draw": 0.2722,
-  "dc_away": 0.5172,
-  "dc_xg_home": 0.7665,
-  "dc_xg_away": 1.3801,
-  "dc_over_2_5": 0.3629,
-  "dc_btts": 0.3981,
+  "dc_home": 0.2098,
+  "dc_draw": 0.2721,
+  "dc_away": 0.5181,
+  "dc_xg_home": 0.7641,
+  "dc_xg_away": 1.381,
+  "dc_over_2_5": 0.3625,
+  "dc_btts": 0.3974,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1639
+    0.1642
    ],
    [
     1,
     1,
-    0.1211
+    0.121
    ],
    [
     0,
     0,
-    0.1143
+    0.1145
    ],
    [
     0,
     2,
-    0.1113
+    0.1116
    ],
    [
     1,
     0,
-    0.0922
+    0.092
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Como_Fiorentina",
@@ -16019,45 +16019,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6639,
-  "elo_draw": 0.213,
-  "elo_away": 0.1231,
-  "dc_home": 0.6102,
-  "dc_draw": 0.2198,
-  "dc_away": 0.1699,
-  "dc_xg_home": 1.8307,
-  "dc_xg_away": 0.8402,
-  "dc_over_2_5": 0.4992,
-  "dc_btts": 0.4751,
+  "elo_home": 0.6763,
+  "elo_draw": 0.2066,
+  "elo_away": 0.1172,
+  "dc_home": 0.62,
+  "dc_draw": 0.2153,
+  "dc_away": 0.1647,
+  "dc_xg_home": 1.8734,
+  "dc_xg_away": 0.8388,
+  "dc_over_2_5": 0.5093,
+  "dc_btts": 0.4784,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1289
+    0.1265
    ],
    [
     2,
     0,
-    0.1159
+    0.1165
    ],
    [
     1,
     1,
-    0.1042
+    0.1022
    ],
    [
     2,
     1,
-    0.0974
+    0.0977
    ],
    [
     3,
     0,
-    0.0708
+    0.0728
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Frosinone_Udinese",
@@ -16077,34 +16077,34 @@
   "elo_home": 0.5347,
   "elo_draw": 0.2709,
   "elo_away": 0.1944,
-  "dc_home": 0.5715,
-  "dc_draw": 0.1861,
-  "dc_away": 0.2424,
-  "dc_xg_home": 2.4689,
-  "dc_xg_away": 1.5887,
-  "dc_over_2_5": 0.7702,
-  "dc_btts": 0.727,
+  "dc_home": 0.5695,
+  "dc_draw": 0.1866,
+  "dc_away": 0.2438,
+  "dc_xg_home": 2.4608,
+  "dc_xg_away": 1.5909,
+  "dc_over_2_5": 0.7693,
+  "dc_btts": 0.7269,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0837
+    0.0838
    ],
    [
     3,
     1,
-    0.0689
-   ],
-   [
-    2,
-    2,
-    0.0665
+    0.0687
    ],
    [
     1,
     1,
-    0.0664
+    0.0667
+   ],
+   [
+    2,
+    2,
+    0.0666
    ],
    [
     3,
@@ -16112,7 +16112,7 @@
     0.0547
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Genoa_Inter",
@@ -16132,13 +16132,13 @@
   "elo_home": 0.1211,
   "elo_draw": 0.2109,
   "elo_away": 0.668,
-  "dc_home": 0.1551,
-  "dc_draw": 0.1809,
-  "dc_away": 0.664,
-  "dc_xg_home": 1.0299,
-  "dc_xg_away": 2.3209,
-  "dc_over_2_5": 0.6507,
-  "dc_btts": 0.5781,
+  "dc_home": 0.1543,
+  "dc_draw": 0.1806,
+  "dc_away": 0.6651,
+  "dc_xg_home": 1.0264,
+  "dc_xg_away": 2.3229,
+  "dc_over_2_5": 0.6504,
+  "dc_btts": 0.5771,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
@@ -16149,25 +16149,25 @@
    [
     0,
     2,
-    0.0944
+    0.0947
    ],
    [
     0,
     1,
-    0.0831
+    0.0833
    ],
    [
     1,
     1,
-    0.0821
+    0.082
    ],
    [
     1,
     3,
-    0.0752
+    0.0753
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Lecce_Lazio",
@@ -16187,29 +16187,29 @@
   "elo_home": 0.1421,
   "elo_draw": 0.2319,
   "elo_away": 0.626,
-  "dc_home": 0.1594,
-  "dc_draw": 0.2255,
-  "dc_away": 0.6151,
-  "dc_xg_home": 0.7579,
-  "dc_xg_away": 1.7591,
+  "dc_home": 0.1588,
+  "dc_draw": 0.2252,
+  "dc_away": 0.616,
+  "dc_xg_home": 0.756,
+  "dc_xg_away": 1.7608,
   "dc_over_2_5": 0.4605,
-  "dc_btts": 0.4376,
+  "dc_btts": 0.437,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1442
+    0.1444
    ],
    [
     0,
     2,
-    0.1249
+    0.1251
    ],
    [
     1,
     1,
-    0.1054
+    0.1052
    ],
    [
     1,
@@ -16222,7 +16222,7 @@
     0.0785
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Milan_Monza",
@@ -16242,13 +16242,13 @@
   "elo_home": 0.7216,
   "elo_draw": 0.1818,
   "elo_away": 0.0966,
-  "dc_home": 0.6806,
-  "dc_draw": 0.1781,
-  "dc_away": 0.1413,
-  "dc_xg_home": 2.3129,
+  "dc_home": 0.6795,
+  "dc_draw": 0.1786,
+  "dc_away": 0.1419,
+  "dc_xg_home": 2.3071,
   "dc_xg_away": 0.9503,
-  "dc_over_2_5": 0.6331,
-  "dc_btts": 0.5509,
+  "dc_over_2_5": 0.6319,
+  "dc_btts": 0.5506,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -16264,20 +16264,20 @@
    [
     1,
     0,
-    0.0903
+    0.0905
    ],
    [
     1,
     1,
-    0.0824
+    0.0826
    ],
    [
     3,
     0,
-    0.0789
+    0.0788
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Roma_Bologna",
@@ -16294,45 +16294,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6027,
-  "elo_draw": 0.2428,
-  "elo_away": 0.1545,
-  "dc_home": 0.5725,
-  "dc_draw": 0.2276,
-  "dc_away": 0.1999,
-  "dc_xg_home": 1.7759,
-  "dc_xg_away": 0.9414,
-  "dc_over_2_5": 0.5106,
-  "dc_btts": 0.5044,
+  "elo_home": 0.5893,
+  "elo_draw": 0.2488,
+  "elo_away": 0.1619,
+  "dc_home": 0.5632,
+  "dc_draw": 0.229,
+  "dc_away": 0.2078,
+  "dc_xg_home": 1.7652,
+  "dc_xg_away": 0.9693,
+  "dc_over_2_5": 0.5148,
+  "dc_btts": 0.5121,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1196
+    0.1169
    ],
    [
     1,
     1,
-    0.1081
+    0.1088
    ],
    [
     2,
     0,
-    0.1042
+    0.1012
    ],
    [
     2,
     1,
-    0.0981
+    0.098
    ],
    [
     0,
     1,
-    0.0645
+    0.0652
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Sassuolo_Atalanta",
@@ -16352,42 +16352,42 @@
   "elo_home": 0.2486,
   "elo_draw": 0.2955,
   "elo_away": 0.456,
-  "dc_home": 0.2578,
+  "dc_home": 0.2568,
   "dc_draw": 0.2176,
-  "dc_away": 0.5245,
-  "dc_xg_home": 1.2904,
-  "dc_xg_away": 1.9254,
-  "dc_over_2_5": 0.6234,
-  "dc_btts": 0.6171,
+  "dc_away": 0.5257,
+  "dc_xg_home": 1.286,
+  "dc_xg_away": 1.9261,
+  "dc_over_2_5": 0.6226,
+  "dc_btts": 0.6161,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.0976
+    0.0977
    ],
    [
     1,
     2,
-    0.096
+    0.0961
    ],
    [
     0,
     1,
-    0.0793
+    0.0796
    ],
    [
     0,
     2,
-    0.0744
+    0.0747
    ],
    [
     2,
     1,
-    0.0643
+    0.0641
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Torino_Juventus",
@@ -16407,19 +16407,19 @@
   "elo_home": 0.2285,
   "elo_draw": 0.288,
   "elo_away": 0.4834,
-  "dc_home": 0.2341,
+  "dc_home": 0.2334,
   "dc_draw": 0.2438,
-  "dc_away": 0.522,
-  "dc_xg_home": 0.9885,
-  "dc_xg_away": 1.6133,
-  "dc_over_2_5": 0.482,
-  "dc_btts": 0.5003,
+  "dc_away": 0.5228,
+  "dc_xg_home": 0.986,
+  "dc_xg_away": 1.6139,
+  "dc_over_2_5": 0.4816,
+  "dc_btts": 0.4997,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1221
+    0.1223
    ],
    [
     1,
@@ -16429,7 +16429,7 @@
    [
     0,
     2,
-    0.0965
+    0.0967
    ],
    [
     1,
@@ -16442,7 +16442,7 @@
     0.0757
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-04_Venezia_Parma",
@@ -16462,29 +16462,29 @@
   "elo_home": 0.4253,
   "elo_draw": 0.3022,
   "elo_away": 0.2725,
-  "dc_home": 0.3245,
-  "dc_draw": 0.321,
-  "dc_away": 0.3546,
-  "dc_xg_home": 0.882,
-  "dc_xg_away": 0.9373,
-  "dc_over_2_5": 0.2745,
-  "dc_btts": 0.3537,
+  "dc_home": 0.3236,
+  "dc_draw": 0.3212,
+  "dc_away": 0.3552,
+  "dc_xg_home": 0.8795,
+  "dc_xg_away": 0.9376,
+  "dc_over_2_5": 0.274,
+  "dc_btts": 0.3532,
   "dc_score": "0-0",
   "dc_top_scores": [
    [
     0,
     0,
-    0.1594
+    0.1597
    ],
    [
     0,
     1,
-    0.1548
+    0.1551
    ],
    [
     1,
     0,
-    0.1458
+    0.1457
    ],
    [
     1,
@@ -16494,10 +16494,10 @@
    [
     0,
     2,
-    0.0712
+    0.0714
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Bologna_Venezia",
@@ -16514,45 +16514,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.655,
-  "elo_draw": 0.2176,
-  "elo_away": 0.1274,
-  "dc_home": 0.6174,
-  "dc_draw": 0.2373,
-  "dc_away": 0.1453,
-  "dc_xg_home": 1.637,
-  "dc_xg_away": 0.6412,
-  "dc_over_2_5": 0.3982,
-  "dc_btts": 0.379,
+  "elo_home": 0.6675,
+  "elo_draw": 0.2112,
+  "elo_away": 0.1214,
+  "dc_home": 0.6279,
+  "dc_draw": 0.2317,
+  "dc_away": 0.1405,
+  "dc_xg_home": 1.6795,
+  "dc_xg_away": 0.6398,
+  "dc_over_2_5": 0.4091,
+  "dc_btts": 0.3823,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.17
+    0.1674
    ],
    [
     2,
     0,
-    0.1373
+    0.1387
    ],
    [
     1,
     1,
-    0.1053
+    0.1035
    ],
    [
     0,
     0,
-    0.1002
+    0.0962
    ],
    [
     2,
     1,
-    0.088
+    0.0887
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Cagliari_Atalanta",
@@ -16572,19 +16572,19 @@
   "elo_home": 0.233,
   "elo_draw": 0.2899,
   "elo_away": 0.4771,
-  "dc_home": 0.2354,
+  "dc_home": 0.2345,
   "dc_draw": 0.245,
-  "dc_away": 0.5196,
-  "dc_xg_home": 0.9863,
-  "dc_xg_away": 1.6013,
-  "dc_over_2_5": 0.4785,
-  "dc_btts": 0.4981,
+  "dc_away": 0.5205,
+  "dc_xg_home": 0.9832,
+  "dc_xg_away": 1.6021,
+  "dc_over_2_5": 0.4779,
+  "dc_btts": 0.4973,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1229
+    0.1232
    ],
    [
     1,
@@ -16594,7 +16594,7 @@
    [
     0,
     2,
-    0.0964
+    0.0967
    ],
    [
     1,
@@ -16607,7 +16607,7 @@
     0.0766
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Fiorentina_Milan",
@@ -16624,45 +16624,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.2073,
-  "elo_draw": 0.2781,
-  "elo_away": 0.5146,
-  "dc_home": 0.2533,
-  "dc_draw": 0.2392,
-  "dc_away": 0.5075,
-  "dc_xg_home": 1.093,
-  "dc_xg_away": 1.6562,
-  "dc_over_2_5": 0.5184,
-  "dc_btts": 0.5355,
+  "elo_home": 0.1983,
+  "elo_draw": 0.2732,
+  "elo_away": 0.5286,
+  "dc_home": 0.2447,
+  "dc_draw": 0.2353,
+  "dc_away": 0.52,
+  "dc_xg_home": 1.0869,
+  "dc_xg_away": 1.702,
+  "dc_over_2_5": 0.5279,
+  "dc_btts": 0.5395,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1134
+    0.1114
    ],
    [
     0,
     1,
-    0.1084
+    0.107
    ],
    [
     1,
     2,
-    0.0959
+    0.0968
    ],
    [
     0,
     2,
-    0.0877
+    0.0891
    ],
    [
     1,
     0,
-    0.0723
+    0.0692
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Frosinone_Genoa",
@@ -16682,12 +16682,12 @@
   "elo_home": 0.4893,
   "elo_draw": 0.2863,
   "elo_away": 0.2244,
-  "dc_home": 0.5245,
-  "dc_draw": 0.2032,
-  "dc_away": 0.2723,
-  "dc_xg_home": 2.1592,
-  "dc_xg_away": 1.5213,
-  "dc_over_2_5": 0.7112,
+  "dc_home": 0.5229,
+  "dc_draw": 0.2036,
+  "dc_away": 0.2735,
+  "dc_xg_home": 2.1539,
+  "dc_xg_away": 1.5235,
+  "dc_over_2_5": 0.7107,
   "dc_btts": 0.6896,
   "dc_score": "2-1",
   "dc_top_scores": [
@@ -16699,25 +16699,25 @@
    [
     1,
     1,
-    0.0811
+    0.0813
    ],
    [
     2,
     2,
-    0.068
+    0.0681
    ],
    [
     3,
     1,
-    0.0643
+    0.0642
    ],
    [
     1,
     2,
-    0.063
+    0.0632
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Inter_Roma",
@@ -16737,13 +16737,13 @@
   "elo_home": 0.5519,
   "elo_draw": 0.2644,
   "elo_away": 0.1837,
-  "dc_home": 0.4714,
-  "dc_draw": 0.2134,
-  "dc_away": 0.3152,
-  "dc_xg_home": 1.9682,
-  "dc_xg_away": 1.5829,
-  "dc_over_2_5": 0.6885,
-  "dc_btts": 0.6817,
+  "dc_home": 0.4698,
+  "dc_draw": 0.2138,
+  "dc_away": 0.3164,
+  "dc_xg_home": 1.9614,
+  "dc_xg_away": 1.5832,
+  "dc_over_2_5": 0.6873,
+  "dc_btts": 0.681,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
@@ -16754,12 +16754,12 @@
    [
     1,
     1,
-    0.0875
+    0.0878
    ],
    [
     1,
     2,
-    0.0707
+    0.071
    ],
    [
     2,
@@ -16769,10 +16769,10 @@
    [
     1,
     0,
-    0.0583
+    0.0585
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Juventus_Lecce",
@@ -16792,34 +16792,34 @@
   "elo_home": 0.756,
   "elo_draw": 0.1618,
   "elo_away": 0.0821,
-  "dc_home": 0.6862,
-  "dc_draw": 0.2016,
-  "dc_away": 0.1121,
-  "dc_xg_home": 1.9076,
-  "dc_xg_away": 0.609,
-  "dc_over_2_5": 0.4604,
-  "dc_btts": 0.3864,
+  "dc_home": 0.6847,
+  "dc_draw": 0.2025,
+  "dc_away": 0.1129,
+  "dc_xg_home": 1.9013,
+  "dc_xg_away": 0.61,
+  "dc_over_2_5": 0.4591,
+  "dc_btts": 0.3865,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.156
+    0.1563
    ],
    [
     2,
     0,
-    0.1469
+    0.1467
    ],
    [
     3,
     0,
-    0.0934
+    0.093
    ],
    [
     1,
     1,
-    0.0918
+    0.0922
    ],
    [
     2,
@@ -16827,7 +16827,7 @@
     0.0895
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Lazio_Torino",
@@ -16847,19 +16847,19 @@
   "elo_home": 0.6942,
   "elo_draw": 0.197,
   "elo_away": 0.1088,
-  "dc_home": 0.6053,
-  "dc_draw": 0.2127,
-  "dc_away": 0.182,
-  "dc_xg_home": 1.93,
-  "dc_xg_away": 0.9483,
-  "dc_over_2_5": 0.549,
-  "dc_btts": 0.5215,
+  "dc_home": 0.6041,
+  "dc_draw": 0.2132,
+  "dc_away": 0.1827,
+  "dc_xg_home": 1.925,
+  "dc_xg_away": 0.9488,
+  "dc_over_2_5": 0.548,
+  "dc_btts": 0.5213,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1107
+    0.1109
    ],
    [
     2,
@@ -16869,7 +16869,7 @@
    [
     1,
     1,
-    0.1008
+    0.101
    ],
    [
     2,
@@ -16879,10 +16879,10 @@
    [
     3,
     0,
-    0.0674
+    0.0672
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Napoli_Sassuolo",
@@ -16902,29 +16902,29 @@
   "elo_home": 0.6797,
   "elo_draw": 0.2047,
   "elo_away": 0.1155,
-  "dc_home": 0.6133,
-  "dc_draw": 0.2148,
-  "dc_away": 0.1719,
-  "dc_xg_home": 1.89,
-  "dc_xg_away": 0.8804,
-  "dc_over_2_5": 0.5235,
-  "dc_btts": 0.4948,
+  "dc_home": 0.612,
+  "dc_draw": 0.2154,
+  "dc_away": 0.1726,
+  "dc_xg_home": 1.8843,
+  "dc_xg_away": 0.8806,
+  "dc_over_2_5": 0.5221,
+  "dc_btts": 0.4943,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1206
+    0.1208
    ],
    [
     2,
     0,
-    0.1119
+    0.1118
    ],
    [
     1,
     1,
-    0.1021
+    0.1023
    ],
    [
     2,
@@ -16934,10 +16934,10 @@
    [
     3,
     0,
-    0.0705
+    0.0702
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Parma_Como",
@@ -16957,34 +16957,34 @@
   "elo_home": 0.1677,
   "elo_draw": 0.2532,
   "elo_away": 0.5791,
-  "dc_home": 0.1528,
-  "dc_draw": 0.246,
-  "dc_away": 0.6013,
-  "dc_xg_home": 0.6428,
-  "dc_xg_away": 1.5729,
-  "dc_over_2_5": 0.3815,
-  "dc_btts": 0.3735,
+  "dc_home": 0.1521,
+  "dc_draw": 0.2458,
+  "dc_away": 0.602,
+  "dc_xg_home": 0.6409,
+  "dc_xg_away": 1.5741,
+  "dc_over_2_5": 0.3813,
+  "dc_btts": 0.3729,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1739
+    0.1741
    ],
    [
     0,
     2,
-    0.1349
+    0.1352
    ],
    [
     1,
     1,
-    0.108
+    0.1078
    ],
    [
     0,
     0,
-    0.1068
+    0.1069
    ],
    [
     1,
@@ -16992,7 +16992,7 @@
     0.0867
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-11_Udinese_Monza",
@@ -17012,42 +17012,42 @@
   "elo_home": 0.4058,
   "elo_draw": 0.3055,
   "elo_away": 0.2887,
-  "dc_home": 0.4281,
-  "dc_draw": 0.2372,
-  "dc_away": 0.3347,
-  "dc_xg_home": 1.6029,
-  "dc_xg_away": 1.3902,
-  "dc_over_2_5": 0.5753,
-  "dc_btts": 0.5975,
+  "dc_home": 0.4269,
+  "dc_draw": 0.2375,
+  "dc_away": 0.3355,
+  "dc_xg_home": 1.5976,
+  "dc_xg_away": 1.3899,
+  "dc_over_2_5": 0.574,
+  "dc_btts": 0.5966,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1094
+    0.1096
    ],
    [
     2,
     1,
-    0.0895
+    0.0894
    ],
    [
     1,
     0,
-    0.0827
+    0.0829
    ],
    [
     1,
     2,
-    0.0777
+    0.0778
    ],
    [
     0,
     1,
-    0.072
+    0.0724
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Atalanta_Udinese",
@@ -17067,19 +17067,19 @@
   "elo_home": 0.6595,
   "elo_draw": 0.2153,
   "elo_away": 0.1252,
-  "dc_home": 0.6177,
-  "dc_draw": 0.2038,
-  "dc_away": 0.1785,
-  "dc_xg_home": 2.0399,
-  "dc_xg_away": 0.9931,
-  "dc_over_2_5": 0.5842,
-  "dc_btts": 0.5457,
+  "dc_home": 0.6162,
+  "dc_draw": 0.2044,
+  "dc_away": 0.1794,
+  "dc_xg_home": 2.0329,
+  "dc_xg_away": 0.9934,
+  "dc_over_2_5": 0.5827,
+  "dc_btts": 0.5452,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1003
+    0.1006
    ],
    [
     2,
@@ -17094,15 +17094,15 @@
    [
     1,
     1,
-    0.0956
+    0.0959
    ],
    [
     3,
     0,
-    0.0681
+    0.0679
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Bologna_Cagliari",
@@ -17119,45 +17119,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6161,
-  "elo_draw": 0.2366,
-  "elo_away": 0.1473,
-  "dc_home": 0.5306,
-  "dc_draw": 0.2601,
-  "dc_away": 0.2093,
-  "dc_xg_home": 1.4723,
-  "dc_xg_away": 0.811,
-  "dc_over_2_5": 0.3995,
-  "dc_btts": 0.4256,
+  "elo_home": 0.6293,
+  "elo_draw": 0.2303,
+  "elo_away": 0.1404,
+  "dc_home": 0.5411,
+  "dc_draw": 0.2556,
+  "dc_away": 0.2034,
+  "dc_xg_home": 1.5107,
+  "dc_xg_away": 0.8092,
+  "dc_over_2_5": 0.4092,
+  "dc_btts": 0.4298,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1526
+    0.151
    ],
    [
     1,
     1,
-    0.1192
+    0.1177
    ],
    [
     2,
     0,
-    0.1105
+    0.1122
    ],
    [
     0,
     0,
-    0.0994
+    0.0958
    ],
    [
     2,
     1,
-    0.0896
+    0.0908
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Como_Frosinone",
@@ -17177,29 +17177,29 @@
   "elo_home": 0.6305,
   "elo_draw": 0.2298,
   "elo_away": 0.1398,
-  "dc_home": 0.6439,
-  "dc_draw": 0.175,
-  "dc_away": 0.1811,
-  "dc_xg_home": 2.534,
-  "dc_xg_away": 1.2974,
-  "dc_over_2_5": 0.7361,
+  "dc_home": 0.6427,
+  "dc_draw": 0.1754,
+  "dc_away": 0.1818,
+  "dc_xg_home": 2.5287,
+  "dc_xg_away": 1.2985,
+  "dc_over_2_5": 0.7354,
   "dc_btts": 0.6676,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0903
+    0.0904
    ],
    [
     3,
     1,
-    0.0763
+    0.0762
    ],
    [
     1,
     1,
-    0.0698
+    0.07
    ],
    [
     2,
@@ -17207,12 +17207,12 @@
     0.0696
    ],
    [
-    3,
-    0,
-    0.0588
+    2,
+    2,
+    0.0587
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Fiorentina_Parma",
@@ -17229,37 +17229,37 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5308,
-  "elo_draw": 0.2724,
-  "elo_away": 0.1968,
-  "dc_home": 0.5102,
-  "dc_draw": 0.2603,
-  "dc_away": 0.2295,
-  "dc_xg_home": 1.4644,
-  "dc_xg_away": 0.8824,
-  "dc_over_2_5": 0.4163,
-  "dc_btts": 0.4481,
+  "elo_home": 0.5168,
+  "elo_draw": 0.2773,
+  "elo_away": 0.2058,
+  "dc_home": 0.5022,
+  "dc_draw": 0.2608,
+  "dc_away": 0.237,
+  "dc_xg_home": 1.4566,
+  "dc_xg_away": 0.9062,
+  "dc_over_2_5": 0.4205,
+  "dc_btts": 0.4545,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1427
+    0.1397
    ],
    [
     1,
     1,
-    0.1211
+    0.1217
    ],
    [
     2,
     0,
-    0.1026
+    0.0999
    ],
    [
     0,
     0,
-    0.0931
+    0.0916
    ],
    [
     2,
@@ -17267,7 +17267,7 @@
     0.0905
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Milan_Napoli",
@@ -17287,19 +17287,19 @@
   "elo_home": 0.4906,
   "elo_draw": 0.2859,
   "elo_away": 0.2235,
-  "dc_home": 0.4151,
-  "dc_draw": 0.2745,
-  "dc_away": 0.3104,
-  "dc_xg_home": 1.2685,
-  "dc_xg_away": 1.0551,
-  "dc_over_2_5": 0.4102,
-  "dc_btts": 0.4658,
+  "dc_home": 0.4141,
+  "dc_draw": 0.2748,
+  "dc_away": 0.3112,
+  "dc_xg_home": 1.2653,
+  "dc_xg_away": 1.0557,
+  "dc_over_2_5": 0.4095,
+  "dc_btts": 0.4654,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1283
+    0.1284
    ],
    [
     1,
@@ -17309,20 +17309,20 @@
    [
     0,
     1,
-    0.106
+    0.1064
    ],
    [
     0,
     0,
-    0.0952
+    0.0955
    ],
    [
     2,
     1,
-    0.0831
+    0.083
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Monza_Inter",
@@ -17342,42 +17342,42 @@
   "elo_home": 0.1142,
   "elo_draw": 0.2032,
   "elo_away": 0.6826,
-  "dc_home": 0.1216,
-  "dc_draw": 0.138,
-  "dc_away": 0.7404,
-  "dc_xg_home": 1.2191,
-  "dc_xg_away": 3.0452,
-  "dc_over_2_5": 0.7981,
-  "dc_btts": 0.6699,
+  "dc_home": 0.1209,
+  "dc_draw": 0.1377,
+  "dc_away": 0.7414,
+  "dc_xg_home": 1.2145,
+  "dc_xg_away": 3.046,
+  "dc_over_2_5": 0.7976,
+  "dc_btts": 0.6686,
   "dc_score": "1-3",
   "dc_top_scores": [
    [
     1,
     3,
-    0.0807
+    0.0808
    ],
    [
     1,
     2,
-    0.0795
+    0.0796
    ],
    [
     0,
     3,
-    0.0662
+    0.0665
    ],
    [
     0,
     2,
-    0.0652
+    0.0655
    ],
    [
     1,
     4,
-    0.0614
+    0.0615
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Roma_Lazio",
@@ -17397,42 +17397,42 @@
   "elo_home": 0.4617,
   "elo_draw": 0.294,
   "elo_away": 0.2443,
-  "dc_home": 0.4924,
-  "dc_draw": 0.2381,
-  "dc_away": 0.2695,
-  "dc_xg_home": 1.6615,
-  "dc_xg_away": 1.1631,
-  "dc_over_2_5": 0.5364,
-  "dc_btts": 0.5546,
+  "dc_home": 0.4909,
+  "dc_draw": 0.2385,
+  "dc_away": 0.2706,
+  "dc_xg_home": 1.6561,
+  "dc_xg_away": 1.1641,
+  "dc_over_2_5": 0.5354,
+  "dc_btts": 0.5541,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1123
+    0.1125
    ],
    [
     1,
     0,
-    0.101
+    0.1011
    ],
    [
     2,
     1,
-    0.0953
+    0.0951
    ],
    [
     2,
     0,
-    0.0819
+    0.0817
    ],
    [
     0,
     1,
-    0.0714
+    0.0718
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Sassuolo_Lecce",
@@ -17452,42 +17452,42 @@
   "elo_home": 0.5104,
   "elo_draw": 0.2795,
   "elo_away": 0.2101,
-  "dc_home": 0.5062,
-  "dc_draw": 0.2479,
-  "dc_away": 0.2459,
-  "dc_xg_home": 1.5692,
-  "dc_xg_away": 1.0082,
-  "dc_over_2_5": 0.4759,
-  "dc_btts": 0.5004,
+  "dc_home": 0.5046,
+  "dc_draw": 0.2485,
+  "dc_away": 0.2469,
+  "dc_xg_home": 1.5638,
+  "dc_xg_away": 1.0092,
+  "dc_over_2_5": 0.4748,
+  "dc_btts": 0.5,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1217
+    0.1218
    ],
    [
     1,
     1,
-    0.1177
+    0.1179
    ],
    [
     2,
     1,
-    0.0943
+    0.0942
    ],
    [
     2,
     0,
-    0.0935
+    0.0933
    ],
    [
     0,
     1,
-    0.0791
+    0.0795
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Torino_Genoa",
@@ -17507,19 +17507,19 @@
   "elo_home": 0.4447,
   "elo_draw": 0.2981,
   "elo_away": 0.2572,
-  "dc_home": 0.419,
-  "dc_draw": 0.2662,
-  "dc_away": 0.3147,
-  "dc_xg_home": 1.3313,
-  "dc_xg_away": 1.1141,
-  "dc_over_2_5": 0.4421,
-  "dc_btts": 0.4917,
+  "dc_home": 0.418,
+  "dc_draw": 0.2665,
+  "dc_away": 0.3155,
+  "dc_xg_home": 1.328,
+  "dc_xg_away": 1.1146,
+  "dc_over_2_5": 0.4414,
+  "dc_btts": 0.4912,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1259
+    0.126
    ],
    [
     1,
@@ -17529,20 +17529,20 @@
    [
     0,
     1,
-    0.0993
+    0.0996
    ],
    [
     2,
     1,
-    0.0856
+    0.0854
    ],
    [
     0,
     0,
-    0.084
+    0.0843
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-18_Venezia_Juventus",
@@ -17562,42 +17562,42 @@
   "elo_home": 0.1669,
   "elo_draw": 0.2526,
   "elo_away": 0.5806,
-  "dc_home": 0.1359,
-  "dc_draw": 0.2297,
-  "dc_away": 0.6344,
-  "dc_xg_home": 0.6253,
-  "dc_xg_away": 1.6906,
-  "dc_over_2_5": 0.4082,
-  "dc_btts": 0.377,
+  "dc_home": 0.1355,
+  "dc_draw": 0.2296,
+  "dc_away": 0.6349,
+  "dc_xg_home": 0.6238,
+  "dc_xg_away": 1.6911,
+  "dc_over_2_5": 0.4079,
+  "dc_btts": 0.3764,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.169
+    0.1692
    ],
    [
     0,
     2,
-    0.141
+    0.1412
    ],
    [
     1,
     1,
-    0.1021
+    0.102
    ],
    [
     0,
     0,
-    0.0965
+    0.0966
    ],
    [
     1,
     2,
-    0.0882
+    0.0881
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Cagliari_Monza",
@@ -17617,42 +17617,42 @@
   "elo_home": 0.4063,
   "elo_draw": 0.3054,
   "elo_away": 0.2883,
-  "dc_home": 0.4082,
-  "dc_draw": 0.2555,
-  "dc_away": 0.3363,
-  "dc_xg_home": 1.3976,
-  "dc_xg_away": 1.243,
-  "dc_over_2_5": 0.4917,
-  "dc_btts": 0.533,
+  "dc_home": 0.4071,
+  "dc_draw": 0.2558,
+  "dc_away": 0.3372,
+  "dc_xg_home": 1.3933,
+  "dc_xg_away": 1.2431,
+  "dc_over_2_5": 0.4907,
+  "dc_btts": 0.5323,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1213
+    0.1215
    ],
    [
     1,
     0,
-    0.1023
+    0.1024
    ],
    [
     0,
     1,
-    0.0912
+    0.0916
    ],
    [
     2,
     1,
-    0.0866
+    0.0864
    ],
    [
     1,
     2,
-    0.077
+    0.0771
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Frosinone_Roma",
@@ -17672,13 +17672,13 @@
   "elo_home": 0.2167,
   "elo_draw": 0.2828,
   "elo_away": 0.5005,
-  "dc_home": 0.2213,
-  "dc_draw": 0.1755,
-  "dc_away": 0.6032,
-  "dc_xg_home": 1.6076,
-  "dc_xg_away": 2.6632,
-  "dc_over_2_5": 0.7989,
-  "dc_btts": 0.7426,
+  "dc_home": 0.22,
+  "dc_draw": 0.1752,
+  "dc_away": 0.6048,
+  "dc_xg_home": 1.6025,
+  "dc_xg_away": 2.6669,
+  "dc_over_2_5": 0.7988,
+  "dc_btts": 0.7419,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
@@ -17689,12 +17689,12 @@
    [
     1,
     3,
-    0.0707
+    0.0709
    ],
    [
     2,
     2,
-    0.064
+    0.0639
    ],
    [
     1,
@@ -17707,7 +17707,7 @@
     0.0568
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Genoa_Sassuolo",
@@ -17727,19 +17727,19 @@
   "elo_home": 0.4574,
   "elo_draw": 0.2951,
   "elo_away": 0.2475,
-  "dc_home": 0.4229,
-  "dc_draw": 0.2535,
-  "dc_away": 0.3236,
-  "dc_xg_home": 1.438,
-  "dc_xg_away": 1.2235,
-  "dc_over_2_5": 0.4969,
-  "dc_btts": 0.5357,
+  "dc_home": 0.4215,
+  "dc_draw": 0.2538,
+  "dc_away": 0.3247,
+  "dc_xg_home": 1.4333,
+  "dc_xg_away": 1.2245,
+  "dc_over_2_5": 0.496,
+  "dc_btts": 0.5351,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1203
+    0.1205
    ],
    [
     1,
@@ -17747,22 +17747,22 @@
     0.103
    ],
    [
-    2,
+    0,
     1,
     0.0884
    ],
    [
-    0,
+    2,
     1,
-    0.088
+    0.0882
    ],
    [
     1,
     2,
-    0.0752
+    0.0753
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Inter_Bologna",
@@ -17779,45 +17779,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.7091,
-  "elo_draw": 0.1888,
-  "elo_away": 0.1021,
-  "dc_home": 0.6399,
-  "dc_draw": 0.1864,
-  "dc_away": 0.1737,
-  "dc_xg_home": 2.2924,
-  "dc_xg_away": 1.1131,
-  "dc_over_2_5": 0.6613,
-  "dc_btts": 0.6019,
+  "elo_home": 0.6975,
+  "elo_draw": 0.1952,
+  "elo_away": 0.1073,
+  "dc_home": 0.6298,
+  "dc_draw": 0.1886,
+  "dc_away": 0.1815,
+  "dc_xg_home": 2.2784,
+  "dc_xg_away": 1.146,
+  "dc_over_2_5": 0.6649,
+  "dc_btts": 0.6105,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0971
+    0.0969
    ],
    [
     2,
     0,
-    0.0872
+    0.0845
    ],
    [
     1,
     1,
-    0.0829
+    0.0833
    ],
    [
     1,
     0,
-    0.0778
+    0.076
    ],
    [
     3,
     1,
-    0.0742
+    0.0736
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Juventus_Fiorentina",
@@ -17834,45 +17834,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6575,
-  "elo_draw": 0.2163,
-  "elo_away": 0.1262,
-  "dc_home": 0.5884,
-  "dc_draw": 0.2234,
-  "dc_away": 0.1883,
-  "dc_xg_home": 1.8128,
-  "dc_xg_away": 0.9116,
-  "dc_over_2_5": 0.5123,
-  "dc_btts": 0.4982,
+  "elo_home": 0.6699,
+  "elo_draw": 0.2099,
+  "elo_away": 0.1202,
+  "dc_home": 0.5981,
+  "dc_draw": 0.2191,
+  "dc_away": 0.1827,
+  "dc_xg_home": 1.8548,
+  "dc_xg_away": 0.9103,
+  "dc_over_2_5": 0.5222,
+  "dc_btts": 0.5019,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1211
+    0.119
    ],
    [
     2,
     0,
-    0.1078
+    0.1083
    ],
    [
     1,
     1,
-    0.1061
+    0.1041
    ],
    [
     2,
     1,
-    0.0982
+    0.0986
    ],
    [
     3,
     0,
-    0.0651
+    0.067
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Lazio_Como",
@@ -17892,24 +17892,24 @@
   "elo_home": 0.4602,
   "elo_draw": 0.2944,
   "elo_away": 0.2454,
-  "dc_home": 0.3654,
-  "dc_draw": 0.2688,
-  "dc_away": 0.3658,
-  "dc_xg_home": 1.2177,
-  "dc_xg_away": 1.2185,
-  "dc_over_2_5": 0.4397,
-  "dc_btts": 0.4932,
+  "dc_home": 0.3645,
+  "dc_draw": 0.269,
+  "dc_away": 0.3666,
+  "dc_xg_home": 1.2149,
+  "dc_xg_away": 1.2192,
+  "dc_over_2_5": 0.4392,
+  "dc_btts": 0.4928,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1271
+    0.1272
    ],
    [
     0,
     1,
-    0.1093
+    0.1096
    ],
    [
     1,
@@ -17919,15 +17919,15 @@
    [
     0,
     0,
-    0.0848
+    0.085
    ],
    [
     1,
     2,
-    0.0791
+    0.0792
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Lecce_Milan",
@@ -17947,29 +17947,29 @@
   "elo_home": 0.1394,
   "elo_draw": 0.2294,
   "elo_away": 0.6312,
-  "dc_home": 0.1548,
-  "dc_draw": 0.2266,
-  "dc_away": 0.6186,
-  "dc_xg_home": 0.7302,
-  "dc_xg_away": 1.7428,
+  "dc_home": 0.1542,
+  "dc_draw": 0.2263,
+  "dc_away": 0.6195,
+  "dc_xg_home": 0.7283,
+  "dc_xg_away": 1.7446,
   "dc_over_2_5": 0.4492,
-  "dc_btts": 0.4252,
+  "dc_btts": 0.4247,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1492
+    0.1494
    ],
    [
     0,
     2,
-    0.1281
+    0.1284
    ],
    [
     1,
     1,
-    0.1051
+    0.1049
    ],
    [
     1,
@@ -17982,7 +17982,7 @@
     0.0821
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Napoli_Udinese",
@@ -18002,29 +18002,29 @@
   "elo_home": 0.6983,
   "elo_draw": 0.1947,
   "elo_away": 0.107,
-  "dc_home": 0.6113,
-  "dc_draw": 0.226,
-  "dc_away": 0.1628,
-  "dc_xg_home": 1.7581,
-  "dc_xg_away": 0.7718,
-  "dc_over_2_5": 0.4638,
-  "dc_btts": 0.4429,
+  "dc_home": 0.6099,
+  "dc_draw": 0.2267,
+  "dc_away": 0.1635,
+  "dc_xg_home": 1.7524,
+  "dc_xg_away": 0.772,
+  "dc_over_2_5": 0.4624,
+  "dc_btts": 0.4424,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1423
+    0.1426
    ],
    [
     2,
     0,
-    0.1231
+    0.123
    ],
    [
     1,
     1,
-    0.1059
+    0.1061
    ],
    [
     2,
@@ -18034,10 +18034,10 @@
    [
     0,
     0,
-    0.0774
+    0.0779
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Parma_Atalanta",
@@ -18057,29 +18057,29 @@
   "elo_home": 0.2102,
   "elo_draw": 0.2796,
   "elo_away": 0.5103,
-  "dc_home": 0.2009,
-  "dc_draw": 0.2409,
-  "dc_away": 0.5582,
-  "dc_xg_home": 0.8697,
-  "dc_xg_away": 1.6403,
-  "dc_over_2_5": 0.4587,
-  "dc_btts": 0.4658,
+  "dc_home": 0.2,
+  "dc_draw": 0.2408,
+  "dc_away": 0.5592,
+  "dc_xg_home": 0.8669,
+  "dc_xg_away": 1.6414,
+  "dc_over_2_5": 0.4583,
+  "dc_btts": 0.465,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1357
+    0.136
    ],
    [
     1,
     1,
-    0.1135
+    0.1134
    ],
    [
     0,
     2,
-    0.1093
+    0.1097
    ],
    [
     1,
@@ -18089,10 +18089,10 @@
    [
     0,
     0,
-    0.0789
+    0.079
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-04-25_Venezia_Torino",
@@ -18112,42 +18112,42 @@
   "elo_home": 0.3413,
   "elo_draw": 0.3101,
   "elo_away": 0.3485,
-  "dc_home": 0.2599,
-  "dc_draw": 0.2746,
-  "dc_away": 0.4655,
-  "dc_xg_home": 0.9135,
-  "dc_xg_away": 1.3286,
-  "dc_over_2_5": 0.3886,
-  "dc_btts": 0.4376,
+  "dc_home": 0.259,
+  "dc_draw": 0.2747,
+  "dc_away": 0.4664,
+  "dc_xg_home": 0.9108,
+  "dc_xg_away": 1.3292,
+  "dc_over_2_5": 0.388,
+  "dc_btts": 0.4369,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1438
+    0.1442
    ],
    [
     1,
     1,
-    0.1263
+    0.1262
    ],
    [
     0,
     0,
-    0.1035
+    0.1038
    ],
    [
     1,
     0,
-    0.0997
+    0.0996
    ],
    [
     0,
     2,
-    0.0938
+    0.094
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Atalanta_Juventus",
@@ -18167,24 +18167,24 @@
   "elo_home": 0.374,
   "elo_draw": 0.309,
   "elo_away": 0.3169,
-  "dc_home": 0.3614,
-  "dc_draw": 0.2529,
-  "dc_away": 0.3857,
-  "dc_xg_home": 1.3246,
-  "dc_xg_away": 1.3772,
-  "dc_over_2_5": 0.5068,
-  "dc_btts": 0.5463,
+  "dc_home": 0.3604,
+  "dc_draw": 0.2531,
+  "dc_away": 0.3865,
+  "dc_xg_home": 1.3211,
+  "dc_xg_away": 1.3777,
+  "dc_over_2_5": 0.5061,
+  "dc_btts": 0.5458,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1198
+    0.1199
    ],
    [
     0,
     1,
-    0.0949
+    0.0952
    ],
    [
     1,
@@ -18194,15 +18194,15 @@
    [
     1,
     2,
-    0.0843
+    0.0844
    ],
    [
     2,
     1,
-    0.0811
+    0.0809
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Bologna_Fiorentina",
@@ -18219,45 +18219,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.554,
-  "elo_draw": 0.2635,
-  "elo_away": 0.1825,
-  "dc_home": 0.4856,
-  "dc_draw": 0.2497,
-  "dc_away": 0.2647,
-  "dc_xg_home": 1.5412,
-  "dc_xg_away": 1.0647,
-  "dc_over_2_5": 0.483,
-  "dc_btts": 0.5123,
+  "elo_home": 0.5814,
+  "elo_draw": 0.2522,
+  "elo_away": 0.1664,
+  "dc_home": 0.5073,
+  "dc_draw": 0.2424,
+  "dc_away": 0.2503,
+  "dc_xg_home": 1.6231,
+  "dc_xg_away": 1.0596,
+  "dc_over_2_5": 0.5021,
+  "dc_btts": 0.5221,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1186
+    0.1152
    ],
    [
     1,
     0,
-    0.1163
+    0.1134
    ],
    [
     2,
     1,
-    0.0934
+    0.0954
    ],
    [
     2,
     0,
-    0.0877
+    0.0901
    ],
    [
     0,
     1,
-    0.0811
+    0.0749
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Como_Inter",
@@ -18277,34 +18277,34 @@
   "elo_home": 0.2771,
   "elo_draw": 0.3032,
   "elo_away": 0.4197,
-  "dc_home": 0.3651,
-  "dc_draw": 0.234,
-  "dc_away": 0.4008,
-  "dc_xg_home": 1.506,
-  "dc_xg_away": 1.5884,
-  "dc_over_2_5": 0.5976,
-  "dc_btts": 0.617,
+  "dc_home": 0.3638,
+  "dc_draw": 0.2342,
+  "dc_away": 0.402,
+  "dc_xg_home": 1.5011,
+  "dc_xg_away": 1.5892,
+  "dc_over_2_5": 0.5967,
+  "dc_btts": 0.6163,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1061
+    0.1063
    ],
    [
     1,
     2,
-    0.0861
+    0.0862
    ],
    [
     2,
     1,
-    0.0816
+    0.0814
    ],
    [
     0,
     1,
-    0.0742
+    0.0745
    ],
    [
     1,
@@ -18312,7 +18312,7 @@
     0.0705
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Lecce_Cagliari",
@@ -18332,19 +18332,19 @@
   "elo_home": 0.3802,
   "elo_draw": 0.3085,
   "elo_away": 0.3113,
-  "dc_home": 0.3236,
-  "dc_draw": 0.3016,
-  "dc_away": 0.3748,
-  "dc_xg_home": 0.9551,
-  "dc_xg_away": 1.0531,
-  "dc_over_2_5": 0.3255,
-  "dc_btts": 0.3978,
+  "dc_home": 0.3227,
+  "dc_draw": 0.3018,
+  "dc_away": 0.3755,
+  "dc_xg_home": 0.9526,
+  "dc_xg_away": 1.0536,
+  "dc_over_2_5": 0.325,
+  "dc_btts": 0.3973,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1442
+    0.1445
    ],
    [
     1,
@@ -18354,20 +18354,20 @@
    [
     0,
     0,
-    0.1314
+    0.1317
    ],
    [
     1,
     0,
-    0.131
+    0.1309
    ],
    [
     0,
     2,
-    0.0744
+    0.0746
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Milan_Lazio",
@@ -18387,19 +18387,19 @@
   "elo_home": 0.4394,
   "elo_draw": 0.2993,
   "elo_away": 0.2613,
-  "dc_home": 0.4214,
-  "dc_draw": 0.2541,
-  "dc_away": 0.3244,
-  "dc_xg_home": 1.4301,
-  "dc_xg_away": 1.221,
-  "dc_over_2_5": 0.4943,
-  "dc_btts": 0.5338,
+  "dc_home": 0.4202,
+  "dc_draw": 0.2544,
+  "dc_away": 0.3254,
+  "dc_xg_home": 1.4266,
+  "dc_xg_away": 1.2222,
+  "dc_over_2_5": 0.4937,
+  "dc_btts": 0.5335,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1207
+    0.1208
    ],
    [
     1,
@@ -18409,20 +18409,20 @@
    [
     0,
     1,
-    0.0887
+    0.089
    ],
    [
     2,
     1,
-    0.0881
+    0.088
    ],
    [
     1,
     2,
-    0.0752
+    0.0754
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Monza_Venezia",
@@ -18442,42 +18442,42 @@
   "elo_home": 0.5038,
   "elo_draw": 0.2817,
   "elo_away": 0.2145,
-  "dc_home": 0.5167,
-  "dc_draw": 0.2478,
-  "dc_away": 0.2355,
-  "dc_xg_home": 1.5741,
-  "dc_xg_away": 0.9702,
-  "dc_over_2_5": 0.4675,
-  "dc_btts": 0.4898,
+  "dc_home": 0.5151,
+  "dc_draw": 0.2484,
+  "dc_away": 0.2365,
+  "dc_xg_home": 1.5683,
+  "dc_xg_away": 0.9707,
+  "dc_over_2_5": 0.4662,
+  "dc_btts": 0.4893,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1261
+    0.1263
    ],
    [
     1,
     1,
-    0.1174
+    0.1177
    ],
    [
     2,
     0,
-    0.0973
+    0.0971
    ],
    [
     2,
     1,
-    0.0944
+    0.0942
    ],
    [
     0,
     1,
-    0.0787
+    0.0791
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Roma_Napoli",
@@ -18497,42 +18497,42 @@
   "elo_home": 0.5131,
   "elo_draw": 0.2786,
   "elo_away": 0.2083,
-  "dc_home": 0.4824,
-  "dc_draw": 0.2572,
-  "dc_away": 0.2604,
-  "dc_xg_home": 1.4737,
-  "dc_xg_away": 1.0051,
-  "dc_over_2_5": 0.4507,
-  "dc_btts": 0.4862,
+  "dc_home": 0.481,
+  "dc_draw": 0.2577,
+  "dc_away": 0.2613,
+  "dc_xg_home": 1.4688,
+  "dc_xg_away": 1.0056,
+  "dc_over_2_5": 0.4496,
+  "dc_btts": 0.4856,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1262
+    0.1263
    ],
    [
     1,
     1,
-    0.1216
+    0.1218
    ],
    [
     2,
     1,
-    0.0915
+    0.0913
    ],
    [
     2,
     0,
-    0.091
+    0.0908
    ],
    [
     0,
     1,
-    0.0869
+    0.0873
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Sassuolo_Frosinone",
@@ -18552,13 +18552,13 @@
   "elo_home": 0.358,
   "elo_draw": 0.3099,
   "elo_away": 0.3321,
-  "dc_home": 0.3545,
-  "dc_draw": 0.1928,
-  "dc_away": 0.4526,
-  "dc_xg_home": 2.0641,
-  "dc_xg_away": 2.3303,
-  "dc_over_2_5": 0.8142,
-  "dc_btts": 0.7869,
+  "dc_home": 0.3534,
+  "dc_draw": 0.1929,
+  "dc_away": 0.4537,
+  "dc_xg_home": 2.0593,
+  "dc_xg_away": 2.3315,
+  "dc_over_2_5": 0.8138,
+  "dc_btts": 0.7865,
   "dc_score": "2-2",
   "dc_top_scores": [
    [
@@ -18569,7 +18569,7 @@
    [
     1,
     2,
-    0.0692
+    0.0694
    ],
    [
     2,
@@ -18579,7 +18579,7 @@
    [
     1,
     1,
-    0.0581
+    0.0583
    ],
    [
     2,
@@ -18587,7 +18587,7 @@
     0.0555
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Torino_Parma",
@@ -18607,42 +18607,42 @@
   "elo_home": 0.5226,
   "elo_draw": 0.2753,
   "elo_away": 0.2021,
-  "dc_home": 0.4883,
-  "dc_draw": 0.2679,
-  "dc_away": 0.2437,
-  "dc_xg_home": 1.3942,
-  "dc_xg_away": 0.8944,
-  "dc_over_2_5": 0.4009,
-  "dc_btts": 0.4419,
+  "dc_home": 0.4871,
+  "dc_draw": 0.2684,
+  "dc_away": 0.2445,
+  "dc_xg_home": 1.3902,
+  "dc_xg_away": 0.8948,
+  "dc_over_2_5": 0.4,
+  "dc_btts": 0.4415,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.144
+    0.1441
    ],
    [
     1,
     1,
-    0.1238
+    0.124
    ],
    [
     0,
     0,
-    0.0988
+    0.0991
    ],
    [
     2,
     0,
-    0.0986
+    0.0983
    ],
    [
     0,
     1,
-    0.0933
+    0.0937
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-02_Udinese_Genoa",
@@ -18662,19 +18662,19 @@
   "elo_home": 0.3899,
   "elo_draw": 0.3075,
   "elo_away": 0.3026,
-  "dc_home": 0.3758,
-  "dc_draw": 0.2714,
-  "dc_away": 0.3529,
-  "dc_xg_home": 1.2216,
-  "dc_xg_away": 1.1744,
-  "dc_over_2_5": 0.4292,
-  "dc_btts": 0.4846,
+  "dc_home": 0.3748,
+  "dc_draw": 0.2716,
+  "dc_away": 0.3536,
+  "dc_xg_home": 1.2183,
+  "dc_xg_away": 1.1746,
+  "dc_over_2_5": 0.4284,
+  "dc_btts": 0.484,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1279
+    0.128
    ],
    [
     1,
@@ -18684,20 +18684,20 @@
    [
     0,
     1,
-    0.1097
+    0.11
    ],
    [
     0,
     0,
-    0.0884
+    0.0887
    ],
    [
     2,
     1,
-    0.0798
+    0.0796
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Fiorentina_Roma",
@@ -18714,45 +18714,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.1929,
-  "elo_draw": 0.27,
-  "elo_away": 0.5371,
-  "dc_home": 0.203,
-  "dc_draw": 0.2153,
-  "dc_away": 0.5817,
-  "dc_xg_home": 1.0412,
-  "dc_xg_away": 1.9241,
-  "dc_over_2_5": 0.569,
-  "dc_btts": 0.5504,
-  "dc_score": "0-1",
+  "elo_home": 0.1843,
+  "elo_draw": 0.2647,
+  "elo_away": 0.5509,
+  "dc_home": 0.1951,
+  "dc_draw": 0.2106,
+  "dc_away": 0.5942,
+  "dc_xg_home": 1.0352,
+  "dc_xg_away": 1.9758,
+  "dc_over_2_5": 0.5793,
+  "dc_btts": 0.5534,
+  "dc_score": "1-2",
   "dc_top_scores": [
    [
-    0,
-    1,
-    0.1013
-   ],
-   [
-    1,
-    1,
-    0.1011
-   ],
-   [
     1,
     2,
-    0.0993
+    0.0995
    ],
    [
     0,
+    1,
+    0.0994
+   ],
+   [
+    1,
+    1,
+    0.0986
+   ],
+   [
+    0,
     2,
-    0.0954
+    0.0961
    ],
    [
     1,
     3,
-    0.0637
+    0.0655
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Frosinone_Atalanta",
@@ -18772,19 +18772,19 @@
   "elo_home": 0.3126,
   "elo_draw": 0.3087,
   "elo_away": 0.3788,
-  "dc_home": 0.3435,
+  "dc_home": 0.3418,
   "dc_draw": 0.1939,
-  "dc_away": 0.4625,
-  "dc_xg_home": 1.9993,
-  "dc_xg_away": 2.3201,
-  "dc_over_2_5": 0.8051,
-  "dc_btts": 0.7783,
+  "dc_away": 0.4643,
+  "dc_xg_home": 1.9932,
+  "dc_xg_away": 2.3235,
+  "dc_over_2_5": 0.8047,
+  "dc_btts": 0.7779,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0716
+    0.0718
    ],
    [
     2,
@@ -18794,20 +18794,20 @@
    [
     2,
     1,
-    0.0617
+    0.0616
    ],
    [
     1,
     1,
-    0.0604
+    0.0605
    ],
    [
     1,
     3,
-    0.0554
+    0.0556
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Genoa_Cagliari",
@@ -18827,13 +18827,13 @@
   "elo_home": 0.4785,
   "elo_draw": 0.2894,
   "elo_away": 0.232,
-  "dc_home": 0.4223,
-  "dc_draw": 0.288,
-  "dc_away": 0.2897,
-  "dc_xg_home": 1.196,
-  "dc_xg_away": 0.9352,
-  "dc_over_2_5": 0.3588,
-  "dc_btts": 0.421,
+  "dc_home": 0.4209,
+  "dc_draw": 0.2884,
+  "dc_away": 0.2907,
+  "dc_xg_home": 1.1922,
+  "dc_xg_away": 0.9362,
+  "dc_over_2_5": 0.358,
+  "dc_btts": 0.4206,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
@@ -18844,25 +18844,25 @@
    [
     1,
     1,
-    0.13
+    0.1301
    ],
    [
     0,
     0,
-    0.1159
+    0.1163
    ],
    [
     0,
     1,
-    0.1138
+    0.1142
    ],
    [
     2,
     0,
-    0.0849
+    0.0846
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Inter_Lecce",
@@ -18882,19 +18882,19 @@
   "elo_home": 0.8645,
   "elo_draw": 0.0939,
   "elo_away": 0.0417,
-  "dc_home": 0.8258,
-  "dc_draw": 0.1122,
-  "dc_away": 0.0621,
-  "dc_xg_home": 2.9768,
-  "dc_xg_away": 0.7221,
-  "dc_over_2_5": 0.7143,
-  "dc_btts": 0.4869,
+  "dc_home": 0.8245,
+  "dc_draw": 0.1129,
+  "dc_away": 0.0626,
+  "dc_xg_home": 2.9666,
+  "dc_xg_away": 0.7227,
+  "dc_over_2_5": 0.7127,
+  "dc_btts": 0.487,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
     2,
     0,
-    0.1097
+    0.11
    ],
    [
     3,
@@ -18904,12 +18904,12 @@
    [
     4,
     0,
-    0.081
+    0.0807
    ],
    [
     2,
     1,
-    0.0792
+    0.0795
    ],
    [
     3,
@@ -18917,7 +18917,7 @@
     0.0786
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Lazio_Sassuolo",
@@ -18937,13 +18937,13 @@
   "elo_home": 0.7228,
   "elo_draw": 0.1811,
   "elo_away": 0.0961,
-  "dc_home": 0.6473,
-  "dc_draw": 0.1907,
-  "dc_away": 0.1619,
-  "dc_xg_home": 2.1873,
-  "dc_xg_away": 0.9926,
-  "dc_over_2_5": 0.6159,
-  "dc_btts": 0.5569,
+  "dc_home": 0.6461,
+  "dc_draw": 0.1913,
+  "dc_away": 0.1626,
+  "dc_xg_home": 2.1814,
+  "dc_xg_away": 0.9929,
+  "dc_over_2_5": 0.6147,
+  "dc_btts": 0.5566,
   "dc_score": "2-0",
   "dc_top_scores": [
    [
@@ -18959,20 +18959,20 @@
    [
     1,
     0,
-    0.0929
+    0.0931
    ],
    [
     1,
     1,
-    0.0884
+    0.0887
    ],
    [
     3,
     0,
-    0.0725
+    0.0724
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Napoli_Monza",
@@ -18992,19 +18992,19 @@
   "elo_home": 0.6735,
   "elo_draw": 0.208,
   "elo_away": 0.1185,
-  "dc_home": 0.6416,
-  "dc_draw": 0.2019,
-  "dc_away": 0.1565,
-  "dc_xg_home": 2.0174,
+  "dc_home": 0.6403,
+  "dc_draw": 0.2025,
+  "dc_away": 0.1572,
+  "dc_xg_home": 2.0114,
   "dc_xg_away": 0.8749,
-  "dc_over_2_5": 0.5522,
-  "dc_btts": 0.5035,
+  "dc_over_2_5": 0.5508,
+  "dc_btts": 0.503,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1139
+    0.1142
    ],
    [
     2,
@@ -19019,15 +19019,15 @@
    [
     1,
     1,
-    0.0958
+    0.0961
    ],
    [
     3,
     0,
-    0.0759
+    0.0757
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Parma_Milan",
@@ -19047,29 +19047,29 @@
   "elo_home": 0.1505,
   "elo_draw": 0.2394,
   "elo_away": 0.6101,
-  "dc_home": 0.1699,
-  "dc_draw": 0.2415,
-  "dc_away": 0.5886,
-  "dc_xg_home": 0.7341,
-  "dc_xg_away": 1.6208,
-  "dc_over_2_5": 0.4185,
-  "dc_btts": 0.4149,
+  "dc_home": 0.1691,
+  "dc_draw": 0.2412,
+  "dc_away": 0.5897,
+  "dc_xg_home": 0.7317,
+  "dc_xg_away": 1.6229,
+  "dc_over_2_5": 0.4184,
+  "dc_btts": 0.4142,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1562
+    0.1564
    ],
    [
     0,
     2,
-    0.1247
+    0.125
    ],
    [
     1,
     1,
-    0.1106
+    0.1104
    ],
    [
     0,
@@ -19082,7 +19082,7 @@
     0.0915
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Torino_Bologna",
@@ -19099,45 +19099,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.314,
-  "elo_draw": 0.3088,
-  "elo_away": 0.3772,
-  "dc_home": 0.318,
-  "dc_draw": 0.2612,
-  "dc_away": 0.4208,
-  "dc_xg_home": 1.1545,
-  "dc_xg_away": 1.3715,
-  "dc_over_2_5": 0.4628,
-  "dc_btts": 0.5084,
+  "elo_home": 0.3021,
+  "elo_draw": 0.3075,
+  "elo_away": 0.3904,
+  "dc_home": 0.3086,
+  "dc_draw": 0.2583,
+  "dc_away": 0.4331,
+  "dc_xg_home": 1.1478,
+  "dc_xg_away": 1.4123,
+  "dc_over_2_5": 0.4715,
+  "dc_btts": 0.5138,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.124
+    0.1227
    ],
    [
     0,
     1,
-    0.1123
+    0.1118
    ],
    [
     1,
     0,
-    0.095
+    0.0913
    ],
    [
     1,
     2,
-    0.0868
+    0.0885
    ],
    [
     0,
-    0,
-    0.0773
+    2,
+    0.0771
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Udinese_Juventus",
@@ -19157,19 +19157,19 @@
   "elo_home": 0.1912,
   "elo_draw": 0.269,
   "elo_away": 0.5398,
-  "dc_home": 0.2018,
+  "dc_home": 0.2012,
   "dc_draw": 0.2348,
-  "dc_away": 0.5634,
-  "dc_xg_home": 0.907,
-  "dc_xg_away": 1.7006,
-  "dc_over_2_5": 0.4835,
-  "dc_btts": 0.4851,
+  "dc_away": 0.5641,
+  "dc_xg_home": 0.9046,
+  "dc_xg_away": 1.7008,
+  "dc_over_2_5": 0.4829,
+  "dc_btts": 0.4843,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1277
+    0.128
    ],
    [
     1,
@@ -19179,7 +19179,7 @@
    [
     0,
     2,
-    0.1066
+    0.1069
    ],
    [
     1,
@@ -19189,10 +19189,10 @@
    [
     0,
     0,
-    0.0713
+    0.0715
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-09_Venezia_Como",
@@ -19212,42 +19212,42 @@
   "elo_home": 0.1629,
   "elo_draw": 0.2495,
   "elo_away": 0.5876,
-  "dc_home": 0.1229,
-  "dc_draw": 0.2256,
-  "dc_away": 0.6516,
-  "dc_xg_home": 0.5764,
-  "dc_xg_away": 1.7073,
-  "dc_over_2_5": 0.3996,
-  "dc_btts": 0.3565,
+  "dc_home": 0.1224,
+  "dc_draw": 0.2254,
+  "dc_away": 0.6522,
+  "dc_xg_home": 0.5748,
+  "dc_xg_away": 1.708,
+  "dc_over_2_5": 0.3994,
+  "dc_btts": 0.3559,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1761
+    0.1763
    ],
    [
     0,
     2,
-    0.1485
+    0.1488
    ],
    [
     0,
     0,
-    0.0998
+    0.0999
    ],
    [
     1,
     1,
-    0.0982
+    0.0981
    ],
    [
     1,
     2,
-    0.0856
+    0.0855
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Bologna_Frosinone",
@@ -19264,45 +19264,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.5175,
-  "elo_draw": 0.2771,
-  "elo_away": 0.2054,
-  "dc_home": 0.4939,
-  "dc_draw": 0.2045,
-  "dc_away": 0.3016,
-  "dc_xg_home": 2.1332,
-  "dc_xg_away": 1.6439,
-  "dc_over_2_5": 0.7274,
-  "dc_btts": 0.7095,
+  "elo_home": 0.5315,
+  "elo_draw": 0.2721,
+  "elo_away": 0.1964,
+  "dc_home": 0.5064,
+  "dc_draw": 0.2016,
+  "dc_away": 0.2919,
+  "dc_xg_home": 2.1909,
+  "dc_xg_away": 1.6403,
+  "dc_over_2_5": 0.7361,
+  "dc_btts": 0.7143,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0856
+    0.0854
    ],
    [
     1,
     1,
-    0.0786
+    0.0763
    ],
    [
     2,
     2,
-    0.0704
+    0.07
    ],
    [
     1,
     2,
-    0.066
+    0.0639
    ],
    [
     3,
     1,
-    0.0609
+    0.0623
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Cagliari_Torino",
@@ -19322,13 +19322,13 @@
   "elo_home": 0.38,
   "elo_draw": 0.3085,
   "elo_away": 0.3115,
-  "dc_home": 0.3531,
-  "dc_draw": 0.2745,
-  "dc_away": 0.3724,
-  "dc_xg_home": 1.1554,
-  "dc_xg_away": 1.195,
-  "dc_over_2_5": 0.4173,
-  "dc_btts": 0.4749,
+  "dc_home": 0.3519,
+  "dc_draw": 0.2747,
+  "dc_away": 0.3734,
+  "dc_xg_home": 1.1518,
+  "dc_xg_away": 1.1957,
+  "dc_over_2_5": 0.4165,
+  "dc_btts": 0.4743,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
@@ -19339,7 +19339,7 @@
    [
     0,
     1,
-    0.1167
+    0.117
    ],
    [
     1,
@@ -19349,15 +19349,15 @@
    [
     0,
     0,
-    0.0926
+    0.0929
    ],
    [
     1,
     2,
-    0.0786
+    0.0787
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Como_Atalanta",
@@ -19377,42 +19377,42 @@
   "elo_home": 0.503,
   "elo_draw": 0.282,
   "elo_away": 0.215,
-  "dc_home": 0.4947,
-  "dc_draw": 0.2458,
-  "dc_away": 0.2596,
-  "dc_xg_home": 1.5841,
-  "dc_xg_away": 1.0719,
-  "dc_over_2_5": 0.4955,
-  "dc_btts": 0.5203,
+  "dc_home": 0.4932,
+  "dc_draw": 0.2462,
+  "dc_away": 0.2605,
+  "dc_xg_home": 1.5791,
+  "dc_xg_away": 1.0727,
+  "dc_over_2_5": 0.4945,
+  "dc_btts": 0.5198,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1168
+    0.117
    ],
    [
     1,
     0,
-    0.1137
+    0.1138
    ],
    [
     2,
     1,
-    0.0944
+    0.0943
    ],
    [
     2,
     0,
-    0.0881
+    0.0879
    ],
    [
     0,
     1,
-    0.0778
+    0.0781
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Juventus_Inter",
@@ -19432,42 +19432,42 @@
   "elo_home": 0.2714,
   "elo_draw": 0.3019,
   "elo_away": 0.4268,
-  "dc_home": 0.3368,
+  "dc_home": 0.3353,
   "dc_draw": 0.2278,
-  "dc_away": 0.4355,
-  "dc_xg_home": 1.4913,
-  "dc_xg_away": 1.7232,
-  "dc_over_2_5": 0.6231,
-  "dc_btts": 0.6345,
+  "dc_away": 0.4368,
+  "dc_xg_home": 1.4862,
+  "dc_xg_away": 1.7247,
+  "dc_over_2_5": 0.6224,
+  "dc_btts": 0.6337,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1011
+    0.1012
    ],
    [
     1,
     2,
-    0.089
+    0.0891
    ],
    [
     2,
     1,
-    0.077
+    0.0768
    ],
    [
     0,
     1,
-    0.0714
+    0.0717
    ],
    [
     2,
     2,
-    0.0663
+    0.0662
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Lazio_Udinese",
@@ -19487,19 +19487,19 @@
   "elo_home": 0.7399,
   "elo_draw": 0.1713,
   "elo_away": 0.0888,
-  "dc_home": 0.6462,
-  "dc_draw": 0.2,
-  "dc_away": 0.1537,
-  "dc_xg_home": 2.0345,
-  "dc_xg_away": 0.8702,
-  "dc_over_2_5": 0.5551,
-  "dc_btts": 0.5031,
+  "dc_home": 0.645,
+  "dc_draw": 0.2007,
+  "dc_away": 0.1544,
+  "dc_xg_home": 2.0287,
+  "dc_xg_away": 0.8705,
+  "dc_over_2_5": 0.5538,
+  "dc_btts": 0.5028,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1134
+    0.1137
    ],
    [
     2,
@@ -19514,15 +19514,15 @@
    [
     1,
     1,
-    0.0949
+    0.0952
    ],
    [
     3,
     0,
-    0.0769
+    0.0766
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Lecce_Fiorentina",
@@ -19539,45 +19539,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3219,
-  "elo_draw": 0.3094,
-  "elo_away": 0.3687,
-  "dc_home": 0.2744,
-  "dc_draw": 0.2662,
-  "dc_away": 0.4595,
-  "dc_xg_home": 0.9997,
-  "dc_xg_away": 1.3825,
-  "dc_over_2_5": 0.4256,
-  "dc_btts": 0.4708,
+  "elo_home": 0.3342,
+  "elo_draw": 0.31,
+  "elo_away": 0.3558,
+  "dc_home": 0.2813,
+  "dc_draw": 0.2656,
+  "dc_away": 0.453,
+  "dc_xg_home": 1.0236,
+  "dc_xg_away": 1.3797,
+  "dc_over_2_5": 0.4312,
+  "dc_btts": 0.4768,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1303
+    0.1274
    ],
    [
     1,
     1,
-    0.125
+    0.1251
    ],
    [
     1,
     0,
-    0.095
+    0.0952
    ],
    [
-    0,
-    0,
-    0.0897
-   ],
-   [
-    0,
+    1,
     2,
-    0.0883
+    0.0881
+   ],
+   [
+    0,
+    0,
+    0.0878
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Milan_Roma",
@@ -19597,24 +19597,24 @@
   "elo_home": 0.4119,
   "elo_draw": 0.3045,
   "elo_away": 0.2836,
-  "dc_home": 0.3528,
-  "dc_draw": 0.2518,
-  "dc_away": 0.3954,
-  "dc_xg_home": 1.3125,
-  "dc_xg_away": 1.4053,
-  "dc_over_2_5": 0.5107,
-  "dc_btts": 0.549,
+  "dc_home": 0.3518,
+  "dc_draw": 0.252,
+  "dc_away": 0.3963,
+  "dc_xg_home": 1.309,
+  "dc_xg_away": 1.4058,
+  "dc_over_2_5": 0.51,
+  "dc_btts": 0.5484,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1192
+    0.1193
    ],
    [
     0,
     1,
-    0.0953
+    0.0956
    ],
    [
     1,
@@ -19624,15 +19624,15 @@
    [
     1,
     2,
-    0.0856
+    0.0857
    ],
    [
     2,
     1,
-    0.0799
+    0.0798
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Monza_Parma",
@@ -19652,42 +19652,42 @@
   "elo_home": 0.495,
   "elo_draw": 0.2845,
   "elo_away": 0.2205,
-  "dc_home": 0.4581,
-  "dc_draw": 0.2574,
-  "dc_away": 0.2846,
-  "dc_xg_home": 1.4502,
-  "dc_xg_away": 1.0819,
-  "dc_over_2_5": 0.4644,
-  "dc_btts": 0.5034,
+  "dc_home": 0.4567,
+  "dc_draw": 0.2578,
+  "dc_away": 0.2855,
+  "dc_xg_home": 1.4454,
+  "dc_xg_away": 1.0824,
+  "dc_over_2_5": 0.4633,
+  "dc_btts": 0.5028,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1221
+    0.1223
    ],
    [
     1,
     0,
-    0.1179
+    0.118
    ],
    [
     2,
     1,
-    0.0904
+    0.0903
    ],
    [
     0,
     1,
-    0.0886
+    0.089
    ],
    [
     2,
     0,
-    0.0836
+    0.0834
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Napoli_Genoa",
@@ -19707,42 +19707,42 @@
   "elo_home": 0.6587,
   "elo_draw": 0.2157,
   "elo_away": 0.1256,
-  "dc_home": 0.5664,
-  "dc_draw": 0.252,
-  "dc_away": 0.1816,
-  "dc_xg_home": 1.5375,
-  "dc_xg_away": 0.7391,
-  "dc_over_2_5": 0.3977,
-  "dc_btts": 0.4077,
+  "dc_home": 0.5653,
+  "dc_draw": 0.2525,
+  "dc_away": 0.1821,
+  "dc_xg_home": 1.5338,
+  "dc_xg_away": 0.7394,
+  "dc_over_2_5": 0.3968,
+  "dc_btts": 0.4074,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1602
+    0.1604
    ],
    [
     2,
     0,
-    0.1213
+    0.1211
    ],
    [
     1,
     1,
-    0.1142
+    0.1144
    ],
    [
     0,
     0,
-    0.1002
+    0.1006
    ],
    [
     2,
     1,
-    0.0897
+    0.0896
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-16_Sassuolo_Venezia",
@@ -19762,42 +19762,42 @@
   "elo_home": 0.4967,
   "elo_draw": 0.284,
   "elo_away": 0.2193,
-  "dc_home": 0.5344,
-  "dc_draw": 0.2471,
-  "dc_away": 0.2185,
-  "dc_xg_home": 1.584,
-  "dc_xg_away": 0.909,
-  "dc_over_2_5": 0.4544,
-  "dc_btts": 0.4721,
+  "dc_home": 0.5329,
+  "dc_draw": 0.2477,
+  "dc_away": 0.2194,
+  "dc_xg_home": 1.5785,
+  "dc_xg_away": 0.9094,
+  "dc_over_2_5": 0.4531,
+  "dc_btts": 0.4716,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1334
+    0.1336
    ],
    [
     1,
     1,
-    0.1165
+    0.1168
    ],
    [
     2,
     0,
-    0.1037
+    0.1035
    ],
    [
     2,
     1,
-    0.0943
+    0.0941
    ],
    [
     0,
     0,
-    0.0802
+    0.0806
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Atalanta_Lecce",
@@ -19817,24 +19817,24 @@
   "elo_home": 0.7072,
   "elo_draw": 0.1898,
   "elo_away": 0.1029,
-  "dc_home": 0.6683,
-  "dc_draw": 0.1979,
-  "dc_away": 0.1338,
-  "dc_xg_home": 2.0089,
-  "dc_xg_away": 0.7595,
-  "dc_over_2_5": 0.523,
-  "dc_btts": 0.4587,
+  "dc_home": 0.6668,
+  "dc_draw": 0.1986,
+  "dc_away": 0.1345,
+  "dc_xg_home": 2.0024,
+  "dc_xg_away": 0.7603,
+  "dc_over_2_5": 0.5216,
+  "dc_btts": 0.4586,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1281
+    0.1284
    ],
    [
     2,
     0,
-    0.1267
+    0.1266
    ],
    [
     2,
@@ -19844,15 +19844,15 @@
    [
     1,
     1,
-    0.0938
+    0.0941
    ],
    [
     3,
     0,
-    0.0848
+    0.0845
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Fiorentina_Monza",
@@ -19869,45 +19869,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.4693,
-  "elo_draw": 0.292,
-  "elo_away": 0.2387,
-  "dc_home": 0.5019,
-  "dc_draw": 0.2239,
-  "dc_away": 0.2742,
-  "dc_xg_home": 1.8348,
-  "dc_xg_away": 1.3011,
-  "dc_over_2_5": 0.6066,
-  "dc_btts": 0.6094,
+  "elo_home": 0.4554,
+  "elo_draw": 0.2956,
+  "elo_away": 0.249,
+  "dc_home": 0.4919,
+  "dc_draw": 0.2244,
+  "dc_away": 0.2837,
+  "dc_xg_home": 1.8246,
+  "dc_xg_away": 1.3356,
+  "dc_over_2_5": 0.6117,
+  "dc_btts": 0.616,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1016
+    0.1012
    ],
    [
     2,
     1,
-    0.0952
+    0.0943
    ],
    [
     1,
     0,
-    0.0819
+    0.0795
    ],
    [
     2,
     0,
-    0.0732
+    0.0706
    ],
    [
     1,
     2,
-    0.0675
+    0.069
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Frosinone_Cagliari",
@@ -19927,12 +19927,12 @@
   "elo_home": 0.5342,
   "elo_draw": 0.2711,
   "elo_away": 0.1947,
-  "dc_home": 0.5632,
-  "dc_draw": 0.1991,
-  "dc_away": 0.2376,
-  "dc_xg_home": 2.2075,
-  "dc_xg_away": 1.3852,
-  "dc_over_2_5": 0.6959,
+  "dc_home": 0.5614,
+  "dc_draw": 0.1996,
+  "dc_away": 0.239,
+  "dc_xg_home": 2.2008,
+  "dc_xg_away": 1.3874,
+  "dc_over_2_5": 0.6951,
   "dc_btts": 0.6655,
   "dc_score": "2-1",
   "dc_top_scores": [
@@ -19944,25 +19944,25 @@
    [
     1,
     1,
-    0.0824
+    0.0827
    ],
    [
     3,
     1,
-    0.0684
+    0.0682
    ],
    [
     2,
     0,
-    0.0671
+    0.067
    ],
    [
     2,
     2,
-    0.0643
+    0.0644
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Genoa_Bologna",
@@ -19979,45 +19979,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.3047,
-  "elo_draw": 0.3078,
-  "elo_away": 0.3875,
-  "dc_home": 0.2997,
-  "dc_draw": 0.2769,
-  "dc_away": 0.4233,
-  "dc_xg_home": 1.0145,
-  "dc_xg_away": 1.2644,
-  "dc_over_2_5": 0.3983,
-  "dc_btts": 0.4547,
+  "elo_home": 0.293,
+  "elo_draw": 0.3062,
+  "elo_away": 0.4008,
+  "dc_home": 0.2909,
+  "dc_draw": 0.2736,
+  "dc_away": 0.4355,
+  "dc_xg_home": 1.0084,
+  "dc_xg_away": 1.3028,
+  "dc_over_2_5": 0.4069,
+  "dc_btts": 0.4599,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1322
+    0.1319
    ],
    [
     1,
     1,
-    0.1286
+    0.1276
    ],
    [
     1,
     0,
-    0.1066
+    0.1027
    ],
    [
     0,
     0,
-    0.0997
+    0.0964
    ],
    [
     1,
     2,
-    0.083
+    0.0848
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Inter_Lazio",
@@ -20037,13 +20037,13 @@
   "elo_home": 0.5795,
   "elo_draw": 0.253,
   "elo_away": 0.1675,
-  "dc_home": 0.5526,
-  "dc_draw": 0.2031,
-  "dc_away": 0.2443,
-  "dc_xg_home": 2.1447,
-  "dc_xg_away": 1.3753,
-  "dc_over_2_5": 0.6828,
-  "dc_btts": 0.6579,
+  "dc_home": 0.5509,
+  "dc_draw": 0.2037,
+  "dc_away": 0.2455,
+  "dc_xg_home": 2.1375,
+  "dc_xg_away": 1.3764,
+  "dc_over_2_5": 0.6817,
+  "dc_btts": 0.6575,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
@@ -20054,25 +20054,25 @@
    [
     1,
     1,
-    0.0855
+    0.0858
    ],
    [
     2,
     0,
-    0.0681
+    0.068
    ],
    [
     3,
     1,
-    0.0669
+    0.0667
    ],
    [
     1,
     0,
-    0.0653
+    0.0655
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Parma_Juventus",
@@ -20092,34 +20092,34 @@
   "elo_home": 0.1718,
   "elo_draw": 0.2562,
   "elo_away": 0.572,
-  "dc_home": 0.1684,
-  "dc_draw": 0.249,
-  "dc_away": 0.5826,
-  "dc_xg_home": 0.6973,
-  "dc_xg_away": 1.5575,
-  "dc_over_2_5": 0.392,
-  "dc_btts": 0.394,
+  "dc_home": 0.1678,
+  "dc_draw": 0.2489,
+  "dc_away": 0.5833,
+  "dc_xg_home": 0.6955,
+  "dc_xg_away": 1.5585,
+  "dc_over_2_5": 0.3917,
+  "dc_btts": 0.3934,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1657
+    0.166
    ],
    [
     0,
     2,
-    0.1272
+    0.1275
    ],
    [
     1,
     1,
-    0.1115
+    0.1114
    ],
    [
     0,
     0,
-    0.1025
+    0.1026
    ],
    [
     1,
@@ -20127,7 +20127,7 @@
     0.0887
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Roma_Como",
@@ -20147,42 +20147,42 @@
   "elo_home": 0.4882,
   "elo_draw": 0.2866,
   "elo_away": 0.2252,
-  "dc_home": 0.4369,
-  "dc_draw": 0.2603,
-  "dc_away": 0.3028,
-  "dc_xg_home": 1.4015,
-  "dc_xg_away": 1.1183,
-  "dc_over_2_5": 0.4613,
-  "dc_btts": 0.5048,
+  "dc_home": 0.4357,
+  "dc_draw": 0.2606,
+  "dc_away": 0.3037,
+  "dc_xg_home": 1.3973,
+  "dc_xg_away": 1.1187,
+  "dc_over_2_5": 0.4603,
+  "dc_btts": 0.5042,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1235
+    0.1237
    ],
    [
     1,
     0,
-    0.1154
+    0.1155
    ],
    [
     0,
     1,
-    0.0926
+    0.093
    ],
    [
     2,
     1,
-    0.0884
+    0.0882
    ],
    [
     2,
     0,
-    0.079
+    0.0789
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Torino_Napoli",
@@ -20202,29 +20202,29 @@
   "elo_home": 0.2413,
   "elo_draw": 0.293,
   "elo_away": 0.4658,
-  "dc_home": 0.2495,
+  "dc_home": 0.2486,
   "dc_draw": 0.2591,
-  "dc_away": 0.4914,
-  "dc_xg_home": 0.958,
-  "dc_xg_away": 1.4642,
-  "dc_over_2_5": 0.4361,
-  "dc_btts": 0.4712,
+  "dc_away": 0.4924,
+  "dc_xg_home": 0.955,
+  "dc_xg_away": 1.4652,
+  "dc_over_2_5": 0.4356,
+  "dc_btts": 0.4705,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1325
+    0.1328
    ],
    [
     1,
     1,
-    0.1219
+    0.1218
    ],
    [
     0,
     2,
-    0.0951
+    0.0954
    ],
    [
     1,
@@ -20234,10 +20234,10 @@
    [
     1,
     0,
-    0.0876
+    0.0875
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Udinese_Sassuolo",
@@ -20257,42 +20257,42 @@
   "elo_home": 0.4127,
   "elo_draw": 0.3044,
   "elo_away": 0.2829,
-  "dc_home": 0.4016,
-  "dc_draw": 0.2426,
-  "dc_away": 0.3558,
-  "dc_xg_home": 1.5017,
-  "dc_xg_away": 1.399,
-  "dc_over_2_5": 0.5542,
-  "dc_btts": 0.583,
+  "dc_home": 0.4004,
+  "dc_draw": 0.2429,
+  "dc_away": 0.3567,
+  "dc_xg_home": 1.4967,
+  "dc_xg_away": 1.3989,
+  "dc_over_2_5": 0.553,
+  "dc_btts": 0.5821,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1131
+    0.1133
    ],
    [
     2,
     1,
-    0.0867
+    0.0866
    ],
    [
     1,
     0,
-    0.085
+    0.0851
    ],
    [
     1,
     2,
-    0.0808
+    0.0809
    ],
    [
     0,
     1,
-    0.0793
+    0.0797
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-23_Venezia_Milan",
@@ -20312,34 +20312,34 @@
   "elo_home": 0.1461,
   "elo_draw": 0.2355,
   "elo_away": 0.6184,
-  "dc_home": 0.1366,
-  "dc_draw": 0.2221,
-  "dc_away": 0.6413,
-  "dc_xg_home": 0.6583,
-  "dc_xg_away": 1.7592,
-  "dc_over_2_5": 0.4349,
-  "dc_btts": 0.3971,
+  "dc_home": 0.1359,
+  "dc_draw": 0.2218,
+  "dc_away": 0.6422,
+  "dc_xg_home": 0.6562,
+  "dc_xg_away": 1.761,
+  "dc_over_2_5": 0.4348,
+  "dc_btts": 0.3964,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.159
+    0.1592
    ],
    [
     0,
     2,
-    0.1379
+    0.1383
    ],
    [
     1,
     1,
-    0.1011
+    0.1009
    ],
    [
     1,
     2,
-    0.0908
+    0.0907
    ],
    [
     0,
@@ -20347,7 +20347,7 @@
     0.087
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Bologna_Parma",
@@ -20364,45 +20364,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.647,
-  "elo_draw": 0.2216,
-  "elo_away": 0.1314,
-  "dc_home": 0.5652,
-  "dc_draw": 0.2557,
-  "dc_away": 0.1791,
-  "dc_xg_home": 1.5082,
-  "dc_xg_away": 0.7151,
-  "dc_over_2_5": 0.3835,
-  "dc_btts": 0.3954,
+  "elo_home": 0.6597,
+  "elo_draw": 0.2152,
+  "elo_away": 0.1251,
+  "dc_home": 0.5758,
+  "dc_draw": 0.2505,
+  "dc_away": 0.1737,
+  "dc_xg_home": 1.5478,
+  "dc_xg_away": 0.7134,
+  "dc_over_2_5": 0.3936,
+  "dc_btts": 0.3992,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1657
+    0.1637
    ],
    [
     2,
     0,
-    0.1231
+    0.1248
    ],
    [
     1,
     1,
-    0.1143
+    0.1127
    ],
    [
     0,
     0,
-    0.1058
+    0.1018
    ],
    [
     2,
     1,
-    0.088
+    0.0891
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Cagliari_Roma",
@@ -20422,42 +20422,42 @@
   "elo_home": 0.1561,
   "elo_draw": 0.244,
   "elo_away": 0.5999,
-  "dc_home": 0.1585,
-  "dc_draw": 0.2176,
-  "dc_away": 0.6239,
-  "dc_xg_home": 0.7931,
-  "dc_xg_away": 1.8382,
-  "dc_over_2_5": 0.4894,
-  "dc_btts": 0.4582,
+  "dc_home": 0.1579,
+  "dc_draw": 0.2175,
+  "dc_away": 0.6246,
+  "dc_xg_home": 0.7905,
+  "dc_xg_away": 1.8389,
+  "dc_over_2_5": 0.4889,
+  "dc_btts": 0.4573,
   "dc_score": "0-1",
   "dc_top_scores": [
    [
     0,
     1,
-    0.1345
+    0.1348
    ],
    [
     0,
     2,
-    0.1216
+    0.1219
    ],
    [
     1,
     1,
-    0.1028
+    0.1027
    ],
    [
     1,
     2,
-    0.0965
+    0.0964
    ],
    [
     0,
     3,
-    0.0745
+    0.0747
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Como_Genoa",
@@ -20477,29 +20477,29 @@
   "elo_home": 0.6807,
   "elo_draw": 0.2042,
   "elo_away": 0.1151,
-  "dc_home": 0.6183,
-  "dc_draw": 0.2296,
-  "dc_away": 0.152,
-  "dc_xg_home": 1.7107,
-  "dc_xg_away": 0.7029,
-  "dc_over_2_5": 0.4338,
-  "dc_btts": 0.4114,
+  "dc_home": 0.6172,
+  "dc_draw": 0.2302,
+  "dc_away": 0.1526,
+  "dc_xg_home": 1.7064,
+  "dc_xg_away": 0.7034,
+  "dc_over_2_5": 0.4328,
+  "dc_btts": 0.4112,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1553
+    0.1555
    ],
    [
     2,
     0,
-    0.1309
+    0.1308
    ],
    [
     1,
     1,
-    0.1054
+    0.1056
    ],
    [
     2,
@@ -20509,10 +20509,10 @@
    [
     0,
     0,
-    0.0873
+    0.0876
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Juventus_Frosinone",
@@ -20532,42 +20532,42 @@
   "elo_home": 0.6237,
   "elo_draw": 0.233,
   "elo_away": 0.1433,
-  "dc_home": 0.6163,
-  "dc_draw": 0.1799,
-  "dc_away": 0.2037,
-  "dc_xg_home": 2.5092,
-  "dc_xg_away": 1.4075,
-  "dc_over_2_5": 0.7494,
+  "dc_home": 0.615,
+  "dc_draw": 0.1804,
+  "dc_away": 0.2047,
+  "dc_xg_home": 2.5037,
+  "dc_xg_away": 1.4092,
+  "dc_over_2_5": 0.7488,
   "dc_btts": 0.6924,
   "dc_score": "2-1",
   "dc_top_scores": [
    [
     2,
     1,
-    0.0882
+    0.0883
    ],
    [
     3,
     1,
-    0.0738
+    0.0737
    ],
    [
     1,
     1,
-    0.0688
+    0.069
    ],
    [
     2,
     0,
-    0.0627
+    0.0626
    ],
    [
     2,
     2,
-    0.0621
+    0.0622
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Lazio_Fiorentina",
@@ -20584,45 +20584,45 @@
   "p_draw": null,
   "p_away": null,
   "odds_source": null,
-  "elo_home": 0.6872,
-  "elo_draw": 0.2007,
-  "elo_away": 0.1121,
-  "dc_home": 0.5881,
-  "dc_draw": 0.2162,
-  "dc_away": 0.1957,
-  "dc_xg_home": 1.9041,
-  "dc_xg_away": 0.9961,
-  "dc_over_2_5": 0.5541,
-  "dc_btts": 0.5346,
+  "elo_home": 0.6991,
+  "elo_draw": 0.1943,
+  "elo_away": 0.1066,
+  "dc_home": 0.5984,
+  "dc_draw": 0.2121,
+  "dc_away": 0.1895,
+  "dc_xg_home": 1.9494,
+  "dc_xg_away": 0.9941,
+  "dc_over_2_5": 0.564,
+  "dc_btts": 0.5382,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1069
-   ],
-   [
-    1,
-    1,
-    0.1022
+    0.1048
    ],
    [
     2,
     0,
-    0.0997
+    0.1001
+   ],
+   [
+    1,
+    1,
+    0.1
    ],
    [
     2,
     1,
-    0.0993
+    0.0995
    ],
    [
     3,
     0,
-    0.0633
+    0.065
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Lecce_Venezia",
@@ -20642,42 +20642,42 @@
   "elo_home": 0.4205,
   "elo_draw": 0.3031,
   "elo_away": 0.2765,
-  "dc_home": 0.4061,
-  "dc_draw": 0.3103,
-  "dc_away": 0.2837,
-  "dc_xg_home": 1.0619,
-  "dc_xg_away": 0.8326,
-  "dc_over_2_5": 0.2948,
-  "dc_btts": 0.3669,
+  "dc_home": 0.4051,
+  "dc_draw": 0.3106,
+  "dc_away": 0.2843,
+  "dc_xg_home": 1.0591,
+  "dc_xg_away": 0.8331,
+  "dc_over_2_5": 0.2942,
+  "dc_btts": 0.3665,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1625
+    0.1624
    ],
    [
     0,
     0,
-    0.1476
+    0.148
    ],
    [
     1,
     1,
-    0.1302
+    0.1303
    ],
    [
     0,
     1,
-    0.128
+    0.1283
    ],
    [
     2,
     0,
-    0.0848
+    0.0845
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Milan_Udinese",
@@ -20697,19 +20697,19 @@
   "elo_home": 0.7442,
   "elo_draw": 0.1688,
   "elo_away": 0.087,
-  "dc_home": 0.6502,
-  "dc_draw": 0.2006,
-  "dc_away": 0.1492,
-  "dc_xg_home": 2.0156,
-  "dc_xg_away": 0.8383,
-  "dc_over_2_5": 0.5433,
-  "dc_btts": 0.4899,
+  "dc_home": 0.649,
+  "dc_draw": 0.2012,
+  "dc_away": 0.1498,
+  "dc_xg_home": 2.01,
+  "dc_xg_away": 0.8386,
+  "dc_over_2_5": 0.5421,
+  "dc_btts": 0.4896,
   "dc_score": "1-0",
   "dc_top_scores": [
    [
     1,
     0,
-    0.1182
+    0.1185
    ],
    [
     2,
@@ -20724,15 +20724,15 @@
    [
     1,
     1,
-    0.0953
+    0.0956
    ],
    [
     3,
     0,
-    0.0786
+    0.0784
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Monza_Torino",
@@ -20752,34 +20752,34 @@
   "elo_home": 0.407,
   "elo_draw": 0.3053,
   "elo_away": 0.2877,
-  "dc_home": 0.3747,
-  "dc_draw": 0.2367,
-  "dc_away": 0.3885,
-  "dc_xg_home": 1.5021,
-  "dc_xg_away": 1.5336,
-  "dc_over_2_5": 0.5848,
-  "dc_btts": 0.6073,
+  "dc_home": 0.3733,
+  "dc_draw": 0.2369,
+  "dc_away": 0.3898,
+  "dc_xg_home": 1.4968,
+  "dc_xg_away": 1.5345,
+  "dc_over_2_5": 0.5838,
+  "dc_btts": 0.6065,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1084
+    0.1085
    ],
    [
     1,
     2,
-    0.0849
+    0.085
    ],
    [
     2,
     1,
-    0.0831
+    0.0829
    ],
    [
     0,
     1,
-    0.076
+    0.0763
    ],
    [
     1,
@@ -20787,7 +20787,7 @@
     0.0745
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Napoli_Atalanta",
@@ -20807,42 +20807,42 @@
   "elo_home": 0.4781,
   "elo_draw": 0.2896,
   "elo_away": 0.2324,
-  "dc_home": 0.4407,
-  "dc_draw": 0.2581,
-  "dc_away": 0.3011,
-  "dc_xg_home": 1.4237,
-  "dc_xg_away": 1.1271,
-  "dc_over_2_5": 0.4691,
-  "dc_btts": 0.5106,
+  "dc_home": 0.4395,
+  "dc_draw": 0.2585,
+  "dc_away": 0.302,
+  "dc_xg_home": 1.4194,
+  "dc_xg_away": 1.1276,
+  "dc_over_2_5": 0.4682,
+  "dc_btts": 0.51,
   "dc_score": "1-1",
   "dc_top_scores": [
    [
     1,
     1,
-    0.1226
+    0.1228
    ],
    [
     1,
     0,
-    0.1137
+    0.1138
    ],
    [
     0,
     1,
-    0.0905
+    0.0909
    ],
    [
     2,
     1,
-    0.0891
+    0.089
    ],
    [
     2,
     0,
-    0.0791
+    0.0789
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  },
  {
   "match_id": "2027-05-30_Sassuolo_Inter",
@@ -20862,34 +20862,34 @@
   "elo_home": 0.1113,
   "elo_draw": 0.1999,
   "elo_away": 0.6888,
-  "dc_home": 0.1384,
-  "dc_draw": 0.1507,
-  "dc_away": 0.711,
-  "dc_xg_home": 1.2268,
-  "dc_xg_away": 2.853,
-  "dc_over_2_5": 0.7733,
-  "dc_btts": 0.6648,
+  "dc_home": 0.1376,
+  "dc_draw": 0.1505,
+  "dc_away": 0.7119,
+  "dc_xg_home": 1.2224,
+  "dc_xg_away": 2.8536,
+  "dc_over_2_5": 0.7728,
+  "dc_btts": 0.6636,
   "dc_score": "1-2",
   "dc_top_scores": [
    [
     1,
     2,
-    0.0844
+    0.0845
    ],
    [
     1,
     3,
-    0.0803
+    0.0804
    ],
    [
     0,
     2,
-    0.0688
+    0.0691
    ],
    [
     0,
     3,
-    0.0655
+    0.0658
    ],
    [
     1,
@@ -20897,6 +20897,6 @@
     0.058
    ]
   ],
-  "dc_rho": 0.0208
+  "dc_rho": 0.0207
  }
 ]
