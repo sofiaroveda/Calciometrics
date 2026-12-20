@@ -12115,7 +12115,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Lazio thrashed Frosinone 6–2 away from home. It went to form: our model made Lazio narrow favourites at 44%."
+  "report": "Lazio thrashed Frosinone 6–2 away from home. It went to form: our model made Lazio narrow favourites at 44%. After the round, Lazio's title chance went from 17% to 26%."
  },
  "2026-12-18_Lecce_Inter": {
   "h2h": [
@@ -12198,7 +12198,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Inter thrashed Lecce 5–1 away from home. It went to form: our model made Inter favourites at 74%."
+  "report": "Inter thrashed Lecce 5–1 away from home. It went to form: our model made Inter favourites at 74%. After the round, Lecce's relegation chance went from 49% to 55%, and Inter's title chance from 42% to 48%."
  },
  "2026-12-19_Sassuolo_Parma": {
   "h2h": [
@@ -12281,7 +12281,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Sassuolo thrashed Parma 4–1. It went to form: our model made Sassuolo narrow favourites at 44%."
+  "report": "Sassuolo thrashed Parma 4–1. It went to form: our model made Sassuolo narrow favourites at 44%. After the round, Sassuolo's relegation chance went from 30% to 18%, and Parma's from 45% to 56%."
  },
  "2026-12-19_Milan_Como": {
   "h2h": [
@@ -12357,7 +12357,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Milan and Como drew 1–1. Milan were favourites (37%) but couldn't find a winner."
+  "report": "Milan and Como drew 1–1. Milan were favourites (37%) but couldn't find a winner. After the round, Milan's title chance went from 9% to 7%, and Como's from 8% to 6%."
  },
  "2026-12-19_Roma_Juventus": {
   "h2h": [
@@ -12440,7 +12440,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Juventus stunned Roma 3–0 away from home. A real upset: our model gave Juventus only a 25% chance."
+  "report": "Juventus stunned Roma 3–0 away from home. A real upset: our model gave Juventus only a 25% chance. After the round, Roma's title chance went from 24% to 12%, and Juventus's top-4 chance from 9% to 16%."
  },
  "2026-12-20_Fiorentina_Bologna": {
   "h2h": [
@@ -12523,7 +12523,235 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Bologna beat Fiorentina 3–1 away from home. It went to form: our model made Bologna narrow favourites at 40%."
+  "report": "Bologna beat Fiorentina 3–1 away from home. It went to form: our model made Bologna narrow favourites at 40%. After the round, Fiorentina's relegation chance went from 15% to 21%."
+ },
+ "2026-12-20_Torino_Cagliari": {
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "home_team": "Cagliari",
+    "away_team": "Torino",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
+    "date": "2025-12-27",
+    "home_team": "Torino",
+    "away_team": "Cagliari",
+    "home_goals": 1,
+    "away_goals": 2
+   },
+   {
+    "date": "2025-01-24",
+    "home_team": "Torino",
+    "away_team": "Cagliari",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-10-20",
+    "home_team": "Cagliari",
+    "away_team": "Torino",
+    "home_goals": 3,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-01-26",
+    "home_team": "Cagliari",
+    "away_team": "Torino",
+    "home_goals": 1,
+    "away_goals": 2
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.31,
+    "away": 3.82,
+    "line": 9.5,
+    "p_over": 0.4287
+   },
+   "yellow_cards": {
+    "home": 1.31,
+    "away": 1.58,
+    "line": 4.5,
+    "p_over": 0.167
+   },
+   "shots": {
+    "home": 14.07,
+    "away": 11.32,
+    "line": 24.5,
+    "p_over": 0.546
+   },
+   "shots_on_target": {
+    "home": 4.4,
+    "away": 3.42,
+    "line": 8.5,
+    "p_over": 0.3843
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Torino edged past Cagliari 1–0. It went to form: our model made Torino favourites at 45%. After the round, Cagliari's relegation chance went from 10% to 14%."
+ },
+ "2026-12-20_Venezia_Monza": {
+  "h2h": [
+   {
+    "date": "2025-04-12",
+    "home_team": "Venezia",
+    "away_team": "Monza",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-10-27",
+    "home_team": "Monza",
+    "away_team": "Venezia",
+    "home_goals": 2,
+    "away_goals": 2
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 4.59,
+    "away": 4.08,
+    "line": 9.5,
+    "p_over": 0.3715
+   },
+   "yellow_cards": {
+    "home": 1.77,
+    "away": 1.77,
+    "line": 4.5,
+    "p_over": 0.2834
+   },
+   "shots": {
+    "home": 16.17,
+    "away": 12.29,
+    "line": 24.5,
+    "p_over": 0.7384
+   },
+   "shots_on_target": {
+    "home": 4.96,
+    "away": 4.43,
+    "line": 8.5,
+    "p_over": 0.5823
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Monza edged past Venezia 2–1 away from home. It went to form: our model made Monza narrow favourites at 43%. After the round, Venezia's relegation chance went from 73% to 80%, and Monza's from 16% to 8%."
+ },
+ "2026-12-20_Genoa_Udinese": {
+  "h2h": [
+   {
+    "date": "2026-03-20",
+    "home_team": "Genoa",
+    "away_team": "Udinese",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
+    "date": "2025-12-08",
+    "home_team": "Udinese",
+    "away_team": "Genoa",
+    "home_goals": 1,
+    "away_goals": 2
+   },
+   {
+    "date": "2025-04-04",
+    "home_team": "Genoa",
+    "away_team": "Udinese",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-12-01",
+    "home_team": "Udinese",
+    "away_team": "Genoa",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-02-24",
+    "home_team": "Genoa",
+    "away_team": "Udinese",
+    "home_goals": 2,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.09,
+    "away": 4.36,
+    "line": 9.5,
+    "p_over": 0.4664
+   },
+   "yellow_cards": {
+    "home": 1.39,
+    "away": 2.44,
+    "line": 4.5,
+    "p_over": 0.3379
+   },
+   "shots": {
+    "home": 13.29,
+    "away": 12.27,
+    "line": 24.5,
+    "p_over": 0.5582
+   },
+   "shots_on_target": {
+    "home": 4.06,
+    "away": 3.6,
+    "line": 8.5,
+    "p_over": 0.3621
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Udinese beat Genoa 2–0 away from home. Not what we expected: our model had Genoa as favourites (43%). After the round, Udinese's relegation chance went from 50% to 35%."
  },
  "2026-12-20_Atalanta_Napoli": {
   "h2h": [
@@ -12587,180 +12815,6 @@
     "away": 4.91,
     "line": 8.5,
     "p_over": 0.555
-   }
-  }
- },
- "2026-12-20_Genoa_Udinese": {
-  "h2h": [
-   {
-    "date": "2026-03-20",
-    "home_team": "Genoa",
-    "away_team": "Udinese",
-    "home_goals": 0,
-    "away_goals": 2
-   },
-   {
-    "date": "2025-12-08",
-    "home_team": "Udinese",
-    "away_team": "Genoa",
-    "home_goals": 1,
-    "away_goals": 2
-   },
-   {
-    "date": "2025-04-04",
-    "home_team": "Genoa",
-    "away_team": "Udinese",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-12-01",
-    "home_team": "Udinese",
-    "away_team": "Genoa",
-    "home_goals": 0,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-02-24",
-    "home_team": "Genoa",
-    "away_team": "Udinese",
-    "home_goals": 2,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.09,
-    "away": 4.36,
-    "line": 9.5,
-    "p_over": 0.4664
-   },
-   "yellow_cards": {
-    "home": 1.39,
-    "away": 2.44,
-    "line": 4.5,
-    "p_over": 0.3379
-   },
-   "shots": {
-    "home": 13.29,
-    "away": 12.27,
-    "line": 24.5,
-    "p_over": 0.5581
-   },
-   "shots_on_target": {
-    "home": 4.06,
-    "away": 3.6,
-    "line": 8.5,
-    "p_over": 0.3621
-   }
-  }
- },
- "2026-12-20_Torino_Cagliari": {
-  "h2h": [
-   {
-    "date": "2026-05-17",
-    "home_team": "Cagliari",
-    "away_team": "Torino",
-    "home_goals": 2,
-    "away_goals": 1
-   },
-   {
-    "date": "2025-12-27",
-    "home_team": "Torino",
-    "away_team": "Cagliari",
-    "home_goals": 1,
-    "away_goals": 2
-   },
-   {
-    "date": "2025-01-24",
-    "home_team": "Torino",
-    "away_team": "Cagliari",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-10-20",
-    "home_team": "Cagliari",
-    "away_team": "Torino",
-    "home_goals": 3,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-01-26",
-    "home_team": "Cagliari",
-    "away_team": "Torino",
-    "home_goals": 1,
-    "away_goals": 2
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.31,
-    "away": 3.82,
-    "line": 9.5,
-    "p_over": 0.4287
-   },
-   "yellow_cards": {
-    "home": 1.31,
-    "away": 1.58,
-    "line": 4.5,
-    "p_over": 0.1671
-   },
-   "shots": {
-    "home": 14.07,
-    "away": 11.32,
-    "line": 24.5,
-    "p_over": 0.5458
-   },
-   "shots_on_target": {
-    "home": 4.4,
-    "away": 3.42,
-    "line": 8.5,
-    "p_over": 0.3843
-   }
-  }
- },
- "2026-12-20_Venezia_Monza": {
-  "h2h": [
-   {
-    "date": "2025-04-12",
-    "home_team": "Venezia",
-    "away_team": "Monza",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-10-27",
-    "home_team": "Monza",
-    "away_team": "Venezia",
-    "home_goals": 2,
-    "away_goals": 2
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 4.59,
-    "away": 4.08,
-    "line": 9.5,
-    "p_over": 0.3716
-   },
-   "yellow_cards": {
-    "home": 1.77,
-    "away": 1.77,
-    "line": 4.5,
-    "p_over": 0.2835
-   },
-   "shots": {
-    "home": 16.17,
-    "away": 12.29,
-    "line": 24.5,
-    "p_over": 0.7384
-   },
-   "shots_on_target": {
-    "home": 4.96,
-    "away": 4.43,
-    "line": 8.5,
-    "p_over": 0.5823
    }
   }
  },
@@ -23869,6 +23923,13 @@
  "2027-05-02_Monza_Venezia": {
   "h2h": [
    {
+    "date": "2026-12-20",
+    "home_team": "Venezia",
+    "away_team": "Monza",
+    "home_goals": 1,
+    "away_goals": 2
+   },
+   {
     "date": "2025-04-12",
     "home_team": "Venezia",
     "away_team": "Monza",
@@ -24108,6 +24169,13 @@
  "2027-05-02_Udinese_Genoa": {
   "h2h": [
    {
+    "date": "2026-12-20",
+    "home_team": "Genoa",
+    "away_team": "Udinese",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
     "date": "2026-03-20",
     "home_team": "Genoa",
     "away_team": "Udinese",
@@ -24134,13 +24202,6 @@
     "away_team": "Genoa",
     "home_goals": 0,
     "away_goals": 2
-   },
-   {
-    "date": "2024-02-24",
-    "home_team": "Genoa",
-    "away_team": "Udinese",
-    "home_goals": 2,
-    "away_goals": 0
    }
   ],
   "stat_predictions": {
@@ -24874,6 +24935,13 @@
  "2027-05-16_Cagliari_Torino": {
   "h2h": [
    {
+    "date": "2026-12-20",
+    "home_team": "Torino",
+    "away_team": "Cagliari",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
     "date": "2026-05-17",
     "home_team": "Cagliari",
     "away_team": "Torino",
@@ -24899,13 +24967,6 @@
     "home_team": "Cagliari",
     "away_team": "Torino",
     "home_goals": 3,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-01-26",
-    "home_team": "Cagliari",
-    "away_team": "Torino",
-    "home_goals": 1,
     "away_goals": 2
    }
   ],

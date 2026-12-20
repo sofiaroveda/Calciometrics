@@ -121,51 +121,51 @@
  },
  {
   "position": 11,
-  "team": "Genoa",
-  "played": 15,
+  "team": "Torino",
+  "played": 16,
   "won": 5,
-  "drawn": 2,
-  "lost": 8,
-  "goals_for": 15,
+  "drawn": 4,
+  "lost": 7,
+  "goals_for": 22,
   "goals_against": 25,
-  "goal_diff": -10,
-  "points": 17
+  "goal_diff": -3,
+  "points": 19
  },
  {
   "position": 12,
-  "team": "Cagliari",
-  "played": 15,
-  "won": 5,
-  "drawn": 2,
-  "lost": 8,
-  "goals_for": 11,
-  "goals_against": 21,
-  "goal_diff": -10,
-  "points": 17
+  "team": "Monza",
+  "played": 16,
+  "won": 6,
+  "drawn": 1,
+  "lost": 9,
+  "goals_for": 26,
+  "goals_against": 31,
+  "goal_diff": -5,
+  "points": 19
  },
  {
   "position": 13,
-  "team": "Torino",
-  "played": 15,
-  "won": 4,
-  "drawn": 4,
-  "lost": 7,
-  "goals_for": 21,
-  "goals_against": 25,
-  "goal_diff": -4,
-  "points": 16
+  "team": "Cagliari",
+  "played": 16,
+  "won": 5,
+  "drawn": 2,
+  "lost": 9,
+  "goals_for": 11,
+  "goals_against": 22,
+  "goal_diff": -11,
+  "points": 17
  },
  {
   "position": 14,
-  "team": "Monza",
-  "played": 15,
+  "team": "Genoa",
+  "played": 16,
   "won": 5,
-  "drawn": 1,
+  "drawn": 2,
   "lost": 9,
-  "goals_for": 24,
-  "goals_against": 30,
-  "goal_diff": -6,
-  "points": 16
+  "goals_for": 15,
+  "goals_against": 27,
+  "goal_diff": -12,
+  "points": 17
  },
  {
   "position": 15,
@@ -193,6 +193,18 @@
  },
  {
   "position": 17,
+  "team": "Udinese",
+  "played": 16,
+  "won": 3,
+  "drawn": 3,
+  "lost": 10,
+  "goals_for": 18,
+  "goals_against": 33,
+  "goal_diff": -15,
+  "points": 12
+ },
+ {
+  "position": 18,
   "team": "Fiorentina",
   "played": 16,
   "won": 3,
@@ -204,19 +216,19 @@
   "points": 12
  },
  {
-  "position": 18,
+  "position": 19,
   "team": "Venezia",
-  "played": 15,
+  "played": 16,
   "won": 3,
   "drawn": 2,
-  "lost": 10,
-  "goals_for": 10,
-  "goals_against": 26,
-  "goal_diff": -16,
+  "lost": 11,
+  "goals_for": 11,
+  "goals_against": 28,
+  "goal_diff": -17,
   "points": 11
  },
  {
-  "position": 19,
+  "position": 20,
   "team": "Parma",
   "played": 16,
   "won": 3,
@@ -226,17 +238,5 @@
   "goals_against": 30,
   "goal_diff": -18,
   "points": 11
- },
- {
-  "position": 20,
-  "team": "Udinese",
-  "played": 15,
-  "won": 2,
-  "drawn": 3,
-  "lost": 10,
-  "goals_for": 16,
-  "goals_against": 33,
-  "goal_diff": -17,
-  "points": 9
  }
 ]
