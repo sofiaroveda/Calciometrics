@@ -1815,3 +1815,9 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
 /* What if?: matchday groups on the page between hairlines, sentence-case headings */
 .v2 .whatif-md { background: none; border: none; border-top: 1px solid var(--border); border-radius: 0; box-shadow: none; padding: 12px 0 4px; margin: 0; }
 .v2 .whatif-md summary { font-family: var(--font); text-transform: none; letter-spacing: 0; font-size: 1.05rem; }
+
+/* Match of the week after full time: the score in the middle, the winner's chance stays bright */
+.motw-score { font-family: var(--font-display); font-weight: 700; font-size: 3.4rem; line-height: 1; color: var(--on-pitch); font-variant-numeric: tabular-nums; }
+.motw:has(.draw.final) .motw-side:not(.won):not(.draw) .motw-pct { opacity: 0.55; }
+@media (max-width: 600px) { .motw-score { font-size: 2.4rem; } }
+.v2 .motw .chance-bar.decided .prob-seg:not(.happened) { background: rgb(255 255 255 / 0.14); }

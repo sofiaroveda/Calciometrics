@@ -15,13 +15,13 @@ async function main() {
   enableTooltips();
   try {
     // Load both files at the same time rather than one after another
-    const [summary, matches, simulation] = await Promise.all([
-      loadData("summary"), loadData("matches"), loadData("simulation"),
+    const [summary, matches, simulation, market] = await Promise.all([
+      loadData("summary"), loadData("matches"), loadData("simulation"), loadData("market"),
     ]);
     allMatches = matches;
     document.getElementById("season").textContent = summary.season;
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
-    renderSpotlight(matches, simulation);
+    renderSpotlight(matches, simulation, market, summary.current_matchday);
     renderTalkingPoints(matches, simulation);
     setUpStrip({ matches, total: summary.matchdays, next: summary.current_matchday, onShow: renderMatchday });
   } catch (error) {
@@ -31,16 +31,29 @@ async function main() {
 
 // ---------- Small helpers about one match ----------
 
-// ---------- Match of the week: the biggest upcoming game, in the hero ----------
+// ---------- Match of the week: the biggest game of the matchday, in the hero ----------
 
-function renderSpotlight(matches, simulation) {
+/**
+ * Everyone's chances as they stood before `matchday` started (the Market's checkpoint after the
+ * previous matchday), so the pick is made once and stays put while the matchday is played.
+ */
+function chancesBefore(matchday, market, simulation) {
+  const before = market?.checkpoints?.find((c) => c.label !== "Now" && c.matchday === matchday - 1);
+  const list = before ? Object.entries(before.teams).map(([team, t]) => ({ team, ...t })) : simulation.teams;
+  return Object.fromEntries(list.map((t) => [t.team, t]));
+}
+
+function renderSpotlight(matches, simulation, market, currentMatchday) {
   const upcoming = matches.filter((m) => m.status === "upcoming" && probs(m, MAIN));
   if (!upcoming.length) return; // season over: no spotlight
-  const nextMatchday = Math.min(...upcoming.map((m) => m.matchday));
-  const teams = Object.fromEntries(simulation.teams.map((t) => [t.team, t]));
-  const match = matchOfTheWeek(upcoming.filter((m) => m.matchday === nextMatchday), teams);
+  const matchday = currentMatchday ?? Math.min(...upcoming.map((m) => m.matchday));
+  const teams = chancesBefore(matchday, market, simulation);
+  // Chosen from the whole matchday, played games included, so it doesn't change after kick-off
+  const match = matchOfTheWeek(matches.filter((m) => m.matchday === matchday), teams);
   if (!match) return;
   const p = probs(match, MAIN);
+  const played = match.status === "played";
+  const happened = played ? RESULT_TO_OUTCOME[match.result] : null;
 
   // The card is washed in the two clubs' colours, home from the left and away from the right
   const card = el("a", "motw");
@@ -50,20 +63,37 @@ function renderSpotlight(matches, simulation) {
 
   const top = el("div", "motw-top");
   top.append(el("span", "motw-tag", "Match of the week"),
-    el("span", "", `Matchday ${match.matchday} · ${formatDate(match.date)}${match.time ? ` · ${match.time}` : ""}`));
+    el("span", "", `Matchday ${match.matchday} · ${formatDate(match.date)}${played ? " · Full time" : match.time ? ` · ${match.time}` : ""}`));
 
   const side = (team, chance, cls) => {
-    const box = el("div", `motw-side ${cls}`);
+    const box = el("div", `motw-side ${cls}${happened === cls ? " won" : ""}`);
     box.append(kitBadge(team), el("span", "motw-name", team), el("span", "motw-pct", percent(chance)), el("span", "motw-label", "to win"));
     return box;
   };
   const draw = el("div", "motw-side draw");
-  draw.append(el("span", "motw-pct", percent(p.draw)), el("span", "motw-label", "draw"));
+  if (played) {
+    // After full time the score takes the middle; our draw chance moves underneath it
+    draw.classList.add("final");
+    draw.append(el("span", "motw-score", `${match.home_goals}–${match.away_goals}`),
+      el("span", "motw-label", `${happened === "draw" ? "✓ " : ""}draw ${percent(p.draw)}`));
+  } else {
+    draw.append(el("span", "motw-pct", percent(p.draw)), el("span", "motw-label", "draw"));
+  }
   const row = el("div", "motw-teams");
   row.append(side(match.home_team, p.home, "home"), draw, side(match.away_team, p.away, "away"));
 
-  card.append(top, row, chanceBar(p, match, null), el("p", "motw-why", whyItMatters(match, teams)));
+  card.append(top, row, chanceBar(p, match, happened), el("p", "motw-why", played ? verdict(match, p, happened) : whyItMatters(match, teams)));
   document.getElementById("spotlight").append(card);
+}
+
+/** One line after full time: how our prediction did. */
+function verdict(match, p, happened) {
+  const fav = ["home", "draw", "away"].reduce((a, b) => (p[b] > p[a] ? b : a));
+  const name = (o) => (o === "home" ? match.home_team : o === "away" ? match.away_team : "a draw");
+  const what = happened === "draw" ? "A draw" : `${name(happened)} won`;
+  if (happened === fav) return `${what}, the result we thought most likely (${percent(p[happened])}).`;
+  if (p[happened] < 0.25) return `${what}: an upset. We gave it ${percent(p[happened])}.`;
+  return `${what}. We gave it ${percent(p[happened])}; we had ${name(fav)} as the most likely result.`;
 }
 
 /**
