@@ -4,28 +4,39 @@ import { percent, probs } from "./common.js";
 
 const MAIN = "dc"; // our prediction = the goals model
 
+// The big rivalries, which get a small boost whatever the table says
+const RIVALRIES = { "Inter|Milan": "The Milan derby", "Lazio|Roma": "The Rome derby", "Juventus|Torino": "The Turin derby", "Inter|Juventus": "The Derby d'Italia" };
+const rivalry = (m) => RIVALRIES[[m.home_team, m.away_team].sort().join("|")];
+
+/** How good a season a team is heading for: 0 at 35 expected points or fewer, 1 at 80 or more. */
+const quality = (t) => Math.max(0, Math.min(1, (t.exp_points - 35) / 45));
+
 /**
- * How much is at stake for a team, from its season chances: title chances count most, and a
- * top-4 or relegation chance counts most when it is still open (near 50%, not already settled).
- * `t` has p_title, p_top4 and p_relegation (from the simulation or a Market checkpoint).
+ * How much two teams are fighting over the same thing. Each race counts only as much as it does
+ * for the less involved team, so a title contender against a relegation candidate scores nothing.
+ * Title chances count most; top 4 and relegation count most when still open (near 50%).
  */
-export function stake(t) {
+function sharedStake(a, b) {
   const open = (p) => 4 * p * (1 - p); // 0 when settled (0% or 100%), 1 at 50%
-  return 3 * t.p_title + open(t.p_top4) + open(t.p_relegation);
+  const both = (value) => Math.min(value(a), value(b));
+  return 3 * both((t) => t.p_title) + both((t) => open(t.p_top4)) + 0.5 * both((t) => open(t.p_relegation));
 }
 
 /**
- * The match with the most at stake for both sides among `candidates` (one matchday's games).
- * `teams` maps each team name to its chances, with a `team` field.
+ * The biggest match among `candidates` (one matchday's games): two good teams, in the same race,
+ * in a game that looks close, with a boost for the big rivalries.
+ * `teams` maps each team name to p_title, p_top4, p_relegation and exp_points
+ * (from the simulation or a Market checkpoint).
  */
 export function matchOfTheWeek(candidates, teams) {
   const games = candidates.filter((m) => probs(m, MAIN) && teams[m.home_team] && teams[m.away_team]);
   if (!games.length) return null;
-  // Both sides need something at stake (the smaller stake counts double), and a close game beats a mismatch
   const score = (m) => {
-    const [a, b] = [stake(teams[m.home_team]), stake(teams[m.away_team])];
+    const [a, b] = [teams[m.home_team], teams[m.away_team]];
+    const [qa, qb] = [quality(a), quality(b)];
     const p = probs(m, MAIN);
-    return (a + b + 2 * Math.min(a, b)) * (1.2 - Math.abs(p.home - p.away));
+    const size = qa + qb + 2 * Math.min(qa, qb) + sharedStake(a, b); // the weaker side counts extra
+    return size * (1.2 - Math.abs(p.home - p.away)) * (rivalry(m) ? 1.25 : 1);
   };
   return games.reduce((a, b) => (score(b) > score(a) ? b : a));
 }
@@ -43,6 +54,14 @@ export function whyItMatters(match, teams) {
   const inRace = (t) => t.p_top4 >= 0.15 && t.p_top4 <= 0.95;
   if (inRace(a) && inRace(b)) {
     return `A fight for the Champions League: ${a.team} have a ${percent(a.p_top4)} chance of the top 4, ${b.team} ${percent(b.p_top4)}.`;
+  }
+  if (rivalry(match)) return `${rivalry(match)}: ${teamStake(a)}; ${teamStake(b)}.`;
+  // Not in the same race, but neighbours in the table
+  const gap = Math.abs(a.points - b.points);
+  if (gap <= 3 && Math.min(a.points, b.points) >= 10) { // early on, everyone is close
+    const [top, below] = a.points >= b.points ? [a, b] : [b, a];
+    return gap === 0 ? `Level in the table: both teams are on ${a.points} points.`
+      : `Close in the table: ${top.team} are on ${top.points} points, ${below.team} on ${below.points}.`;
   }
   return `${teamStake(a)}; ${teamStake(b)}.`;
 }

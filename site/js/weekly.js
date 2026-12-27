@@ -284,7 +284,7 @@ function render(n) {
       { text: `${luck.team}'s page →`, href: `team.html?team=${encodeURIComponent(luck.team)}` }));
   }
 
-  // Next up: the game with the most at stake in the following matchday, from the chances after this one
+  // Next up: the biggest game of the following matchday, from the chances after this one
   const checkpoint = data.market.checkpoints.find((c) => c.matchday === n);
   const nextGames = data.matches.filter((m) => m.matchday === n + 1);
   const watch = checkpoint && matchOfTheWeek(nextGames, checkpoint.teams);
