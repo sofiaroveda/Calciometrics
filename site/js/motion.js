@@ -53,11 +53,25 @@ new MutationObserver((records) => {
   for (const r of records) r.addedNodes.forEach(scan);
 }).observe(document.body, { childList: true, subtree: true });
 
-/* ---------- The rod of clubs at the foot of the page ---------- */
+/* ---------- Last of all: the rod of clubs, and counting the visit ---------- */
 
-// Fetched only once the page itself is up, so it never holds up the matches
-const clubs = () => import("./clubs.js").catch(() => {});
-const later = () => (window.requestIdleCallback ? requestIdleCallback(clubs, { timeout: 2000 }) : setTimeout(clubs, 500));
+// Both wait until the page itself is up, so they never hold up the matches
+function extras() {
+  import("./clubs.js").catch(() => {});
+  countVisit();
+}
+
+/** Visit counts, without cookies (goatcounter.com). Only on the real site, not on a test copy. */
+function countVisit() {
+  if (location.hostname !== "sofiaroveda.github.io" || window.top !== window) return;
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://gc.zgo.at/count.js";
+  script.dataset.goatcounter = "https://calciometrics.goatcounter.com/count";
+  document.head.append(script);
+}
+
+const later = () => (window.requestIdleCallback ? requestIdleCallback(extras, { timeout: 2000 }) : setTimeout(extras, 500));
 if (document.documentElement.classList.contains("loaded") || !document.querySelector("main[data-live]")) later();
 else {
   const shown = new MutationObserver(() => {
