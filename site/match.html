@@ -32,9 +32,10 @@
     <!-- Everything the page needs, asked for at once instead of one after another (tests/test_speed.py keeps this list right) -->
     <link rel="modulepreload" href="js/matchpage.js" />
     <link rel="modulepreload" href="js/motion.js" />
+    <link rel="modulepreload" href="js/men.js" />
     <link rel="modulepreload" href="js/common.js" />
-    <link rel="modulepreload" href="js/match.js" />
     <link rel="modulepreload" href="js/teams.js" />
+    <link rel="modulepreload" href="js/match.js" />
     <link rel="modulepreload" href="js/share.js" />
     <link rel="modulepreload" href="js/shareimage.js" />
     <link rel="modulepreload" href="js/stocks.js" />
@@ -87,6 +88,7 @@
     <main data-live class="container" id="match-main"></main>
 
     <footer class="site-footer">
+      <nav class="container clubs" id="clubs" aria-label="Every club"></nav>
       <div class="container small muted">
         Data: <a href="https://www.football-data.co.uk/">football-data.co.uk</a> and
         <a href="https://github.com/openfootball/football.json">openfootball</a>.

@@ -1,5 +1,7 @@
 // Upsets page: the Surprise Index. Every result is rated by how unlikely our prediction made it
 // before kick-off ("1 in 10" = we gave what happened a 10% chance), then ranked.
+import { rod } from "./men.js";
+import { KITS } from "./teams.js";
 import { loadData, formatDate, percent, el, probs, enableTooltips, showError } from "./common.js";
 import { RESULT_TO_OUTCOME, chanceText, matchHeader, matchUrl } from "./match.js";
 import { teamLink } from "./stocks.js";
@@ -92,7 +94,10 @@ function renderRanking(rated, season) {
     const index = el("span", "upset-index", oneIn(chanceOfResult(match)));
     index.title = "Surprise Index: how unlikely we thought this result was before kick-off";
     top.append(index);
-    card.append(top, matchHeader(match), el("p", "upset-text", `${sentence(match)}.`));
+    // "1 in 9.6" as players: one in the winners' colours (grey for a draw) among the faded rest
+    const others = Math.max(1, Math.round(1 / chanceOfResult(match)) - 1);
+    card.append(top, matchHeader(match), el("p", "upset-text", `${sentence(match)}.`),
+      rod([{ men: 1, kit: match.result === "D" ? null : KITS[beneficiary(match)] ?? null }, { men: others, kit: null, off: true }]));
     link.append(card);
     list.append(link);
   });

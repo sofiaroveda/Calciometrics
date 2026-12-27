@@ -241,7 +241,7 @@ function render(n) {
     tiles.push({ label: "The big move", big: `${percent(from)} → ${percent(to)}`, small: `${team}, ${metric.noun}` });
     stories.push(story("The big move", `${team}: ${metric.noun} ${percent(from)} → ${percent(to)}.`,
       game ? `That came after they ${resultPhrase(game, team)}.` : "They didn't play this matchday: their rivals' results did it.",
-      { text: `${team}'s page →`, href: `team.html?team=${encodeURIComponent(team)}` }));
+      { text: `${team}'s page`, href: `team.html?team=${encodeURIComponent(team)}` }));
   }
 
   if (surprise) {
@@ -249,7 +249,7 @@ function render(n) {
     if (surprise.chance < SHOCK_BELOW) tiles.push({ label: "The shock", big: oneIn(surprise.chance), small: scoreLine(m) });
     stories.push(surprise.chance < SHOCK_BELOW
       ? story("The shock", `${scoreLine(m)}.`, `We gave ${chanceOf(m, OUTCOME[m.result], surprise.chance)}: a ${oneIn(surprise.chance)} result, ${seasonRank(m)}.`,
-        { text: "All the season's upsets →", href: "upsets.html" })
+        { text: "All the season's upsets", href: "upsets.html" })
       : story("No real shocks", "Everything went roughly to plan.",
         `The least likely result was ${scoreLine(m)}, and even that we gave a ${percent(surprise.chance)} chance.`));
   }
@@ -263,7 +263,7 @@ function render(n) {
     stories.push(story("How we did", `We called ${ours.hits} of ${card.games} results; the bookmakers ${market.hits}.`,
       `Judging the chances themselves, not just the picks, ${beat ? "our model beat the bookmakers this matchday" : "the bookmakers came out ahead this matchday"}. `
       + (record.total > 1 ? `Season so far: we have beaten them in ${record.won} of ${record.total} matchdays.` : ""),
-      { text: "Matchday by matchday →", href: "lab.html" }));
+      { text: "Matchday by matchday", href: "lab.html" }));
   }
 
   if (gap) {
@@ -281,7 +281,7 @@ function render(n) {
       `${luck.team}: ${luck.points} points, against ${luck.expected.toFixed(1)} expected.`,
       `That's ${Math.abs(diff).toFixed(1)} ${diff > 0 ? "more" : "fewer"} than our pre-match predictions added up to, the biggest gap in Serie A. `
       + (diff > 0 ? "Either they're better than we think, or the bounces are going their way." : "Either they're weaker than we think, or the bounces aren't going their way."),
-      { text: `${luck.team}'s page →`, href: `team.html?team=${encodeURIComponent(luck.team)}` }));
+      { text: `${luck.team}'s page`, href: `team.html?team=${encodeURIComponent(luck.team)}` }));
   }
 
   // Next up: the biggest game of the following matchday, from the chances after this one

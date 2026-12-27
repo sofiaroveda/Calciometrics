@@ -52,3 +52,18 @@ scan(document.body);
 new MutationObserver((records) => {
   for (const r of records) r.addedNodes.forEach(scan);
 }).observe(document.body, { childList: true, subtree: true });
+
+/* ---------- The rod of clubs at the foot of the page ---------- */
+
+// Fetched only once the page itself is up, so it never holds up the matches
+const clubs = () => import("./clubs.js").catch(() => {});
+const later = () => (window.requestIdleCallback ? requestIdleCallback(clubs, { timeout: 2000 }) : setTimeout(clubs, 500));
+if (document.documentElement.classList.contains("loaded") || !document.querySelector("main[data-live]")) later();
+else {
+  const shown = new MutationObserver(() => {
+    if (!document.documentElement.classList.contains("loaded")) return;
+    shown.disconnect();
+    later();
+  });
+  shown.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+}

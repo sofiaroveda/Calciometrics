@@ -1,6 +1,7 @@
 // Match page (match.html?id=...): the report, scorers and stats after full time; our prediction,
 // the most likely scores and the form guide before kick-off; past meetings either way.
-import { loadData, el, formatDate, percent, probs, probabilityBar, enableTooltips, showError } from "./common.js";
+import { chanceRod } from "./men.js";
+import { loadData, el, formatDate, percent, probs, enableTooltips, showError } from "./common.js";
 import { RESULT_TO_OUTCOME, chanceText, favourite, verdict, scoreMatrix } from "./match.js";
 import { shareButton } from "./share.js";
 import { drawMatchImage } from "./shareimage.js";
@@ -80,7 +81,7 @@ function predictionBlock(match) {
   if (!p) return el("p", "muted", "Prediction not available.");
   const happened = match.status === "played" ? RESULT_TO_OUTCOME[match.result] : null;
   const box = el("div", "match");
-  box.append(probabilityBar(p, match, "Our prediction", happened, { big: true }), verdict(match, p, happened));
+  box.append(chanceRod(p, match, happened, { names: true, cls: "big" }), verdict(match, p, happened));
   return box;
 }
 

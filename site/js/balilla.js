@@ -6,7 +6,7 @@
 //
 // It only draws while something moves, and stops when it is off screen or the tab is hidden.
 
-import { KITS } from "./teams.js";
+import { matchKits } from "./teams.js";
 
 const THREE_URL = "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.min.js";
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -19,15 +19,6 @@ const RODS = [["home", 1], ["home", 2], ["away", 3], ["home", 5], ["away", 5], [
 
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-
-/** Both kits; when they look alike (Bologna v Genoa) the away side wears white with its own trim. */
-function kitsFor(home, away) {
-  const plain = { pattern: "plain", base: "#9a9a9a", detail: "#d0d0d0" };
-  const [h, a] = [KITS[home] ?? plain, KITS[away] ?? plain];
-  const far = (x, y) => Math.hypot(...rgb(x).map((v, i) => v - rgb(y)[i])) > 70;
-  if (far(h.base, a.base) || far(h.detail, a.detail)) return [h, a];
-  return [h, { pattern: "trim", base: "#f4f4ef", detail: a.base }];
-}
 
 /** One side of a shirt as a picture, to wrap round a player. */
 function shirtCanvas({ pattern, base, detail }) {
@@ -146,7 +137,7 @@ export async function createTable(stage, home, away) {
   }
 
   /* ----- Players and rods ----- */
-  const kits = kitsFor(home, away);
+  const kits = matchKits(home, away);
   const steel = paint("#d5dade", 0.22, 0.85), grip = paint("#17191b", 0.5), skin = paint("#d9a47c", 0.5), hair = paint("#2b1c14", 0.6);
   const looks = kits.map((kit) => {
     const [r, g, b] = rgb(kit.base);

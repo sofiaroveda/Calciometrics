@@ -1479,35 +1479,23 @@ html:not(.loaded) .hero .slot:empty {
 .motw-tag { font-weight: 700; color: var(--on-pitch); }
 .motw-teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: var(--space-12); margin: var(--space-16) 0 var(--space-16); }
 .motw-side { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: var(--space-12); align-items: center; }
-.motw-side .kit { grid-row: 1; width: 40px; height: 38px; }
 .motw-name { grid-row: 1; font-weight: 700; font-size: var(--text-20); }
 .motw-pct { grid-column: 1 / -1; font-family: var(--font-display); font-weight: 700; font-size: var(--text-48); line-height: 1; margin-top: var(--space-12); font-variant-numeric: tabular-nums; }
 .motw-label { grid-column: 1 / -1; font-size: var(--text-12); color: var(--on-pitch-muted); }
 .motw-side.away { grid-template-columns: 1fr auto; text-align: right; }
-.motw-side.away .kit { grid-column: 2; }
 .motw-side.away .motw-name { grid-column: 1; }
 .motw-side.draw { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .motw-side.draw .motw-pct { font-size: var(--text-32); color: var(--on-pitch-muted); }
 .motw-why { margin: var(--space-12) 0 0; font-size: var(--text-14); color: rgba(255, 255, 255, 0.78); }
-.motw .chance-numbers { display: none; } /* the big numbers above already say it */
 @media (max-width: 480px) {
   .motw { padding: var(--space-16); }
   .motw-pct { font-size: var(--text-40); }
   .motw-name { font-size: var(--text-16); }
-  .motw-side .kit { width: 30px; height: 29px; }
   .motw-side.draw .motw-pct { font-size: var(--text-24); }
 }
 
 /* ---------- The thin chance bar, with numbers under their own part ---------- */
-.v2 .chance-bar { display: flex; gap: var(--space-4); height: 6px; }
-.v2 .chance-bar .prob-seg { flex-basis: 0; min-width: 3px; border-radius: var(--radius-2); font-size: 0; }
-.v2 .chance-bar.decided .prob-seg:not(.happened) { opacity: 1; background: var(--border); }
-.v2 .motw .chance-bar .prob-seg.draw { background: rgba(255, 255, 255, 0.35); }
 .chance-numbers { display: flex; gap: var(--space-4); margin-top: var(--space-4); font-size: var(--text-12); font-variant-numeric: tabular-nums; color: var(--text-muted); }
-.chance-n { flex-basis: 0; min-width: 2.6em; white-space: nowrap; }
-.chance-n.draw { text-align: center; }
-.chance-n.away { text-align: right; }
-.chance-n.happened { color: var(--text); font-weight: 700; }
 
 /* ---------- Matchday strip: text tabs with an underline, not pills ---------- */
 .v2 .md-strip { margin-top: var(--space-24); border-top: 1px solid var(--line); }
@@ -1531,31 +1519,8 @@ html:not(.loaded) .hero .slot:empty {
 .v2 .md-chip:active { transform: none; }
 
 /* ---------- The story so far: a strip of numbers, no boxes ---------- */
-.story { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--space-32); }
-.story-item {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  padding: var(--space-16) 0 var(--space-16);
-  border-top: 1px solid var(--border);
-  color: inherit;
-  text-decoration: none;
-}
-.story-kicker { font-size: var(--text-12); font-weight: 600; color: var(--text-muted); }
-.story-headline { font-family: var(--font-display); font-weight: 700; font-size: var(--text-24); line-height: round(up, 1.1em, 4px); margin: var(--space-4) 0 var(--space-2); }
-.story-detail { font-size: var(--text-14); color: var(--text-muted); }
-.story-arrow { margin-top: var(--space-8); font-size: var(--text-14); font-weight: 600; color: var(--accent); }
-a.story-item:hover .story-headline { color: var(--accent); }
-.v2 .story-more { display: inline-block; margin-top: var(--space-8); }
-@media (max-width: 720px) { .story { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 480px) {
-  .story { column-gap: var(--space-16); }
-  .story-headline { font-size: var(--text-20); }
-}
-
 /* ---------- Fixtures: one list, a row per match ---------- */
 .fixtures-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-4) var(--space-16); }
-.fixtures-head .legend { margin: 0; font-size: var(--text-12); }
 .fixture-date { font-family: var(--font); font-size: var(--text-14); font-weight: 600; color: var(--text-muted); text-transform: none; letter-spacing: 0; margin: var(--space-24) 0 var(--space-8); }
 .fixtures { border-top: 1px solid var(--border); }
 .fixture {
@@ -1581,7 +1546,6 @@ a.story-item:hover .story-headline { color: var(--accent); }
 .fx-tag { font-size: var(--text-12); font-weight: 700; letter-spacing: 0.02em; }
 .fx-tag.good { color: var(--good); }
 .fx-tag.bad { color: var(--bad); }
-.fixture .chance { grid-column: 1 / -1; margin-top: var(--space-12); }
 .fixtures-note { margin-top: var(--space-16); }
 @media (max-width: 480px) {
   .fixture { grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr); column-gap: var(--space-8); }
@@ -1801,7 +1765,6 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
 .motw-score { font-family: var(--font-display); font-weight: 700; font-size: var(--text-56); line-height: 1; color: var(--on-pitch); font-variant-numeric: tabular-nums; }
 .motw:has(.draw.final) .motw-side:not(.won):not(.draw) .motw-pct { opacity: 0.55; }
 @media (max-width: 600px) { .motw-score { font-size: var(--text-40); } }
-.v2 .motw .chance-bar.decided .prob-seg:not(.happened) { background: rgb(255 255 255 / 0.14); }
 
 /* ==========================================================================
    Page rhythm: the same few distances on every page.
@@ -1865,13 +1828,107 @@ html:not(.loaded) main[data-live], html:not(.loaded) main[data-live] ~ footer { 
 /* Parts of the banner that are filled in by script keep their place from the start */
 .site-header .container { min-height: 69px; }
 .md-scroller { min-height: 66px; }
-html:not(.loaded) #spotlight { min-height: 397px; margin: 0; border: none; background: none; animation: none; }
+html:not(.loaded) #spotlight { min-height: 372px; margin: var(--space-24) 0 var(--space-32); border: none; background: none; animation: none; }
 html:not(.loaded) .hero:has(#team-name) { min-height: 205px; }
 html:not(.loaded) .hero:has(#match-title) { min-height: 198px; }
 @media (max-width: 600px) {
   .site-header .container { min-height: 61px; }
-  html:not(.loaded) #spotlight { min-height: 384px; }
+  html:not(.loaded) #spotlight { min-height: 393px; }
   html:not(.loaded) .hero:has(#team-name) { min-height: 221px; }
   html:not(.loaded) .hero:has(#match-title) { min-height: 250px; }
 }
 #luck:empty { min-height: 480px; }
+
+/* ==========================================================================
+   Calcio balilla: players on a rod (js/men.js)
+   The steel rod runs through their chests; the numbers sit underneath.
+   ========================================================================== */
+:root { --man-w: 14px; --man-h: 28px; --man-grey: color-mix(in srgb, var(--text) 32%, var(--bg)); --man-line: color-mix(in srgb, var(--text) 40%, transparent); --steel: color-mix(in srgb, var(--text) 45%, var(--bg)); }
+.men-sprite { position: absolute; width: 0; height: 0; }
+.man { display: block; width: var(--man-w); height: var(--man-h); flex: none; }
+.man-line { fill: none; stroke: var(--man-line); stroke-width: 0.7; }
+.rod { position: relative; display: flex; }
+.rod::before, .clubs-rod::before { content: ""; position: absolute; left: 0; right: 0; top: calc(var(--man-h) * 0.4); height: 2px; background: var(--steel); }
+/* The rubber grip at the end you'd hold */
+.rod::after { content: ""; position: absolute; right: -2px; top: calc(var(--man-h) * 0.4 - 3px); width: 16px; height: 8px; border-radius: var(--radius-4); background: var(--text); }
+.rod { padding-right: var(--space-24); }
+.rod-group { position: relative; flex: 1 1 0; min-width: 0; }
+.rod-group.empty { flex: 0 0 32px; }
+.rod-men { display: flex; justify-content: space-around; min-height: var(--man-h); }
+.rod-label { display: block; margin-top: var(--space-4); text-align: center; font-size: var(--text-12); color: var(--text-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rod-group.off .man { opacity: 0.28; }
+.rod-name { display: block; }
+.rod.big .rod-name { font-weight: 500; color: var(--text-muted); }
+.rod.big { --man-w: 24px; --man-h: 48px; }
+.rod.big .rod-label { font-size: var(--text-14); font-weight: 600; color: var(--text); margin-top: var(--space-8); }
+@media (max-width: 600px) { .rod.big { --man-w: 20px; --man-h: 40px; } .rod.big .rod-label { font-size: var(--text-12); white-space: normal; } }
+/* Pointing at a match gives its rod a spin */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .fixture:hover .man, .club:hover .man { animation: flick 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); } }
+@keyframes flick { from { transform: rotateX(0); } to { transform: rotateX(360deg); } }
+
+/* Match of the week fills the banner: no box, and the rod runs from edge to edge */
+.v2 .hero.motw-hero:not(.match-hero):not(.team-hero) {
+  overflow: clip;
+  background:
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.018) 0 64px, transparent 64px 128px),
+    linear-gradient(100deg, color-mix(in srgb, var(--home-c) 48%, var(--pitch)), var(--pitch) 46%, var(--pitch) 54%, color-mix(in srgb, var(--away-c) 40%, var(--pitch)));
+}
+.v2 .hero .motw, .v2 .hero .motw:hover { display: block; margin: var(--space-24) 0 var(--space-32); padding: 0; background: none; border: none; border-radius: 0; overflow: visible; }
+.motw::before, .v2 .hero.motw-hero:not(.match-hero):not(.team-hero)::before { content: none; }
+.motw-hero { --man-line: rgb(255 255 255 / 0.4); --man-grey: #93a69b; --steel: #b9c5be; }
+.v2 .motw-side { display: block; }
+.v2 .motw-side.draw { display: flex; }
+.motw-name { display: block; font-family: var(--font-display); font-size: var(--text-56); line-height: 1; }
+.v2 .motw-side .motw-pct { display: inline-block; margin-top: var(--space-8); }
+.motw-label { display: block; font-size: var(--text-14); margin-top: var(--space-4); }
+.motw .rod { --man-w: 32px; --man-h: 64px; padding-right: 0; cursor: pointer; }
+.motw .rod::before { left: -50vw; right: -50vw; height: 4px; }
+.motw .rod::after { content: none; }
+.motw .rod-label { display: none; }
+@media (max-width: 600px) {
+  .motw .rod { --man-w: 22px; --man-h: 44px; }
+  .motw-name { font-size: var(--text-32); }
+  .v2 .motw-side .motw-pct { font-size: var(--text-40); }
+}
+
+/* The story so far: one lead, then a plain list */
+.story { display: grid; grid-template-columns: 7fr 5fr; gap: var(--space-64); align-items: start; }
+.v2 .story-lead .story-headline { font-family: var(--font-display); font-weight: 700; font-size: var(--text-40); line-height: 44px; margin: 0 0 var(--space-32); text-wrap: balance; }
+.story-lead .small { margin: var(--space-16) 0; }
+.story-list { list-style: none; margin: 0; padding: 0; }
+.story-list li { padding: var(--space-12) 0; border-bottom: 1px solid var(--border); }
+.story-list li:first-child { padding-top: 0; }
+.story-list li > :first-child { display: block; font-weight: 700; color: var(--text); }
+.story-list span { font-size: var(--text-14); color: var(--text-muted); }
+@media (max-width: 820px) { .story { grid-template-columns: 1fr; gap: var(--space-32); } .v2 .story-lead .story-headline { font-size: var(--text-32); line-height: 36px; } }
+
+/* Fixtures: the match on the left, our ten replays of it on the right */
+.fixture { --man-w: 18px; --man-h: 36px; grid-template-columns: 96px 72px 96px minmax(0, 1fr); column-gap: var(--space-16); align-items: center; }
+.fx-team.home { justify-content: flex-end; text-align: right; }
+.fx-team.away { justify-content: flex-start; text-align: left; }
+.fixture .rod { margin-left: var(--space-48); }
+@media (max-width: 720px) {
+  .fixture { grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr); row-gap: var(--space-12); }
+  .fixture .rod { grid-column: 1 / -1; margin-left: 0; }
+}
+.upset .rod { margin-top: var(--space-12); }
+
+/* Every club on one rod, at the foot of every page */
+.clubs { min-height: 104px; margin-bottom: var(--space-32); }
+.clubs-title { margin: 0 0 var(--space-12); font-size: var(--text-14); font-weight: 600; }
+.clubs-rod { position: relative; display: grid; grid-template-columns: repeat(20, 1fr); row-gap: var(--space-16); }
+.club { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); padding: 0 0 var(--space-4); font-size: var(--text-12); color: var(--text-muted); text-decoration: none; }
+.clubs-rod { --man-w: 20px; --man-h: 40px; }
+.club:hover { color: var(--text); }
+@media (max-width: 720px) {
+  .clubs { min-height: 188px; }
+  .clubs-rod { grid-template-columns: repeat(10, 1fr); }
+  .clubs-rod::before { content: none; }
+  .club::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: calc(var(--man-h) * 0.4); height: 2px; background: var(--steel); }
+  .clubs-rod { isolation: isolate; }
+}
+.fallen { display: block; width: 96px; height: 48px; margin-bottom: var(--space-16); }
+/* Match pages: the same wash of both clubs' colours over the green as Match of the week */
+.v2 .hero.match-hero { background: linear-gradient(100deg, color-mix(in srgb, var(--home-c) 48%, var(--pitch)), var(--pitch) 46%, var(--pitch) 54%, color-mix(in srgb, var(--away-c) 40%, var(--pitch))); }
+.v2 .hero.match-hero h1 { font-family: var(--font-display); font-size: var(--text-48); line-height: 48px; letter-spacing: 0; }
+@media (max-width: 600px) { .v2 .hero.match-hero h1 { font-size: var(--text-32); line-height: 36px; } }

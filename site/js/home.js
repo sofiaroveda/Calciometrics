@@ -1,8 +1,9 @@
 // Matches page: talking points, then one matchday at a time with our prediction for each match.
-import { loadData, formatDate, percent, el, probs, outcomeLegend, enableTooltips, showError } from "./common.js";
+import { loadData, formatDate, percent, el, probs, enableTooltips, showError } from "./common.js";
 import { RESULT_TO_OUTCOME, chanceText, favourite, groupByDate, matchdayStatus, matchUrl, outlook, scoreMatrix } from "./match.js";
 import { setUpStrip } from "./strip.js";
-import { kitBadge, teamColour } from "./teams.js";
+import { chanceRod, rod, shareOut } from "./men.js";
+import { KITS, teamColour } from "./teams.js";
 import { matchOfTheWeek, whyItMatters } from "./story.js";
 
 // Our prediction comes from the goals model (Dixon-Coles), our most accurate model.
@@ -55,10 +56,12 @@ function renderSpotlight(matches, simulation, market, currentMatchday) {
   const played = match.status === "played";
   const happened = played ? RESULT_TO_OUTCOME[match.result] : null;
 
-  // The card is washed in the two clubs' colours, home from the left and away from the right
+  // The whole banner is washed in the two clubs' colours, home from the left and away from the right
   const card = el("article", "motw");
-  card.style.setProperty("--home-c", teamColour(match.home_team) ?? "#d9d9d9");
-  card.style.setProperty("--away-c", teamColour(match.away_team) ?? "#d9d9d9");
+  const hero = document.querySelector(".hero");
+  hero.classList.add("motw-hero");
+  hero.style.setProperty("--home-c", teamColour(match.home_team) ?? "#d9d9d9");
+  hero.style.setProperty("--away-c", teamColour(match.away_team) ?? "#d9d9d9");
 
   const top = el("div", "motw-top");
   top.append(el("span", "motw-tag", "Match of the week"),
@@ -66,7 +69,7 @@ function renderSpotlight(matches, simulation, market, currentMatchday) {
 
   const side = (team, chance, cls) => {
     const box = el("div", `motw-side ${cls}${happened === cls ? " won" : ""}`);
-    box.append(kitBadge(team), el("span", "motw-name", team), el("span", "motw-pct", percent(chance)), el("span", "motw-label", "to win"));
+    box.append(el("span", "motw-name", team), el("span", "motw-pct", percent(chance)), el("span", "motw-label", "to win"));
     return box;
   };
   const draw = el("div", "motw-side draw");
@@ -82,10 +85,12 @@ function renderSpotlight(matches, simulation, market, currentMatchday) {
   row.append(side(match.home_team, p.home, "home"), draw, side(match.away_team, p.away, "away"));
 
   const why = el("p", "motw-why", played ? verdict(match, p, happened) : whyItMatters(match, teams));
-  const more = el("a", "motw-link", "Full match page →");
+  const more = el("a", "motw-link", "Full match page");
   more.href = matchUrl(match);
   const stage = el("div", "motw-stage");
-  card.append(top, stage, row, chanceBar(p, match, happened), why, playItOut(match, stage, more));
+  const players = chanceRod(p, match, happened, { cls: "big bleed" });
+  players.addEventListener("click", () => spin(players));
+  card.append(top, stage, row, players, why, playItOut(match, stage, more));
   document.getElementById("spotlight").append(card);
 }
 
@@ -172,28 +177,10 @@ function verdict(match, p, happened) {
   return `${what}. We gave it ${percent(p[happened])}; we had ${name(fav)} as the most likely result.`;
 }
 
-/**
- * A thin home / draw / away bar with each number written under its own part of the bar.
- * After full time the outcome that happened stays in colour and the others go grey.
- */
-function chanceBar(p, match, happened) {
-  const wrap = el("div", "chance");
-  const bar = el("div", `prob-bar chance-bar${happened ? " decided" : ""}`);
-  const numbers = el("div", "chance-numbers");
-  bar.setAttribute("role", "img");
-  bar.setAttribute("aria-label", `Our prediction: ${match.home_team} win ${percent(p.home)}, draw ${percent(p.draw)}, ${match.away_team} win ${percent(p.away)}`);
-  for (const outcome of ["home", "draw", "away"]) {
-    const seg = el("span", `prob-seg ${outcome}${outcome === happened ? " happened" : ""}`);
-    seg.style.flexGrow = p[outcome];
-    const name = outcome === "home" ? match.home_team : outcome === "away" ? match.away_team : "Draw";
-    seg.dataset.tip = `${outcome === "draw" ? "Draw" : `${name} win`}: ${percent(p[outcome])}${outcome === happened ? " (what happened)" : ""}`;
-    bar.append(seg);
-    const n = el("span", `chance-n ${outcome}${outcome === happened ? " happened" : ""}`, percent(p[outcome]));
-    n.style.flexGrow = p[outcome];
-    numbers.append(n);
-  }
-  wrap.append(bar, numbers);
-  return wrap;
+/** Give the rod a flick, as you can't help doing. */
+function spin(players) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (const m of players.querySelectorAll(".man")) m.animate({ transform: ["rotateX(0)", "rotateX(720deg)"] }, { duration: 700, easing: "cubic-bezier(0.2, 0.7, 0.2, 1)" });
 }
 
 // ---------- Talking points: headlines worked out from the results ----------
@@ -246,8 +233,8 @@ function renderTalkingPoints(matches, simulation) {
     const chanceOf = (m) => probs(m, MAIN)[RESULT_TO_OUTCOME[m.result]];
     const shock = best(withPrediction, (m) => -chanceOf(m));
     const text = chanceText(shock, RESULT_TO_OUTCOME[shock.result], chanceOf(shock));
-    points.push(["Biggest shock", `${shock.home_team} ${shock.home_goals}–${shock.away_goals} ${shock.away_team}`,
-      `${text[0].toUpperCase() + text.slice(1)}. See all upsets →`, "upsets.html"]);
+    points.push([`${shock.home_team} ${shock.home_goals}–${shock.away_goals} ${shock.away_team}`,
+      `The biggest shock: ${text}.`, "upsets.html"]);
   }
 
   // In form: longest current unbeaten run (then most wins in that run, then goal difference)
@@ -258,7 +245,7 @@ function renderTalkingPoints(matches, simulation) {
     const run = unbeaten(hot);
     const w = winsInRun(hot);
     const span = run === hot.results.length ? `all ${run} games so far` : `their last ${run}`;
-    points.push(["In form", hot.team, w === run
+    points.push([hot.team, w === run
       ? `Won ${span}`
       : `Unbeaten in ${span} (${plural(w, "win")}, ${plural(run - w, "draw")})`]);
   }
@@ -268,7 +255,7 @@ function renderTalkingPoints(matches, simulation) {
   const cold = best(records, (r) => winless(r) * 1000 + currentRun(r.results, (x) => x === "L") * 10 - (r.gf - r.ga) / 100);
   if (winless(cold) >= 2) {
     const lossRun = currentRun(cold.results, (x) => x === "L");
-    points.push(["Struggling", cold.team, lossRun === winless(cold)
+    points.push([cold.team, lossRun === winless(cold)
       ? `Lost their last ${lossRun} in a row`
       : `No win in their last ${winless(cold)}`]);
   }
@@ -276,42 +263,56 @@ function renderTalkingPoints(matches, simulation) {
   // Goals: the most prolific attack
   const scorers = best(records, (r) => r.gf * 100 - r.results.length);
   const joint = records.filter((r) => r.gf === scorers.gf).length > 1;
-  points.push(["Goal machine", scorers.team,
+  points.push([scorers.team,
     `${scorers.gf} goals in ${scorers.results.length} games, ${joint ? "joint " : ""}most in Serie A`]);
 
-  // From the season simulation: who is likely to win it, and who is in trouble
-  if (simulation.remaining_matches > 0) {
-    const favourites = [...simulation.teams].sort((a, b) => b.p_title - a.p_title);
-    const [first, second] = favourites;
-    points.unshift(["Title race", `${first.team} ${percent(first.p_title)}`,
-      `Chance of winning the league, ahead of ${second.team} (${percent(second.p_title)}). From 10,000 simulated seasons.`]);
-    const danger = [...simulation.teams].sort((a, b) => b.p_relegation - a.p_relegation).slice(0, 3);
-    points.splice(1, 0, ["Relegation battle", danger.map((t) => t.team).join(", "),
-      `Most likely to go down: ${danger.map((t) => percent(t.p_relegation)).join(", ")} chance.`]);
-  }
-
   section.append(el("h2", "", "The story so far"));
-  const grid = el("div", "story");
-  for (const [kicker, headline, detail, href] of points) {
-    // An item with a link (e.g. Biggest shock -> Upsets page) is clickable as a whole
-    const item = href ? Object.assign(el("a", "story-item"), { href }) : el("article", "story-item");
-    item.append(el("div", "story-kicker", kicker), el("div", "story-headline", headline), el("div", "story-detail", detail.replace(" See all upsets →", "")));
-    if (href) item.append(el("span", "story-arrow", "All upsets →"));
-    grid.append(item);
+  const story = el("div", "story");
+  // The lead: the title race as ten seasons on a rod, from the season simulation
+  if (simulation.remaining_matches > 0) {
+    story.append(titleRace(simulation));
+    const danger = [...simulation.teams].sort((a, b) => b.p_relegation - a.p_relegation).slice(0, 3);
+    points.unshift([danger.map((t) => t.team).join(", "),
+      `Most likely to go down: ${danger.map((t) => percent(t.p_relegation)).join(", ")}.`]);
   }
+  const list = el("ul", "story-list");
+  for (const [headline, detail, href] of points) {
+    const item = el("li");
+    const head = href ? Object.assign(el("a", "", headline), { href }) : el("strong", "", headline);
+    item.append(head, el("span", "", detail));
+    list.append(item);
+  }
+  story.append(list);
   // The written-up version: the Weekly piece for the latest finished matchday
   // (a matchday counts as finished once 8 of its 10 games are played, the same rule as the Market's checkpoints)
   const counts = {};
   for (const m of played) counts[m.matchday] = (counts[m.matchday] ?? 0) + 1;
   const finished = Object.keys(counts).map(Number).filter((md) => counts[md] >= 8);
   if (!finished.length) {
-    section.append(grid);
+    section.append(story);
     return;
   }
   const latest = Math.max(...finished);
-  const more = el("a", "weekly-link story-more", `Read the weekly for matchday ${latest} →`);
+  const more = el("a", "weekly-link story-more", `Read the weekly for matchday ${latest}`);
   more.href = `weekly.html#matchday-${latest}`;
-  section.append(grid, more);
+  (story.querySelector(".story-lead") ?? story).append(more);
+  section.append(story);
+}
+
+const WORDS = ["never", "once", "twice", "three times", "four times", "five times", "six times", "seven times", "eight times", "nine times", "ten times"];
+
+/** "Inter win it five times in ten", with the ten seasons on a rod. */
+function titleRace(simulation) {
+  const teams = [...simulation.teams].sort((a, b) => b.p_title - a.p_title);
+  const men = shareOut(teams.map((t) => t.p_title));
+  const winners = teams.map((t, i) => ({ ...t, men: men[i] })).filter((t) => t.men);
+  const lead = el("div", "story-lead");
+  lead.append(
+    el("p", "story-headline", `Play the season ten times and ${winners[0].team} win it ${WORDS[winners[0].men]}.`),
+    rod(winners.map((t) => ({ men: t.men, kit: KITS[t.team] ?? null, name: t.team, label: percent(t.p_title), tip: `${t.team}: ${percent(t.p_title)} chance of winning the league` })),
+      { cls: "big", aria: `Chance of winning the league: ${winners.map((t) => `${t.team} ${percent(t.p_title)}`).join(", ")}` }),
+    el("p", "muted small", "One player for each season in ten, from 10,000 simulated seasons."));
+  return lead;
 }
 
 // ---------- One matchday ----------
@@ -322,7 +323,7 @@ function renderMatchday(n) {
   const container = document.getElementById("matchday");
   const matches = allMatches.filter((m) => m.matchday === n);
   const head = el("div", "fixtures-head");
-  head.append(el("h2", "", matchdayStatus(n, matches).replace(" · ", ", ")), outcomeLegend());
+  head.append(el("h2", "", matchdayStatus(n, matches).replace(" · ", ", ")));
   container.replaceChildren(head);
   for (const [date, dayMatches] of groupByDate(matches)) {
     const day = el("section", "fixture-day");
@@ -332,7 +333,7 @@ function renderMatchday(n) {
     day.append(list);
     container.append(day);
   }
-  container.append(el("p", "muted small fixtures-note", "Our prediction for each match: the chance of a home win, a draw and an away win. Tap a match for the details."));
+  container.append(el("p", "muted small fixtures-note", "Ten players for ten replays of the match: how many each side wins, with draws in grey. Tap a match for the details."));
 }
 
 /** One match as a row: teams either side of the score (or kick-off time), our chances underneath. */
@@ -345,9 +346,7 @@ function fixtureRow(match) {
 
   const team = (name, side) => {
     const box = el("span", `fx-team ${side}`);
-    const label = el("span", "fx-name", name);
-    if (side === "home") box.append(kitBadge(name), label);
-    else box.append(label, kitBadge(name));
+    box.append(el("span", "fx-name", name));
     if (played) {
       const won = (side === "home" && match.result === "H") || (side === "away" && match.result === "A");
       if (won) box.classList.add("won");
@@ -355,7 +354,7 @@ function fixtureRow(match) {
     return box;
   };
   const middle = el("span", "fx-mid");
-  middle.append(played ? el("span", "fx-score", `${match.home_goals}–${match.away_goals}`) : el("span", "fx-time", match.time ?? "TBC"));
+  middle.append(played ? el("span", "fx-score", `${match.home_goals}–${match.away_goals}`) : el("span", "fx-time", match.time ?? "v"));
   if (played && p) {
     const right = favourite(p) === happened;
     const upset = !right && happened !== "draw" && p[happened] < 0.25;
@@ -365,7 +364,7 @@ function fixtureRow(match) {
   }
   row.append(team(match.home_team, "home"), middle, team(match.away_team, "away"));
   if (p) {
-    row.append(chanceBar(p, match, happened));
+    row.append(chanceRod(p, match, happened));
     row.title = played ? `${chanceText(match, happened, p[happened])[0].toUpperCase()}${chanceText(match, happened, p[happened]).slice(1)}` : outlook(match, p);
   }
   return row;

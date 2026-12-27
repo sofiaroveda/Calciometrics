@@ -93,3 +93,12 @@ export function kitColours(team) {
   const kit = KITS[team] ?? { base: "#9a9a9a", detail: "#d0d0d0", pattern: "plain" };
   return kit;
 }
+
+/** Both kits for a match; when they look alike (Bologna v Genoa) the away side wears white with its own trim. */
+export function matchKits(home, away) {
+  const [h, a] = [kitColours(home), kitColours(away)];
+  const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const far = (x, y) => Math.hypot(...rgb(x).map((v, i) => v - rgb(y)[i])) > 70;
+  if (far(h.base, a.base) || far(h.detail, a.detail)) return [h, a];
+  return [h, { pattern: "trim", base: "#f4f4ef", detail: a.base }];
+}
