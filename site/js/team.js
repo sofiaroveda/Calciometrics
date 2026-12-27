@@ -1,7 +1,8 @@
 // Team page (team.html?team=Inter): the team's "share price" over the season, its biggest
 // moves, form, over/underperformance, ratings, next matches and results.
 import { loadData, el, formatDate, percent, probs, enableTooltips, showError } from "./common.js";
-import { kitBadge, kitColours, teamColour } from "./teams.js";
+import { KITS, kitBadge, kitColours, teamColour } from "./teams.js";
+import { rod } from "./men.js";
 import { matchUrl } from "./match.js";
 import { METRICS, price, changeBadge, series } from "./stocks.js";
 import { priceChart, pointsChart } from "./chart.js";
@@ -130,15 +131,27 @@ function renderMoves(team, market, matches, m) {
   }
 }
 
+/** The last five results as players on a rod, each in the winner's shirt (grey for a draw). */
+function renderFormRod(team, games) {
+  if (!games.length) return;
+  const form = document.getElementById("form");
+  const opponentOf = (m) => (m.home_team === team ? m.away_team : m.home_team);
+  const line = rod(games.map((m) => {
+    const outcome = outcomeFor(team, m);
+    const [own, theirs] = m.home_team === team ? [m.home_goals, m.away_goals] : [m.away_goals, m.home_goals];
+    return {
+      men: 1, kit: outcome === "D" ? null : KITS[outcome === "W" ? team : opponentOf(m)] ?? null,
+      name: `${outcome} ${own}–${theirs}`, label: opponentOf(m), tip: `${formatDate(m.date)}: ${resultText(team, m)}`,
+    };
+  }), { cls: "form-rod", aria: `Last ${games.length} results: ${games.map((m) => resultText(team, m)).join(", ")}` });
+  line.querySelectorAll(".rod-name").forEach((name, i) => name.classList.add(outcomeFor(team, games[i])));
+  form.append(line, el("p", "muted small", "Each player wears the winner's shirt. Grey is a draw. Latest game on the right."));
+}
+
 function renderForm(team, matches) {
   const played = matches.filter((m) => m.status === "played" && (m.home_team === team || m.away_team === team))
     .sort((a, b) => a.date.localeCompare(b.date));
-  const form = document.getElementById("form");
-  for (const m of played.slice(-5)) {
-    const chip = el("span", `form-chip ${outcomeFor(team, m)}`, outcomeFor(team, m));
-    chip.dataset.tip = `${formatDate(m.date)}: ${resultText(team, m)}`;
-    form.append(chip);
-  }
+  renderFormRod(team, played.slice(-5));
   const results = document.getElementById("results");
   for (const m of [...played].reverse()) {
     const row = el("li");

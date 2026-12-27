@@ -5,7 +5,7 @@
 // Each piece can be shared as an image (the Share button; drawn by shareimage.js).
 import { loadData, formatDate, percent, el, probs, enableTooltips, showError } from "./common.js";
 import { matchUrl } from "./match.js";
-import { kitBadge } from "./teams.js";
+import { chanceRod } from "./men.js";
 import { setUpStrip } from "./strip.js";
 import { matchOfTheWeek, whyItMatters } from "./story.js";
 import { drawWeeklyImage } from "./shareimage.js";
@@ -293,16 +293,10 @@ function render(n) {
     const p = probs(watch, MAIN);
     next = el("a", "weekly-next");
     next.href = matchUrl(watch);
-    const teams = el("div", "weekly-next-teams");
-    const side = (team, chance) => {
-      const box = el("span", "weekly-next-side");
-      box.append(kitBadge(team), el("span", "", team), el("strong", "", percent(chance)));
-      return box;
-    };
-    teams.append(side(watch.home_team, p.home), el("span", "muted", `draw ${percent(p.draw)}`), side(watch.away_team, p.away));
     next.append(
       el("div", "weekly-label", `Next up · Matchday ${n + 1} · ${formatDate(watch.date)}`),
-      teams,
+      el("p", "weekly-next-match", `${watch.home_team} v ${watch.away_team}`),
+      chanceRod(p, watch, watch.status === "played" ? OUTCOME[watch.result] : null, { names: true, cls: "big" }),
       el("p", "muted small", watch.status === "played"
         ? `${whyItMatters(watch, checkpoint.teams)} It finished ${watch.home_goals}–${watch.away_goals}.`
         : whyItMatters(watch, checkpoint.teams)),

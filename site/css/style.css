@@ -1086,15 +1086,9 @@ main h2.weekly-title::before { display: none; } /* no green marker on the headli
   transition: border-color 0.18s ease;
 }
 .weekly-next:hover { border-color: var(--accent); }
-.weekly-next-teams { display: flex; align-items: center; justify-content: space-between; gap: var(--space-12); margin: var(--space-12) 0 var(--space-8); }
-.weekly-next-side { display: flex; align-items: center; gap: var(--space-8); font-weight: 600; }
-.weekly-next-side .kit { width: 26px; height: 25px; }
-.weekly-next-side strong { font-size: var(--text-24); margin-left: var(--space-4); }
 .weekly-next p { margin: 0; }
 @media (max-width: 520px) {
   .weekly-title { font-size: var(--text-32); }
-  .weekly-next-teams { flex-direction: column; align-items: flex-start; gap: var(--space-8); }
-  .weekly-next-teams > .muted { order: 3; }
 }
 .story-more { display: inline-block; margin-top: var(--space-12); }
 
@@ -1270,7 +1264,6 @@ html:not(.loaded) .table-wrap:has(tbody:empty) {
 }
 html:not(.loaded) .chart-card.slot:empty { min-height: 240px; }
 html:not(.loaded) .stats.slot:empty { min-height: 86px; }
-html:not(.loaded) .form-row.slot:empty { min-height: 44px; max-width: 260px; }
 html:not(.loaded) .table-wrap:has(tbody:empty) { min-height: 360px; }
 html:not(.loaded) .table-wrap:has(tbody:empty) table { visibility: hidden; }
 html:not(.loaded) .hero .slot:empty {
@@ -1848,7 +1841,7 @@ html:not(.loaded) .hero:has(#match-title) { min-height: 198px; }
 .rod.big .rod-label { font-size: var(--text-14); font-weight: 600; color: var(--text); margin-top: var(--space-8); }
 @media (max-width: 600px) { .rod.big { --man-w: 20px; --man-h: 40px; } .rod.big .rod-label { font-size: var(--text-12); white-space: normal; } }
 /* Pointing at a match gives its rod a spin */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) { .fixture:hover .man, .club:hover .man { animation: flick 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .fixture:hover .man, .club:hover .man, .weekly-next:hover .man { animation: flick 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); } }
 @keyframes flick { from { transform: rotateX(0); } to { transform: rotateX(360deg); } }
 
 /* Match of the week fills the banner: no box, and the rod runs from edge to edge */
@@ -1930,3 +1923,13 @@ html:not(.loaded) .hero:has(#match-title) { min-height: 198px; }
 .v2 .fixtures-note { margin: 0; }
 @media (max-width: 1000px) { .fixture .rod-group:is(.few, :not(.rod-pick)) .rod-name { display: none; } }
 @media (max-width: 600px) { .fixture .rod-group.rod-pick .rod-label { font-size: var(--text-16); } }
+/* Team pages: the last five results on a rod */
+.form-rod { --man-w: 20px; --man-h: 40px; max-width: 560px; }
+.form-rod .rod-label { white-space: normal; }
+.form-rod .rod-name { font-size: var(--text-16); font-weight: 700; color: var(--text); }
+.form-rod .W { color: var(--good); }
+.form-rod .L { color: var(--bad); }
+.v2 #form p { margin: var(--space-12) 0 0; }
+/* The Weekly: the match to watch next */
+.weekly-next .weekly-next-match { margin: var(--space-4) 0 var(--space-16); font-size: var(--text-24); line-height: 28px; font-weight: 700; }
+.weekly-next .rod { margin-bottom: var(--space-12); }
