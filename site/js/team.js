@@ -261,19 +261,23 @@ function renderLuck(team, matches, details, teams) {
 }
 
 /** The Share button in the header: the team's season chances and how its results compare with expectations. */
-function renderShare(team, table, sim, luck) {
+function renderShare(team, table, sim, getLuck) {
   const row = table.find((t) => t.team === team);
-  const tilesList = [
-    { label: "Title", big: percent(sim.p_title), small: "chance of winning the league" },
-    { label: "Top 4", big: percent(sim.p_top4), small: "chance of the Champions League" },
-    { label: "Relegation", big: percent(sim.p_relegation), small: "chance of going down" },
-  ];
-  let verdict = null;
-  if (luck) {
-    const gap = luck.me.points - luck.me.expected;
-    tilesList.push({ label: "Points vs expected", big: signed(gap), small: `${luck.me.points} won, ${luck.me.expected.toFixed(1)} expected` });
-    verdict = { title: gap > 1.5 ? "Overperforming" : gap < -1.5 ? "Underperforming" : "As expected", text: luckVerdict(luck.me, luck.all).split(". ")[0] + "." };
-  }
+  const content = () => {
+    const luck = getLuck();
+    const tiles = [
+      { label: "Title", big: percent(sim.p_title), small: "chance of winning the league" },
+      { label: "Top 4", big: percent(sim.p_top4), small: "chance of the Champions League" },
+      { label: "Relegation", big: percent(sim.p_relegation), small: "chance of going down" },
+    ];
+    let verdict = null;
+    if (luck) {
+      const gap = luck.me.points - luck.me.expected;
+      tiles.push({ label: "Points vs expected", big: signed(gap), small: `${luck.me.points} won, ${luck.me.expected.toFixed(1)} expected` });
+      verdict = { title: gap > 1.5 ? "Overperforming" : gap < -1.5 ? "Underperforming" : "As expected", text: luckVerdict(luck.me, luck.all).split(". ")[0] + "." };
+    }
+    return { tiles, verdict };
+  };
   const wrap = el("div", "hero-actions");
   wrap.append(shareButton(() => ({
     title: team,
@@ -283,7 +287,7 @@ function renderShare(team, table, sim, luck) {
     draw: () => drawTeamImage({
       team,
       summary: row ? `${ordinal(row.position)} in Serie A · ${row.points} points from ${row.played} games` : "",
-      tiles: tilesList, verdict,
+      ...content(),
     }),
   })));
   document.getElementById("team-summary").after(wrap);
@@ -372,10 +376,12 @@ function renderTeamList(teams, table, matches, details) {
 
 async function main() {
   enableTooltips();
+  // Every match's stats: a big file, only needed further down, so the page doesn't wait for it
+  const loadingDetails = loadData("match_details", { background: true });
+  loadingDetails.catch(() => {}); // a problem is reported below, where it is used
   try {
-    const [summary, matches, market, sim, ratings, table, details] = await Promise.all([
+    const [summary, matches, market, sim, ratings, table] = await Promise.all([
       loadData("summary"), loadData("matches"), loadData("market"), loadData("simulation"), loadData("ratings"), loadData("table"),
-      loadData("match_details"),
     ]);
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
     const team = new URLSearchParams(location.search).get("team");
@@ -384,17 +390,18 @@ async function main() {
       document.getElementById("team-name").textContent = "Teams";
       document.getElementById("team-summary").textContent =
         `Every club in Serie A ${summary.season}: its chances through the season, its form, and whether its results match its performances.`;
-      renderTeamList(teams, table, matches, details);
+      renderTeamList(teams, table, matches, await loadingDetails);
       return;
     }
     renderHeader(team, table, sim.teams.find((t) => t.team === team));
     renderTickers(team, market);
     renderChart(team, market, matches);
     renderForm(team, matches);
-    const luck = renderLuck(team, matches, details, teams);
-    renderShare(team, table, sim.teams.find((t) => t.team === team), luck);
+    let luck = null;
+    renderShare(team, table, sim.teams.find((t) => t.team === team), () => luck);
     renderRatings(team, ratings);
     renderNext(team, matches);
+    luck = renderLuck(team, matches, await loadingDetails, teams);
   } catch (error) {
     showError(document.querySelector("main"), error);
   }

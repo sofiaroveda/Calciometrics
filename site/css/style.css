@@ -1,3 +1,8 @@
+/* Until Barlow arrives: a font every device has, scaled to the same width so lines don't move */
+@font-face { font-family: "Barlow stand-in"; font-weight: 400 500; src: local("Arial"), local("Helvetica"), local("Roboto"); size-adjust: 95.8%; }
+@font-face { font-family: "Barlow stand-in"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"), local("Roboto Bold"), local("Arial"); size-adjust: 91%; }
+@font-face { font-family: "Condensed stand-in"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"), local("Roboto Bold"), local("Arial"); size-adjust: 75%; }
+
 /* ==========================================================================
    Calciometrics: shared styles for every page.
    Colours are defined once as "custom properties" (variables) on :root,
@@ -69,8 +74,8 @@
   --radius-8: 8px;
   --radius-12: 12px;
   --shadow: none; /* flat cards: a hairline border is enough */
-  --font: "Barlow", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-display: "Barlow Condensed", "Barlow", -apple-system, sans-serif;
+  --font: "Barlow", "Barlow stand-in", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Barlow Condensed", "Condensed stand-in", "Barlow", -apple-system, sans-serif;
 }
 
 /* Dark mode: follows the operating system unless a page forces light */
@@ -1052,10 +1057,9 @@ a.match-link:hover .match, a.point.mover:hover { transform: translateY(-2px); bo
 ::view-transition-new(site-header) { animation: none; }
 
 /* The old page fades out quickly; the new one fades in and settles up into place */
-::view-transition-old(root) { animation: page-out 0.16s ease-in both; }
-::view-transition-new(root) { animation: page-in 0.32s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-@keyframes page-out { to { opacity: 0; } }
-@keyframes page-in { from { opacity: 0; transform: translateY(10px); } }
+::view-transition-old(root) { animation: none; opacity: 0; }
+::view-transition-new(root) { animation: page-in 0.12s ease-out both; }
+@keyframes page-in { from { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
@@ -1194,31 +1198,6 @@ td.aug { color: var(--text-muted); white-space: nowrap; }
    Motion and polish (js/motion.js, js/echart.js)
    ========================================================================== */
 
-/* The green-white-red stripe on top catches the light now and then */
-.site-header::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: -5px;
-  height: 5px;
-  pointer-events: none;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent) no-repeat;
-  background-size: 18% 100%;
-  animation: stripe-sheen 8s ease-in-out infinite;
-}
-@keyframes stripe-sheen {
-  0% { background-position: -40% 0; }
-  45%, 100% { background-position: 140% 0; }
-}
-
-/* The floodlights breathe and drift a little */
-.hero::before { animation: floodlights 10s ease-in-out infinite alternate; }
-@keyframes floodlights {
-  from { opacity: 0.7; transform: translateX(-1.5%); }
-  to { opacity: 1; transform: translateX(1.5%); }
-}
-
 /* Menu links: the underline grows in from the middle */
 .nav a { position: relative; transition: color 0.2s; }
 .nav > a:not([aria-current="page"])::after {
@@ -1232,18 +1211,6 @@ td.aug { color: var(--text-muted); white-space: nowrap; }
   transition: left 0.25s ease, right 0.25s ease;
 }
 .nav > a:not([aria-current="page"]):hover::after { left: 0; right: 0; }
-
-/* A soft light follows the pointer across cards */
-@media (hover: hover) {
-  :is(.match, .point, .stat, .card, .list-row, .compare-match, .weekly-story, .team-grid > a):hover {
-    background-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
-  }
-  .spotlight:hover {
-    background:
-      radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(61, 220, 132, 0.13), transparent 70%),
-      linear-gradient(160deg, color-mix(in srgb, var(--pitch), white 8%), color-mix(in srgb, var(--pitch), white 3%));
-  }
-}
 
 /* Match of the week: a faint LED dot grid, like a stadium scoreboard */
 .spotlight { position: relative; isolation: isolate; }
@@ -1287,17 +1254,6 @@ a.team-link:hover .kit, .spotlight:hover .kit, a.match-link:hover .kit {
 .md-chip { transition: background 0.15s, border-color 0.15s, transform 0.15s; }
 
 /* The little green-white-red burst when you press a tab or matchday */
-.spark-layer { position: fixed; z-index: 100; width: 0; height: 0; pointer-events: none; }
-.spark-layer span {
-  position: absolute;
-  left: -1px;
-  top: -5px;
-  width: 2px;
-  height: 10px;
-  border-radius: var(--radius-2);
-  transform-origin: 50% 100%;
-}
-
 /* Table rows light up under the pointer */
 tbody tr { transition: background-color 0.15s; }
 @media (hover: hover) {
@@ -1370,9 +1326,7 @@ html:not(.loaded) .hero .slot:empty {
     margin: 0;
     padding: var(--space-8) var(--space-4) calc(var(--space-8) + env(safe-area-inset-bottom));
     font-size: var(--text-12);
-    background: color-mix(in srgb, var(--pitch) 94%, transparent);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: var(--pitch); /* solid: blurring what scrolls underneath slows phones down */
     border-top: 1px solid var(--line);
     view-transition-name: tabbar; /* held still while pages change */
   }
@@ -1869,6 +1823,7 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
 
 /* ---------- Match of the week on the calcio balilla table (balilla.js) ---------- */
 .v2 .hero .motw { margin-top: var(--space-24); padding: var(--space-24); border-radius: var(--radius-4); }
+.motw-stage:not(.open) { display: none; }
 .motw-stage { aspect-ratio: 2.4; margin: var(--space-8) 0 0; }
 .motw-stage canvas { display: block; width: 100%; height: 100%; opacity: 1; cursor: pointer; touch-action: pan-y; }
 .v2 .motw-teams { margin: var(--space-16) 0; }
@@ -1891,7 +1846,7 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
   .play-tally { flex-basis: 100%; padding-left: 0; border-left: none; }
 }
 .v2 .hero .motw .motw-why { margin: var(--space-16) 0 0; font-size: var(--text-14); }
-@media (min-width: 900px) { .v2 .motw-teams { margin-top: calc(var(--space-48) * -1); position: relative; pointer-events: none; } } /* tucked into the table's empty corners */
+@media (min-width: 900px) { .v2 .motw-stage.open + .motw-teams { margin-top: calc(var(--space-48) * -1); position: relative; pointer-events: none; } } /* tucked into the table's empty corners */
 /* The first heading sits directly under the banner's own gap, on every screen size */
 .v2 main.container > :first-child > h2:first-child, .v2 main.container > h2:first-child { margin-top: 0; }
 .v2 main h2.weekly-title { margin-bottom: var(--space-16); }
@@ -1899,3 +1854,24 @@ tr.zone-releg .pos-n { background: color-mix(in srgb, var(--zone-releg) 16%, tra
 .fixture { margin: 0; padding: var(--space-16) 0; } /* dividers line up exactly with the text */
 @media (min-width: 601px) { .site-header .nav { align-items: center; } .nav-more summary { padding: var(--space-4) 0; } }
 .nav-more summary::after { line-height: 0; }
+
+/* ---------- Loading without jumping ----------
+   The page's content is shown in one go once its data is in (js/common.js marks the page
+   "loaded"), instead of being pushed around piece by piece. On a slow connection, or if a script
+   fails, it is shown after a second whatever happens. */
+html:not(.loaded) main[data-live], html:not(.loaded) main[data-live] ~ footer { visibility: hidden; animation: show-anyway 0s 1s forwards; }
+@keyframes show-anyway { to { visibility: visible; } }
+.seg-thumb.slides { transition: transform 0.2s ease-out, width 0.2s ease-out; }
+/* Parts of the banner that are filled in by script keep their place from the start */
+.site-header .container { min-height: 69px; }
+.md-scroller { min-height: 66px; }
+html:not(.loaded) #spotlight { min-height: 397px; margin: 0; border: none; background: none; animation: none; }
+html:not(.loaded) .hero:has(#team-name) { min-height: 205px; }
+html:not(.loaded) .hero:has(#match-title) { min-height: 198px; }
+@media (max-width: 600px) {
+  .site-header .container { min-height: 61px; }
+  html:not(.loaded) #spotlight { min-height: 384px; }
+  html:not(.loaded) .hero:has(#team-name) { min-height: 221px; }
+  html:not(.loaded) .hero:has(#match-title) { min-height: 250px; }
+}
+#luck:empty { min-height: 480px; }

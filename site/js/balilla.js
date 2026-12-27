@@ -95,6 +95,9 @@ function ballCanvas() {
   return c;
 }
 
+/** Fetches three.js ahead of time. */
+export const preload = () => import(THREE_URL);
+
 /** Builds the table inside `stage` (a sized element). Throws if 3D isn't available. */
 export async function createTable(stage, home, away) {
   const T = await import(THREE_URL);
@@ -111,7 +114,7 @@ export async function createTable(stage, home, away) {
   const lamp = new T.DirectionalLight("#fff1d6", 3.1); // the lamp over the table in the bar
   lamp.position.set(-4, 11, 5);
   lamp.castShadow = true;
-  lamp.shadow.mapSize.set(2048, 2048);
+  lamp.shadow.mapSize.set(1024, 1024);
   lamp.shadow.radius = 4;
   lamp.shadow.bias = -0.0006;
   Object.assign(lamp.shadow.camera, { left: -8, right: 8, top: 6, bottom: -6, near: 1, far: 24 });
@@ -234,7 +237,7 @@ export async function createTable(stage, home, away) {
   function resize() {
     const { clientWidth: w, clientHeight: h } = stage;
     if (!w || !h) return;
-    renderer.setPixelRatio(Math.min(devicePixelRatio, w < 500 ? 1.75 : 2));
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
     renderer.setSize(w, h);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
@@ -341,7 +344,7 @@ export async function createTable(stage, home, away) {
   async function play(h, a, onGoal) {
     if (busy) return;
     score.home = score.away = 0;
-    if (reduced) { show(h, a); onGoal(h, a); return; }
+    if (reduced) { score.home = h; score.away = a; snap(); onGoal(h, a); return; }
     busy = true;
     try {
       const goals = [...Array(h).fill("home"), ...Array(a).fill("away")];
@@ -358,8 +361,6 @@ export async function createTable(stage, home, away) {
       await roll(0, 0, 0.3);
     } finally { busy = false; wake(); }
   }
-  /** Sets the beads to a score without playing anything: the real result, after full time. */
-  function show(h, a) { score.home = h; score.away = a; snap(); }
   /** With motion switched off, the beads jump straight to the score. */
   function snap() {
     for (const side of ["home", "away"]) beads[side].forEach((b, i) => { b.position.x = 6 - i <= score[side] ? b.userData.scored : b.userData.parked; });
@@ -389,5 +390,5 @@ export async function createTable(stage, home, away) {
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; wake(); }).observe(stage);
   document.addEventListener("visibilitychange", wake);
   resize();
-  return { play, show, get busy() { return busy; } };
+  return { play, get busy() { return busy; } };
 }

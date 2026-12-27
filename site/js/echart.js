@@ -51,46 +51,60 @@ const mounted = new WeakMap();
  * Draw (or update) a chart in `container`.
  * build(theme, width) returns an ECharts option; height(width) gives the box height;
  * label is read out by screen readers; fallback() draws something else if ECharts won't load.
+ * The box takes its full height at once, so nothing jumps; the library (the biggest file on the
+ * site) is only fetched when the chart is about to scroll into view.
  */
-export async function chart(container, build, { height = () => 240, label = "", fallback } = {}) {
-  let echarts;
-  try {
-    echarts = await load();
-  } catch (error) {
-    console.warn("ECharts could not load; using the simple chart", error);
-    fallback?.();
-    return;
-  }
+export function chart(container, build, { height = () => 240, label = "", fallback } = {}) {
   let entry = mounted.get(container);
+  if (entry?.failed) return fallback?.();
   if (!entry) {
     const box = document.createElement("div");
     box.className = "echart";
     box.setAttribute("role", "img");
     container.replaceChildren(box);
-    entry = { box, instance: null, build, height };
+    entry = { box, instance: null };
     mounted.set(container, entry);
-    // Wait until the box is on screen with a width (charts in hidden tabs start at zero)
-    new ResizeObserver(() => {
-      const width = box.clientWidth;
-      if (!width) return;
-      const wanted = `${entry.height(width)}px`;
-      if (box.style.height !== wanted) box.style.height = wanted;
-      if (!entry.instance) {
-        entry.instance = echarts.init(box, null, { renderer: "svg" });
-        draw(entry, true);
-      } else {
-        entry.instance.resize();
-      }
-    }).observe(box);
-    // Light/dark switch: redraw with the new colours
-    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => entry.instance && draw(entry, true));
-    new MutationObserver(() => entry.instance && draw(entry, true))
-      .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    const near = new IntersectionObserver((seen) => {
+      if (!seen.some((e) => e.isIntersecting)) return;
+      near.disconnect();
+      start(entry);
+    }, { rootMargin: "400px" });
+    near.observe(box);
   }
-  entry.build = build;
-  entry.height = height;
+  Object.assign(entry, { build, height, fallback });
   entry.box.setAttribute("aria-label", label);
   if (entry.instance) draw(entry, false);
+  else entry.box.style.height = `${height(entry.box.clientWidth || container.clientWidth || 340)}px`;
+}
+
+async function start(entry) {
+  let echarts;
+  try {
+    echarts = await load();
+  } catch (error) {
+    console.warn("ECharts could not load; using the simple chart", error);
+    entry.failed = true;
+    entry.fallback?.();
+    return;
+  }
+  const { box } = entry;
+  // Wait until the box is on screen with a width (charts in hidden tabs start at zero)
+  new ResizeObserver(() => {
+    const width = box.clientWidth;
+    if (!width) return;
+    const wanted = `${entry.height(width)}px`;
+    if (box.style.height !== wanted) box.style.height = wanted;
+    if (!entry.instance) {
+      entry.instance = echarts.init(box, null, { renderer: "svg" });
+      draw(entry, true);
+    } else {
+      entry.instance.resize();
+    }
+  }).observe(box);
+  // Light/dark switch: redraw with the new colours
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => entry.instance && draw(entry, true));
+  new MutationObserver(() => entry.instance && draw(entry, true))
+    .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 }
 
 function draw(entry, fresh) {
@@ -127,7 +141,7 @@ export function chanceChart(container, points, { colour = "var(--accent)", fallb
     const c = colour.startsWith("var(") ? css(colour) : colour;
     const top = niceTop(Math.max(...points.map((p) => p.value), 0.01));
     return {
-      animationDuration: 900,
+      animationDuration: 350,
       animationEasing: "cubicOut",
       grid: { left: 44, right: 18, top: 16, bottom: 28 },
       tooltip: {
@@ -150,8 +164,8 @@ export function chanceChart(container, points, { colour = "var(--accent)", fallb
           areaStyle: { color: { type: "linear", x: 0, y: 0, x2: 0, y2: 1, colorStops: [{ offset: 0, color: fade(c, 0.32) }, { offset: 1, color: fade(c, 0) }] } },
         },
         {
-          type: "effectScatter", data: [[last, points[last].value]], symbolSize: 10,
-          rippleEffect: { scale: 3.2, brushType: "stroke", period: 3 }, itemStyle: { color: c },
+          type: "scatter", data: [[last, points[last].value]], symbolSize: 10,
+          itemStyle: { color: c },
           silent: true, tooltip: { show: false }, z: 5,
         },
       ],
@@ -177,7 +191,7 @@ export function pointsChart(container, rows, { fallback } = {}) {
     const ahead = lastRow.actual >= lastRow.expected;
     const gapColour = ahead ? t.good : t.bad;
     return {
-      animationDuration: 1000,
+      animationDuration: 350,
       grid: { left: 38, right: 30, top: 16, bottom: 28 },
       tooltip: {
         ...t.tooltip, trigger: "axis",
@@ -219,7 +233,7 @@ export function linesChart(container, labels, series, { format = String, tip = n
     const margin = (high - low || Math.abs(high) || 1) * 0.12;
     [low, high] = [low - margin, high + margin];
     return {
-      animationDuration: 1000,
+      animationDuration: 350,
       grid: { left: 56, right: 18, top: 16, bottom: 28 },
       tooltip: {
         ...t.tooltip, trigger: "axis", show: !!tip,
@@ -273,8 +287,7 @@ export function finishMap(container, teams, { seasons = 10000, zone = () => "" }
     const narrow = width < 600;
     const zoneColour = { cl: css("--zone-cl"), europe: css("--zone-europe"), releg: css("--zone-releg") };
     return {
-      animationDuration: 700,
-      animationDelay: (i) => i * 3,
+      animationDuration: 350,
       grid: { left: narrow ? 78 : 100, right: 6, top: 26, bottom: 8 },
       tooltip: {
         ...t.tooltip,
@@ -337,7 +350,7 @@ export function raceChart(container, labels, teams, { tip, label = "" } = {}) {
       return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]) < 90;
     };
     return {
-      animationDuration: 1400,
+      animationDuration: 350,
       animationEasing: "cubicOut",
       grid: { left: 44, right: narrow ? 92 : 118, top: 16, bottom: 28 }, // room for "● Inter 43%" at the line ends
       tooltip: {

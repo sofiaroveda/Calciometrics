@@ -23,10 +23,23 @@
     <!-- Fonts: Barlow (text) and Barlow Condensed (headings), a sporty, scoreboard-like family -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" />
+    <!-- Loaded in the background: the page never waits for the fonts (a matching stand-in is used until they arrive) -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" /></noscript>
     <!-- Light / dark: apply the visitor's saved choice before the page is drawn (the switch is in the header) -->
     <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
     <link rel="stylesheet" href="css/style.css" />
+    <!-- Everything the page needs, asked for at once instead of one after another (tests/test_speed.py keeps this list right) -->
+    <link rel="modulepreload" href="js/upsets.js" />
+    <link rel="modulepreload" href="js/motion.js" />
+    <link rel="modulepreload" href="js/common.js" />
+    <link rel="modulepreload" href="js/match.js" />
+    <link rel="modulepreload" href="js/teams.js" />
+    <link rel="modulepreload" href="js/stocks.js" />
+    <link rel="modulepreload" href="js/share.js" />
+    <link rel="modulepreload" href="js/shareimage.js" />
+    <link rel="preload" href="data/summary.json" as="fetch" crossorigin />
+    <link rel="preload" href="data/matches.json" as="fetch" crossorigin />
     <!-- Smooth page changes: start building a page in the background when a link is hovered or pressed,
          so it is ready (data loaded, content drawn) by the time it opens. Browsers without this ignore it. -->
     <script type="speculationrules">
@@ -70,7 +83,7 @@
       </div>
     </section>
 
-    <main class="container">
+    <main data-live class="container">
       <h2 class="section-kicker">This season</h2>
       <div class="stats strip upset-strip" id="headlines"></div>
 

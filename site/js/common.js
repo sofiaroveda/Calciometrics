@@ -12,17 +12,20 @@ let pending = 0;
 const markLoaded = () => root.classList.add("loaded");
 setTimeout(markLoaded, 10000);
 
-/** Fetch one of the JSON files the Python pipeline writes to site/data/. */
-export async function loadData(name) {
-  pending++;
+/**
+ * Fetch one of the JSON files the Python pipeline writes to site/data/.
+ * `background`: the page is shown without waiting for this one.
+ */
+export async function loadData(name, { background = false } = {}) {
+  if (!background) pending++;
   try {
-    const response = await fetch(`data/${name}.json`, { cache: "no-cache" }); // always check for fresh data
+    const response = await fetch(`data/${name}.json`); // already on its way: each page's <head> preloads its data
     if (!response.ok) throw new Error(`Could not load data/${name}.json (${response.status})`);
     return await response.json();
   } finally {
-    pending--;
-    // wait a moment: the page draws right after the data arrives, and may ask for another file
-    setTimeout(() => pending === 0 && markLoaded(), 80);
+    if (!background) pending--;
+    // the page draws as soon as the data arrives; right after that, show it (unless it asked for another file)
+    setTimeout(() => pending === 0 && markLoaded());
   }
 }
 

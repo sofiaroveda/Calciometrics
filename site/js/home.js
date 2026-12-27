@@ -92,12 +92,12 @@ function renderSpotlight(matches, simulation, market, currentMatchday) {
 /**
  * "Play the match": draws one score from our chances of every score and acts it out on the
  * calcio balilla table, keeping count, so 32% is something you can watch happen (about one in three).
- * The buttons and the count work without the table, for browsers that can't show 3D.
+ * The 3D table is only downloaded when someone presses Play, so it costs everyone else nothing;
+ * the buttons and the count work without it, for browsers that can't show 3D.
  */
 function playItOut(match, stage, more) {
   const box = el("div", "motw-play");
-  const final = match.status === "played";
-  if (match.dc_xg_home == null) { stage.remove(); box.append(more); return box; }
+  if (match.status === "played" || match.dc_xg_home == null) { stage.remove(); box.append(more); return box; }
   const scores = scoreMatrix(match.dc_xg_home, match.dc_xg_away, match.dc_rho ?? 0)
     .flatMap((row, h) => row.map((p, a) => ({ h, a, p })));
   const draw = () => {
@@ -112,11 +112,10 @@ function playItOut(match, stage, more) {
   one.type = many.type = "button";
   many.hidden = true;
   const actions = el("div", "play-actions");
-  actions.append(...(final ? [more] : [one, many, more])); // after full time the table shows the real score
+  actions.append(one, many, more);
   const result = el("p", "play-result", "One possible result, drawn from our chances of every score.");
   result.setAttribute("aria-live", "polite");
-  box.append(actions);
-  if (!final) box.append(result);
+  box.append(actions, result);
 
   let table = null;
   const say = (h, a) => { result.replaceChildren(el("span", "", match.home_team), el("strong", "play-score", `${h}–${a}`), el("span", "", match.away_team)); };
@@ -129,6 +128,7 @@ function playItOut(match, stage, more) {
     one.disabled = many.disabled = true;
     const s = draw();
     try {
+      await open();
       say(0, 0);
       await table?.play(s.h, s.a, say);
     } finally {
@@ -145,19 +145,20 @@ function playItOut(match, stage, more) {
     tally();
   });
 
-  // The 3D table loads after the rest of the page, and only once the page is really being looked at
-  const load = async () => {
+  // Start fetching the table as soon as someone reaches for the button, so it is there sooner
+  const fetchTable = () => import("./balilla.js").then((m) => m.preload()).catch(() => {});
+  one.addEventListener("pointerenter", fetchTable, { once: true });
+  one.addEventListener("focus", fetchTable, { once: true });
+  const open = async () => {
+    if (table || !stage.isConnected) return;
+    stage.classList.add("open"); // takes its full height at once
+    result.textContent = "Setting up the table…";
     try {
-      const { createTable } = await import("./balilla.js");
-      table = await createTable(stage, match.home_team, match.away_team);
-      if (final) table.show(match.home_goals, match.away_goals);
+      table = await (await import("./balilla.js")).createTable(stage, match.home_team, match.away_team);
     } catch {
-      stage.remove(); // no 3D here: the buttons still work, in text
+      stage.remove(); // no 3D here: carry on in text
     }
   };
-  const idle = () => (window.requestIdleCallback ? requestIdleCallback(load, { timeout: 1500 }) : setTimeout(load, 300));
-  if (document.prerendering) document.addEventListener("prerenderingchange", idle, { once: true });
-  else idle();
   return box;
 }
 

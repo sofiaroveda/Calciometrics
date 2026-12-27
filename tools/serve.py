@@ -37,7 +37,11 @@ class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
             self.wfile.write(body)
 
 
+class Server(http.server.ThreadingHTTPServer):
+    request_queue_size = 128  # pages ask for many files at once; the default of 5 drops some
+
+
 if __name__ == "__main__":
     handler = functools.partial(NoCacheHandler, directory=str(SITE))
     print(f"Serving {SITE} at http://localhost:{PORT} (Ctrl+C to stop)")
-    http.server.ThreadingHTTPServer(("", PORT), handler).serve_forever()
+    Server(("", PORT), handler).serve_forever()

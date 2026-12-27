@@ -93,8 +93,8 @@ function setUpMetricTabs(onChange) {
 async function main() {
   enableTooltips();
   try {
-    const summary = await loadData("summary");
-    market = await loadData("market");
+    const [summary, prices] = await Promise.all([loadData("summary"), loadData("market")]);
+    market = prices;
     document.getElementById("updated").textContent = `Updated ${formatDate(summary.generated_at.slice(0, 10))}.`;
     setUpMetricTabs((metric) => {
       renderMovers(metric);
