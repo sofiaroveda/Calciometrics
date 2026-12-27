@@ -55,7 +55,7 @@ function themeButton() {
   update();
   return button;
 }
-document.querySelector(".site-header .container")?.append(themeButton());
+if (!document.querySelector(".theme-toggle")) document.querySelector(".site-header .container")?.append(themeButton());
 
 /** "2026-09-20" -> "Sun 20 Sep" */
 export function formatDate(isoDate) {
