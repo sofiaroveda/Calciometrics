@@ -190,7 +190,7 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 - *Smooth page changes:* view transitions (cross-fade, header held still) plus speculation rules that prerender a page when its link is hovered or pressed, so it opens fully drawn; `main` keeps a minimum height so the footer doesn't jump.
 - *Upsets (Surprise Index):* each result rated "1 in N", where N = 1 / our pre-match chance of what happened. Top 10, upsets pulled off and suffered by team, wildest and calmest matchday, and a check of how many sub-25% results happened against how many our chances implied.
 - *Match pages:* a report generated from the data (`pipeline/report.py`, every sentence from a fact), stats, scorers when openfootball has them (only shown if they add up to the score), stat predictions vs actual, last meetings. Possession, line-ups and who got the cards need a paid source.
-- *Link previews:* Open Graph tags on every page and `site/img/share.png` from `tools/make_share_image.py` (Pillow, `pip install -e ".[tools]"`).
+- *Link previews:* Open Graph tags on every page and `site/img/share.png` from `tools/make_share_image.py` (in Titillium Web, from `tools/fonts`; Pillow, `pip install -e ".[tools]"`).
 
 ## Automation
 

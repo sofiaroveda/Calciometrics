@@ -4,8 +4,9 @@
 
 Writes site/img/share.png (1200 x 630, the size WhatsApp / LinkedIn / X expect),
 site/img/apple-touch-icon.png (180 x 180) and site/img/favicon.png (64 x 64).
-Uses Avenir Next Condensed, which ships with macOS; the images are committed, so the
-daily update never needs to run this.
+Uses the site's own font, Titillium Web, from tools/fonts (free to use, see OFL.txt there).
+The images are committed, so the daily update never needs to run this. WhatsApp and others keep
+a picture by its address: after changing share.png, raise the ?v= number in every page's og:image.
 """
 
 from pathlib import Path
@@ -13,12 +14,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 SITE_NAME = "CALCIOMETRICS"
-TAGLINE = "Predictions for every Serie A match,\ntested honestly against the betting market"
+TAGLINE = "Predictions for every\nSerie A match, tested honestly\nagainst the betting market"
 FEATURES = "Weekly write-ups  ·  What if? simulator  ·  Updated every 2 hours"
 
 OUT = Path(__file__).resolve().parent.parent / "site" / "img"
-FONT = "/System/Library/Fonts/Avenir Next Condensed.ttc"
-BOLD, DEMI, REGULAR = 0, 2, 7  # font indexes inside the .ttc collection (checked with ImageFont.truetype(...).getname())
+FONTS = Path(__file__).resolve().parent / "fonts"
+BOLD, DEMI, REGULAR = "Bold", "SemiBold", "Regular"
 
 PITCH = (20, 39, 29)  # --pitch, forest green
 WHITE = (255, 255, 255)
@@ -28,8 +29,8 @@ LINES = (255, 255, 255, 46)  # faint chalk
 FLAG = [(0, 146, 70), (255, 255, 255), (206, 43, 55)]
 
 
-def font(index: int, size: int) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(FONT, size, index=index)
+def font(weight: str, size: int) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(str(FONTS / f"TitilliumWeb-{weight}.ttf"), size)
 
 
 def draw_ball(draw: ImageDraw.ImageDraw, cx: float, cy: float, r: float) -> None:
@@ -72,9 +73,9 @@ def share_image() -> Image.Image:
         sd.rectangle([x, 0, x + 59, 630], fill=(255, 255, 255, 5))
     img.paste(stripes, (0, 0), stripes)
     overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    draw_pitch(overlay, (600, 110, 1180, 487))
+    draw_pitch(overlay, (860, 110, 1440, 487))
     # Fade the pitch in from the left so it never sits behind the text
-    row = [max(0, min(255, int((x - 560) * 255 / 320))) for x in range(img.width)]  # 0 at x 560, full by x 880
+    row = [max(0, min(255, int((x - 840) * 255 / 160))) for x in range(img.width)]  # 0 at x 840, full by x 1000
     fade = Image.new("L", (img.width, 1))
     fade.putdata(row)
     fade = fade.resize(img.size)
@@ -88,10 +89,10 @@ def share_image() -> Image.Image:
 
     draw_ball(d, 110, 150, 46)
     d.text((180, 150), SITE_NAME, font=font(BOLD, 64), fill=WHITE, anchor="lm")
-    d.multiline_text((72, 250), TAGLINE, font=font(DEMI, 50), fill=WHITE, spacing=14)
-    d.rectangle([72, 420, 150, 426], fill=NEON)
-    d.text((72, 460), FEATURES, font=font(REGULAR, 34), fill=MUTED)
-    d.text((72, 560), "sofiaroveda.github.io/Calciometrics", font=font(REGULAR, 28), fill=MUTED)
+    d.multiline_text((72, 218), TAGLINE, font=font(DEMI, 48), fill=WHITE, spacing=4)
+    d.rectangle([72, 432, 150, 438], fill=NEON)
+    d.text((72, 466), FEATURES, font=font(REGULAR, 28), fill=MUTED)
+    d.text((72, 552), "sofiaroveda.github.io/Calciometrics", font=font(REGULAR, 28), fill=MUTED)
     return img
 
 
