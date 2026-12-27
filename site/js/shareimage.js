@@ -17,8 +17,8 @@ const MUTED = "#9fb3a8";
 const NEON = "#3ddc84";
 const LINE = "#2c3a33";
 const FLAG = ["#009246", "#ffffff", "#ce2b37"];
-const DISPLAY = '"Barlow Condensed", "Barlow", sans-serif';
-const TEXT = '"Barlow", sans-serif';
+const DISPLAY = '"Titillium Web", sans-serif';
+const TEXT = '"Titillium Web", sans-serif';
 
 /** A team's kit shirt as an image, from the same drawing the site uses. */
 function kitImage(team) {

@@ -32,3 +32,10 @@ def test_spacing_tokens_sit_on_the_4px_grid():
 def test_every_token_used_is_defined():
     used = set(re.findall(r"var\((--(?:space|text|radius)-\d+)\)", CSS))
     assert used <= set(re.findall(r"(--(?:space|text|radius)-\d+):", CSS))
+
+
+def test_one_font_with_its_natural_spacing():
+    """One font family everywhere, never squeezed or stretched (only the capitals in the logo are spaced out)."""
+    families = set(re.findall(r"font-family:\s*([^;}]+)", CSS))
+    assert families == {'"Titillium stand-in"', "var(--font)", "inherit"}
+    assert len(re.findall(r"letter-spacing", CSS)) == 1
