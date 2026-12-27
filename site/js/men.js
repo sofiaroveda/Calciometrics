@@ -75,7 +75,7 @@ export function rod(groups, { cls = "", aria = "" } = {}) {
   const box = el("div", `rod ${cls}`.trim());
   if (aria) { box.setAttribute("role", "img"); box.setAttribute("aria-label", aria); }
   for (const g of groups) {
-    const group = el("span", `rod-group${g.off ? " off" : ""}${g.men ? "" : " empty"}`);
+    const group = el("span", `rod-group${g.off ? " off" : ""}${g.pick ? " rod-pick" : ""}${g.men < 4 ? " few" : ""}${g.men ? "" : " empty"}`);
     group.style.flexGrow = g.men;
     if (g.tip) group.dataset.tip = g.tip;
     const line = el("span", "rod-men");
@@ -91,15 +91,20 @@ export function rod(groups, { cls = "", aria = "" } = {}) {
   return box;
 }
 
-/** Our chances for a match, as ten men. After full time only what happened stays in colour. */
+/**
+ * Our chances for a match, as ten men. The most likely result (after full time: what happened) is
+ * the one written large; after full time only what happened stays in colour.
+ */
 export function chanceRod(p, match, happened, { names = false, cls = "" } = {}) {
   const [home, away] = matchKits(match.home_team, match.away_team);
   const sides = [["home", home, match.home_team], ["draw", null, "Draw"], ["away", away, match.away_team]];
   const men = shareOut(sides.map(([k]) => p[k]));
+  const pick = happened ?? sides.reduce((a, [k]) => (p[k] > p[a] ? k : a), "home");
   return rod(sides.map(([k, kit, name], i) => ({
     men: men[i], kit, off: happened && happened !== k,
-    name: names ? name : null,
-    label: `${happened === k ? "✓ " : ""}${percent(p[k])}`,
+    pick: k === pick,
+    name: names || men[i] > 1 ? name : null, // one man is too narrow for a name
+    label: `${happened === k && (names || men[i] > 1) ? "✓ " : ""}${percent(p[k])}`,
     tip: `${k === "draw" ? "Draw" : `${name} win`}: ${percent(p[k])}${happened === k ? " (what happened)" : ""}`,
   })), { cls, aria: `Our prediction: ${match.home_team} win ${percent(p.home)}, draw ${percent(p.draw)}, ${match.away_team} win ${percent(p.away)}` });
 }

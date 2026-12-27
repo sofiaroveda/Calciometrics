@@ -2,7 +2,7 @@
 import { loadData, formatDate, percent, el, probs, enableTooltips, showError } from "./common.js";
 import { RESULT_TO_OUTCOME, chanceText, favourite, groupByDate, matchdayStatus, matchUrl, outlook, scoreMatrix } from "./match.js";
 import { setUpStrip } from "./strip.js";
-import { chanceRod, rod, shareOut } from "./men.js";
+import { chanceRod, manOf, rod, shareOut } from "./men.js";
 import { KITS, teamColour } from "./teams.js";
 import { matchOfTheWeek, whyItMatters } from "./story.js";
 
@@ -233,8 +233,9 @@ function renderTalkingPoints(matches, simulation) {
     const chanceOf = (m) => probs(m, MAIN)[RESULT_TO_OUTCOME[m.result]];
     const shock = best(withPrediction, (m) => -chanceOf(m));
     const text = chanceText(shock, RESULT_TO_OUTCOME[shock.result], chanceOf(shock));
-    points.push([`${shock.home_team} ${shock.home_goals}–${shock.away_goals} ${shock.away_team}`,
-      `The biggest shock: ${text}.`, "upsets.html"]);
+    const side = shock.result === "D" ? [shock.home_team, shock.away_team] : [shock.result === "H" ? shock.home_team : shock.away_team];
+    points.push([side, `${shock.home_team} ${shock.home_goals}–${shock.away_goals} ${shock.away_team} was the biggest shock`,
+      `${text[0].toUpperCase()}${text.slice(1)}.`, "upsets.html"]);
   }
 
   // In form: longest current unbeaten run (then most wins in that run, then goal difference)
@@ -244,10 +245,9 @@ function renderTalkingPoints(matches, simulation) {
   if (unbeaten(hot) >= 2) {
     const run = unbeaten(hot);
     const w = winsInRun(hot);
-    const span = run === hot.results.length ? `all ${run} games so far` : `their last ${run}`;
-    points.push([hot.team, w === run
-      ? `Won ${span}`
-      : `Unbeaten in ${span} (${plural(w, "win")}, ${plural(run - w, "draw")})`]);
+    const since = run === hot.results.length ? ", every game so far" : "";
+    points.push([[hot.team], w === run ? `${hot.team} have won ${run} in a row` : `${hot.team} are unbeaten in ${run}`,
+      w === run ? `The best run in Serie A${since}.` : `${plural(w, "win")} and ${plural(run - w, "draw")}${since}.`]);
   }
 
   // Struggling: longest current run without a win
@@ -255,16 +255,15 @@ function renderTalkingPoints(matches, simulation) {
   const cold = best(records, (r) => winless(r) * 1000 + currentRun(r.results, (x) => x === "L") * 10 - (r.gf - r.ga) / 100);
   if (winless(cold) >= 2) {
     const lossRun = currentRun(cold.results, (x) => x === "L");
-    points.push([cold.team, lossRun === winless(cold)
-      ? `Lost their last ${lossRun} in a row`
-      : `No win in their last ${winless(cold)}`]);
+    points.push([[cold.team], lossRun === winless(cold) ? `${cold.team} have lost ${lossRun} in a row` : `${cold.team} haven't won in ${winless(cold)}`,
+      `${plural(wins(cold), "win")} in ${plural(cold.results.length, "game")} this season.`]);
   }
 
   // Goals: the most prolific attack
   const scorers = best(records, (r) => r.gf * 100 - r.results.length);
   const joint = records.filter((r) => r.gf === scorers.gf).length > 1;
-  points.push([scorers.team,
-    `${scorers.gf} goals in ${scorers.results.length} games, ${joint ? "joint " : ""}most in Serie A`]);
+  points.push([[scorers.team], `${scorers.team} have scored ${scorers.gf} goals`,
+    `${joint ? "Joint most" : "The most"} in Serie A, ${(scorers.gf / scorers.results.length).toFixed(1)} a game.`]);
 
   section.append(el("h2", "", "The story so far"));
   const story = el("div", "story");
@@ -272,14 +271,19 @@ function renderTalkingPoints(matches, simulation) {
   if (simulation.remaining_matches > 0) {
     story.append(titleRace(simulation));
     const danger = [...simulation.teams].sort((a, b) => b.p_relegation - a.p_relegation).slice(0, 3);
-    points.unshift([danger.map((t) => t.team).join(", "),
-      `Most likely to go down: ${danger.map((t) => percent(t.p_relegation)).join(", ")}.`]);
+    const and = (xs) => `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
+    points.unshift([danger.map((t) => t.team), `${and(danger.map((t) => t.team))} are in danger`,
+      `Most likely to go down: ${and(danger.map((t) => percent(t.p_relegation)))}.`]);
   }
   const list = el("ul", "story-list");
-  for (const [headline, detail, href] of points) {
+  for (const [teams, headline, detail, href] of points) {
     const item = el("li");
     const head = href ? Object.assign(el("a", "", headline), { href }) : el("strong", "", headline);
-    item.append(head, el("span", "", detail));
+    const players = el("div", "story-men");
+    players.append(...teams.map(manOf));
+    const words = el("div");
+    words.append(head, el("span", "", detail));
+    item.append(players, words);
     list.append(item);
   }
   story.append(list);
@@ -324,7 +328,7 @@ function renderMatchday(n) {
   const matches = allMatches.filter((m) => m.matchday === n);
   const head = el("div", "fixtures-head");
   head.append(el("h2", "", matchdayStatus(n, matches).replace(" · ", ", ")));
-  container.replaceChildren(head);
+  container.replaceChildren(head, el("p", "muted fixtures-note", "Imagine each match played ten times: every player is one of those games, in the winner's shirt. Grey is a draw."));
   for (const [date, dayMatches] of groupByDate(matches)) {
     const day = el("section", "fixture-day");
     day.append(el("h3", "fixture-date", LONG_DATE(date)));
@@ -333,7 +337,6 @@ function renderMatchday(n) {
     day.append(list);
     container.append(day);
   }
-  container.append(el("p", "muted small fixtures-note", "Ten players for ten replays of the match: how many each side wins, with draws in grey. Tap a match for the details."));
 }
 
 /** One match as a row: teams either side of the score (or kick-off time), our chances underneath. */
@@ -355,14 +358,18 @@ function fixtureRow(match) {
   };
   const middle = el("span", "fx-mid");
   middle.append(played ? el("span", "fx-score", `${match.home_goals}–${match.away_goals}`) : el("span", "fx-time", match.time ?? "v"));
+  // The prediction in words: who we fancy, or how that turned out
+  const pick = el("span", "fx-pick");
   if (played && p) {
     const right = favourite(p) === happened;
     const upset = !right && happened !== "draw" && p[happened] < 0.25;
-    const tag = el("span", `fx-tag ${right ? "good" : "bad"}`, right ? "Called it" : upset ? "Upset" : "Missed");
-    tag.title = chanceText(match, happened, p[happened]);
-    middle.append(tag);
+    const fav = favourite(p);
+    const name = fav === "draw" ? "a draw" : match[`${fav}_team`];
+    pick.append(el("span", `fx-tag ${right ? "good" : "bad"}`, right ? "Called it" : upset ? "Upset" : "Missed"), ` We had ${name} at ${percent(p[fav])}`);
+  } else if (p) {
+    pick.textContent = outlook(match, p);
   }
-  row.append(team(match.home_team, "home"), middle, team(match.away_team, "away"));
+  row.append(team(match.home_team, "home"), middle, team(match.away_team, "away"), pick);
   if (p) {
     row.append(chanceRod(p, match, happened));
     row.title = played ? `${chanceText(match, happened, p[happened])[0].toUpperCase()}${chanceText(match, happened, p[happened]).slice(1)}` : outlook(match, p);
