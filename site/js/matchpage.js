@@ -1,7 +1,7 @@
 // Match page (match.html?id=...): the report, scorers and stats after full time; our prediction,
 // the most likely scores and the form guide before kick-off; past meetings either way.
 import { loadData, el, formatDate, percent, probs, probabilityBar, enableTooltips, showError } from "./common.js";
-import { RESULT_TO_OUTCOME, chanceText, favourite, verdict } from "./match.js";
+import { RESULT_TO_OUTCOME, chanceText, favourite, verdict, scoreMatrix } from "./match.js";
 import { shareButton } from "./share.js";
 import { drawMatchImage } from "./shareimage.js";
 import { kitBadge, teamColour } from "./teams.js";
@@ -204,29 +204,6 @@ function statPredictionsBlock(match, info) {
 /* ---------- Every scoreline: a 6 x 6 grid ---------- */
 
 const GRID_MAX = 5; // the grid shows 0-5 goals a side; the model goes to 10 (the rest is tiny)
-
-/**
- * The goals model's chance of every score, rebuilt from the match's expected goals and the model's
- * small correction for low scores (rho), the same way pipeline/dixon_coles.py does it.
- */
-function scoreMatrix(lam, mu, rho) {
-  const pmf = (k, l) => { let f = 1; for (let i = 2; i <= k; i++) f *= i; return Math.exp(-l) * l ** k / f; };
-  const m = [];
-  let total = 0;
-  for (let i = 0; i <= 10; i++) {
-    m.push([]);
-    for (let j = 0; j <= 10; j++) {
-      let p = pmf(i, lam) * pmf(j, mu);
-      if (i === 0 && j === 0) p *= 1 - lam * mu * rho;
-      if (i === 0 && j === 1) p *= 1 + lam * rho;
-      if (i === 1 && j === 0) p *= 1 + mu * rho;
-      if (i === 1 && j === 1) p *= 1 - rho;
-      m[i].push(p);
-      total += p;
-    }
-  }
-  return m.map((row) => row.map((p) => p / total));
-}
 
 function scoreGridBlock(match, rho) {
   if (match.dc_xg_home == null) return [];

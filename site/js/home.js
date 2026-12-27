@@ -1,6 +1,6 @@
 // Matches page: talking points, then one matchday at a time with our prediction for each match.
 import { loadData, formatDate, percent, el, probs, outcomeLegend, enableTooltips, showError } from "./common.js";
-import { RESULT_TO_OUTCOME, chanceText, favourite, groupByDate, matchdayStatus, matchUrl, outlook } from "./match.js";
+import { RESULT_TO_OUTCOME, chanceText, favourite, groupByDate, matchdayStatus, matchUrl, outlook, scoreMatrix } from "./match.js";
 import { setUpStrip } from "./strip.js";
 import { kitBadge, teamColour } from "./teams.js";
 import { matchOfTheWeek, whyItMatters } from "./story.js";
@@ -56,8 +56,7 @@ function renderSpotlight(matches, simulation, market, currentMatchday) {
   const happened = played ? RESULT_TO_OUTCOME[match.result] : null;
 
   // The card is washed in the two clubs' colours, home from the left and away from the right
-  const card = el("a", "motw");
-  card.href = matchUrl(match);
+  const card = el("article", "motw");
   card.style.setProperty("--home-c", teamColour(match.home_team) ?? "#d9d9d9");
   card.style.setProperty("--away-c", teamColour(match.away_team) ?? "#d9d9d9");
 
@@ -82,8 +81,84 @@ function renderSpotlight(matches, simulation, market, currentMatchday) {
   const row = el("div", "motw-teams");
   row.append(side(match.home_team, p.home, "home"), draw, side(match.away_team, p.away, "away"));
 
-  card.append(top, row, chanceBar(p, match, happened), el("p", "motw-why", played ? verdict(match, p, happened) : whyItMatters(match, teams)));
+  const why = el("p", "motw-why", played ? verdict(match, p, happened) : whyItMatters(match, teams));
+  const more = el("a", "motw-link", "Full match page →");
+  more.href = matchUrl(match);
+  const stage = el("div", "motw-stage");
+  card.append(top, stage, row, chanceBar(p, match, happened), why, playItOut(match, stage, more));
   document.getElementById("spotlight").append(card);
+}
+
+/**
+ * "Play the match": draws one score from our chances of every score and acts it out on the
+ * calcio balilla table, keeping count, so 32% is something you can watch happen (about one in three).
+ * The buttons and the count work without the table, for browsers that can't show 3D.
+ */
+function playItOut(match, stage, more) {
+  const box = el("div", "motw-play");
+  const final = match.status === "played";
+  if (match.dc_xg_home == null) { stage.remove(); box.append(more); return box; }
+  const scores = scoreMatrix(match.dc_xg_home, match.dc_xg_away, match.dc_rho ?? 0)
+    .flatMap((row, h) => row.map((p, a) => ({ h, a, p })));
+  const draw = () => {
+    let r = Math.random();
+    return scores.find((s) => (r -= s.p) < 0) ?? scores[0];
+  };
+  const count = { home: 0, draw: 0, away: 0 };
+  const add = ({ h, a }) => { count[h > a ? "home" : h < a ? "away" : "draw"]++; };
+
+  const one = el("button", "play-button", "Play the match");
+  const many = el("button", "play-more", "Play 100 more");
+  one.type = many.type = "button";
+  many.hidden = true;
+  const actions = el("div", "play-actions");
+  actions.append(...(final ? [more] : [one, many, more])); // after full time the table shows the real score
+  const result = el("p", "play-result", "One possible result, drawn from our chances of every score.");
+  result.setAttribute("aria-live", "polite");
+  box.append(actions);
+  if (!final) box.append(result);
+
+  let table = null;
+  const say = (h, a) => { result.replaceChildren(el("span", "", match.home_team), el("strong", "play-score", `${h}–${a}`), el("span", "", match.away_team)); };
+  const tally = () => {
+    const n = count.home + count.draw + count.away;
+    const share = (k) => (n >= 20 ? percent(count[k] / n) : count[k]);
+    result.append(el("span", "play-tally", `${n} played: ${match.home_team} ${share("home")}, draw ${share("draw")}, ${match.away_team} ${share("away")}`));
+  };
+  one.addEventListener("click", async () => {
+    one.disabled = many.disabled = true;
+    const s = draw();
+    try {
+      say(0, 0);
+      await table?.play(s.h, s.a, say);
+    } finally {
+      say(s.h, s.a);
+      add(s);
+      tally();
+      one.textContent = "Play again";
+      one.disabled = many.disabled = many.hidden = false;
+    }
+  });
+  many.addEventListener("click", () => {
+    for (let i = 0; i < 100; i++) add(draw());
+    result.replaceChildren(); // the count only: the table still shows the last match played out
+    tally();
+  });
+
+  // The 3D table loads after the rest of the page, and only once the page is really being looked at
+  const load = async () => {
+    try {
+      const { createTable } = await import("./balilla.js");
+      table = await createTable(stage, match.home_team, match.away_team);
+      if (final) table.show(match.home_goals, match.away_goals);
+    } catch {
+      stage.remove(); // no 3D here: the buttons still work, in text
+    }
+  };
+  const idle = () => (window.requestIdleCallback ? requestIdleCallback(load, { timeout: 1500 }) : setTimeout(load, 300));
+  if (document.prerendering) document.addEventListener("prerenderingchange", idle, { once: true });
+  else idle();
+  return box;
 }
 
 /** One line after full time: how our prediction did. */

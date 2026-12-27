@@ -85,3 +85,26 @@ export function verdict(match, p, happened) {
 export function matchUrl(match) {
   return `match.html?id=${encodeURIComponent(match.match_id)}`;
 }
+
+/**
+ * The goals model's chance of every score, rebuilt from the match's expected goals and the model's
+ * small correction for low scores (rho), the same way pipeline/dixon_coles.py does it.
+ */
+export function scoreMatrix(lam, mu, rho) {
+  const pmf = (k, l) => { let f = 1; for (let i = 2; i <= k; i++) f *= i; return Math.exp(-l) * l ** k / f; };
+  const m = [];
+  let total = 0;
+  for (let i = 0; i <= 10; i++) {
+    m.push([]);
+    for (let j = 0; j <= 10; j++) {
+      let p = pmf(i, lam) * pmf(j, mu);
+      if (i === 0 && j === 0) p *= 1 - lam * mu * rho;
+      if (i === 0 && j === 1) p *= 1 + lam * rho;
+      if (i === 1 && j === 0) p *= 1 + mu * rho;
+      if (i === 1 && j === 1) p *= 1 - rho;
+      m[i].push(p);
+      total += p;
+    }
+  }
+  return m.map((row) => row.map((p) => p / total));
+}
