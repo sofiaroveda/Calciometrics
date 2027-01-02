@@ -121,6 +121,18 @@
  },
  {
   "position": 11,
+  "team": "Cagliari",
+  "played": 17,
+  "won": 6,
+  "drawn": 2,
+  "lost": 9,
+  "goals_for": 13,
+  "goals_against": 23,
+  "goal_diff": -10,
+  "points": 20
+ },
+ {
+  "position": 12,
   "team": "Torino",
   "played": 16,
   "won": 5,
@@ -132,7 +144,7 @@
   "points": 19
  },
  {
-  "position": 12,
+  "position": 13,
   "team": "Monza",
   "played": 16,
   "won": 6,
@@ -144,27 +156,15 @@
   "points": 19
  },
  {
-  "position": 13,
-  "team": "Cagliari",
-  "played": 16,
-  "won": 5,
-  "drawn": 2,
-  "lost": 9,
-  "goals_for": 11,
-  "goals_against": 22,
-  "goal_diff": -11,
-  "points": 17
- },
- {
   "position": 14,
   "team": "Genoa",
-  "played": 16,
+  "played": 17,
   "won": 5,
   "drawn": 2,
-  "lost": 9,
-  "goals_for": 15,
-  "goals_against": 27,
-  "goal_diff": -12,
+  "lost": 10,
+  "goals_for": 16,
+  "goals_against": 29,
+  "goal_diff": -13,
   "points": 17
  },
  {

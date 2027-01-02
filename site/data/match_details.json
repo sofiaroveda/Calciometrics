@@ -12198,7 +12198,7 @@
    "away_xg": 1.77
   },
   "scorers": null,
-  "report": "Inter thrashed Lecce 5–1 away from home. It went to form: our model made Inter favourites at 74%. Lecce had 18 shots (8 on target) to Inter's 8 (7). After the round, Lecce's relegation chance went from 49% to 55%, and Inter's title chance from 42% to 48%."
+  "report": "Inter thrashed Lecce 5–1 away from home. It went to form: our model made Inter favourites at 74%. Lecce had 18 shots (8 on target) to Inter's 8 (7). After the round, Lecce's relegation chance went from 49% to 55%, and Inter's title chance from 42% to 47%."
  },
  "2026-12-19_Sassuolo_Parma": {
   "h2h": [
@@ -12440,7 +12440,7 @@
    "away_xg": 2.5
   },
   "scorers": null,
-  "report": "Juventus stunned Roma 3–0 away from home. A real upset: our model gave Juventus only a 25% chance. Roma had 13 shots (5 on target) to Juventus's 16 (10). A deserved win on the chances created (expected goals: Roma 0.9, Juventus 2.5). After the round, Roma's title chance went from 24% to 12%, and Juventus's top-4 chance from 9% to 15%."
+  "report": "Juventus stunned Roma 3–0 away from home. A real upset: our model gave Juventus only a 25% chance. Roma had 13 shots (5 on target) to Juventus's 16 (10). A deserved win on the chances created (expected goals: Roma 0.9, Juventus 2.5). After the round, Roma's title chance went from 24% to 13%, and Juventus's top-4 chance from 9% to 15%."
  },
  "2026-12-20_Fiorentina_Bologna": {
   "h2h": [
@@ -12668,7 +12668,7 @@
    "away_xg": 1.52
   },
   "scorers": null,
-  "report": "Monza edged past Venezia 2–1 away from home. It went to form: our model made Monza narrow favourites at 43%. Venezia had 6 shots (3 on target) to Monza's 17 (4). After the round, Venezia's relegation chance went from 73% to 80%, and Monza's from 16% to 9%."
+  "report": "Monza edged past Venezia 2–1 away from home. It went to form: our model made Monza narrow favourites at 43%. Venezia had 6 shots (3 on target) to Monza's 17 (4). After the round, Venezia's relegation chance went from 73% to 81%, and Monza's from 16% to 9%."
  },
  "2026-12-20_Genoa_Udinese": {
   "h2h": [
@@ -12836,6 +12836,89 @@
   "scorers": null,
   "report": "Atalanta and Napoli drew 2–2. Atalanta were favourites (38%) but couldn't find a winner. Atalanta had 11 shots (4 on target) to Napoli's 18 (5)."
  },
+ "2027-01-02_Cagliari_Genoa": {
+  "h2h": [
+   {
+    "date": "2026-01-12",
+    "home_team": "Genoa",
+    "away_team": "Cagliari",
+    "home_goals": 3,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-11-22",
+    "home_team": "Cagliari",
+    "away_team": "Genoa",
+    "home_goals": 3,
+    "away_goals": 3
+   },
+   {
+    "date": "2025-03-07",
+    "home_team": "Cagliari",
+    "away_team": "Genoa",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2024-11-24",
+    "home_team": "Genoa",
+    "away_team": "Cagliari",
+    "home_goals": 2,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-04-29",
+    "home_team": "Genoa",
+    "away_team": "Cagliari",
+    "home_goals": 3,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.11,
+    "away": 4.06,
+    "line": 9.5,
+    "p_over": 0.4336
+   },
+   "yellow_cards": {
+    "home": 2.0,
+    "away": 1.52,
+    "line": 4.5,
+    "p_over": 0.2792
+   },
+   "shots": {
+    "home": 12.98,
+    "away": 11.38,
+    "line": 24.5,
+    "p_over": 0.4719
+   },
+   "shots_on_target": {
+    "home": 3.91,
+    "away": 3.4,
+    "line": 8.5,
+    "p_over": 0.3179
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Cagliari edged past Genoa 2–1. It went to form: our model made Cagliari narrow favourites at 36%."
+ },
  "2027-01-03_Bologna_Juventus": {
   "h2h": [
    {
@@ -12898,71 +12981,6 @@
     "away": 4.04,
     "line": 8.5,
     "p_over": 0.3282
-   }
-  }
- },
- "2027-01-03_Cagliari_Genoa": {
-  "h2h": [
-   {
-    "date": "2026-01-12",
-    "home_team": "Genoa",
-    "away_team": "Cagliari",
-    "home_goals": 3,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-11-22",
-    "home_team": "Cagliari",
-    "away_team": "Genoa",
-    "home_goals": 3,
-    "away_goals": 3
-   },
-   {
-    "date": "2025-03-07",
-    "home_team": "Cagliari",
-    "away_team": "Genoa",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2024-11-24",
-    "home_team": "Genoa",
-    "away_team": "Cagliari",
-    "home_goals": 2,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-04-29",
-    "home_team": "Genoa",
-    "away_team": "Cagliari",
-    "home_goals": 3,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.11,
-    "away": 4.06,
-    "line": 9.5,
-    "p_over": 0.4336
-   },
-   "yellow_cards": {
-    "home": 2.0,
-    "away": 1.52,
-    "line": 4.5,
-    "p_over": 0.2792
-   },
-   "shots": {
-    "home": 12.98,
-    "away": 11.38,
-    "line": 24.5,
-    "p_over": 0.4719
-   },
-   "shots_on_target": {
-    "home": 3.91,
-    "away": 3.4,
-    "line": 8.5,
-    "p_over": 0.3179
    }
   }
  },
@@ -24382,6 +24400,13 @@
  "2027-05-09_Genoa_Cagliari": {
   "h2h": [
    {
+    "date": "2027-01-02",
+    "home_team": "Cagliari",
+    "away_team": "Genoa",
+    "home_goals": 2,
+    "away_goals": 1
+   },
+   {
     "date": "2026-01-12",
     "home_team": "Genoa",
     "away_team": "Cagliari",
@@ -24408,13 +24433,6 @@
     "away_team": "Cagliari",
     "home_goals": 2,
     "away_goals": 2
-   },
-   {
-    "date": "2024-04-29",
-    "home_team": "Genoa",
-    "away_team": "Cagliari",
-    "home_goals": 3,
-    "away_goals": 0
    }
   ],
   "stat_predictions": {

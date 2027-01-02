@@ -35,7 +35,7 @@
    "team": "Juventus",
    "elo": 1566,
    "attack": 1.26,
-   "defence": 0.74
+   "defence": 0.73
   },
   {
    "team": "Napoli",
@@ -53,19 +53,19 @@
    "team": "Bologna",
    "elo": 1523,
    "attack": 1.1,
-   "defence": 0.86
+   "defence": 0.85
   },
   {
    "team": "Frosinone",
    "elo": 1479,
    "attack": 1.6,
-   "defence": 1.47
+   "defence": 1.46
   },
   {
    "team": "Torino",
    "elo": 1463,
    "attack": 0.98,
-   "defence": 1.06
+   "defence": 1.05
   },
   {
    "team": "Fiorentina",
@@ -80,16 +80,10 @@
    "defence": 1.29
   },
   {
-   "team": "Genoa",
-   "elo": 1445,
-   "attack": 0.85,
-   "defence": 1.0
-  },
-  {
    "team": "Sassuolo",
    "elo": 1443,
-   "attack": 1.04,
-   "defence": 1.22
+   "attack": 1.03,
+   "defence": 1.21
   },
   {
    "team": "Udinese",
@@ -98,9 +92,15 @@
    "defence": 1.11
   },
   {
+   "team": "Genoa",
+   "elo": 1440,
+   "attack": 0.85,
+   "defence": 1.02
+  },
+  {
    "team": "Cagliari",
-   "elo": 1428,
-   "attack": 0.77,
+   "elo": 1434,
+   "attack": 0.79,
    "defence": 1.0
   },
   {
@@ -124,7 +124,7 @@
  ],
  "goals_model": {
   "base_goals": 1.196,
-  "home_boost": 1.13,
+  "home_boost": 1.132,
   "rho": 0.026
  },
  "elo_k": 10.0
